@@ -1,0 +1,136 @@
+{
+  "id": "GddxqFdh9Fw",
+  "title": "서울~부산 무료도로만 이용하면 기름값 얼마나 더 나올까요?",
+  "date": "2026-05-11",
+  "tags": [
+    "국도",
+    "장거리"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/GddxqFdh9Fw/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "00:18",
+      "sec": 18,
+      "name": "양재 하나로마트",
+      "area": "서초구",
+      "q": [
+        "농협하나로마트 양재점",
+        "양재 하나로마트",
+        "하나로마트 양재"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.46359008942609,
+      "lng": 127.04358620220383,
+      "placeName": "하나로마트 양재점",
+      "address": "서울 서초구 청계산로 10",
+      "placeUrl": "http://place.map.kakao.com/512338771"
+    },
+    {
+      "t": "01:48",
+      "sec": 108,
+      "name": "분당",
+      "area": "분당구",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.370150892237,
+      "lng": 127.10613880132,
+      "placeName": "분당정자동카페골목",
+      "address": "경기 성남시 분당구 정자동 97-3",
+      "placeUrl": "http://place.map.kakao.com/7906021"
+    },
+    {
+      "t": "07:40",
+      "sec": 460,
+      "name": "시루봉 휴게소",
+      "area": "괴산군",
+      "q": [
+        "시루봉휴게소"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.758324978595,
+      "lng": 127.973343948983,
+      "placeName": "시루봉휴게소",
+      "address": "충북 괴산군 연풍면 중부로 6534",
+      "placeUrl": "http://place.map.kakao.com/26510738"
+    },
+    {
+      "t": "08:31",
+      "sec": 511,
+      "name": "문경",
+      "area": "문경시",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.7619075850083,
+      "lng": 128.07668565475,
+      "placeName": "문경새재도립공원",
+      "address": "경북 문경시 문경읍 새재로 932",
+      "placeUrl": "http://place.map.kakao.com/11373883"
+    },
+    {
+      "t": "11:06",
+      "sec": 666,
+      "name": "대구",
+      "area": "대구광역시",
+      "q": [],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 35.8713802646199,
+      "lng": 128.601805491072,
+      "address": "대구"
+    },
+    {
+      "t": "15:12",
+      "sec": 912,
+      "name": "경주",
+      "area": "경주시",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.8347762643542,
+      "lng": 129.226975518857,
+      "placeName": "동궁과월지",
+      "address": "경북 경주시 원화로 102",
+      "placeUrl": "http://place.map.kakao.com/8179010"
+    },
+    {
+      "t": "16:09",
+      "sec": 969,
+      "name": "울산",
+      "area": "울산광역시",
+      "q": [],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 35.5395955247124,
+      "lng": 129.311603446506,
+      "address": "울산"
+    },
+    {
+      "t": "17:28",
+      "sec": 1048,
+      "name": "부산 금정구",
+      "area": "금정구",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.2454243820506,
+      "lng": 129.063681936853,
+      "placeName": "금정산성 동문",
+      "address": "부산 금정구 동문로 38",
+      "placeUrl": "http://place.map.kakao.com/19265038"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:33.259Z"
+}

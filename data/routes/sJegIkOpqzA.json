@@ -1,0 +1,117 @@
+{
+  "id": "sJegIkOpqzA",
+  "title": "미슐랭은 왜 이 도로에 별을 줬을까?",
+  "date": "2025-12-24",
+  "tags": [
+    "35번국도",
+    "드라이브"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/sJegIkOpqzA/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "01:15",
+      "sec": 75,
+      "name": "도산서원",
+      "area": "도산면",
+      "q": [
+        "도산서원"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.72734712539763,
+      "lng": 128.84353104641616,
+      "placeName": "도산서원",
+      "address": "경북 안동시 도산면 도산서원길 154",
+      "placeUrl": "http://place.map.kakao.com/7833000"
+    },
+    {
+      "t": "02:43",
+      "sec": 163,
+      "name": "농암종택",
+      "area": "도산면",
+      "q": [
+        "농암종택"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.7640813102203,
+      "lng": 128.884746420384,
+      "placeName": "농암종택",
+      "address": "경북 안동시 도산면 가송길 162-133",
+      "placeUrl": "http://place.map.kakao.com/10272708"
+    },
+    {
+      "t": "06:35",
+      "sec": 395,
+      "name": "카페 오렌지꽃향기는바람을남기고",
+      "area": "도산면",
+      "q": [
+        "오렌지꽃향기는바람을남기고"
+      ],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 36.7451352105842,
+      "lng": 128.833804437754,
+      "address": "경북 안동시 도산면"
+    },
+    {
+      "t": "07:58",
+      "sec": 478,
+      "name": "맘모스베이커리",
+      "area": "안동시",
+      "q": [
+        "맘모스베이커리",
+        "맘모스제과"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.56463825889787,
+      "lng": 128.73097652456045,
+      "placeName": "맘모스 베이커리 본점",
+      "address": "경북 안동시 문화광장길 34",
+      "placeUrl": "http://place.map.kakao.com/10339503"
+    },
+    {
+      "t": "08:52",
+      "sec": 532,
+      "name": "범바위 전망대",
+      "area": "봉화군",
+      "q": [
+        "범바위전망대"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.86929419006889,
+      "lng": 128.90440137807508,
+      "placeName": "범바위전망대",
+      "address": "경북 봉화군 명호면 도천리 산 345-6",
+      "placeUrl": "http://place.map.kakao.com/24942673"
+    },
+    {
+      "t": "10:17",
+      "sec": 617,
+      "name": "태백 철암동",
+      "area": "태백시",
+      "q": [
+        "철암탄광역사촌",
+        "철암역",
+        "철암동"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.11415383376593,
+      "lng": 129.03714821048928,
+      "placeName": "철암탄광역사촌",
+      "address": "강원특별자치도 태백시 동태백로 402",
+      "placeUrl": "http://place.map.kakao.com/25411516"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:46.496Z"
+}

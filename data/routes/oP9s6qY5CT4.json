@@ -1,0 +1,87 @@
+{
+  "id": "oP9s6qY5CT4",
+  "title": "북한 근처 최전방에는 어떤 대기업 브랜드가 있을까?",
+  "date": "2026-11-28",
+  "tags": [
+    "최전방",
+    "드라이브"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/oP9s6qY5CT4/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "00:18",
+      "sec": 18,
+      "name": "김포",
+      "area": "김포시",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7397388602631,
+      "lng": 126.548842630062,
+      "placeName": "문수산",
+      "address": "경기 김포시 월곶면 조강리 산 33-1",
+      "placeUrl": "http://place.map.kakao.com/7877417"
+    },
+    {
+      "t": "03:07",
+      "sec": 187,
+      "name": "파주",
+      "area": "파주시",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.788040908736896,
+      "lng": 126.69930440147027,
+      "placeName": "헤이리예술마을",
+      "address": "경기 파주시 탄현면 헤이리마을길 70-21",
+      "placeUrl": "http://place.map.kakao.com/8616522"
+    },
+    {
+      "t": "07:08",
+      "sec": 428,
+      "name": "철원",
+      "area": "철원군",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.1381724065196,
+      "lng": 127.277448345307,
+      "placeName": "한탄강",
+      "address": "강원특별자치도 철원군 갈말읍 군탄리",
+      "placeUrl": "http://place.map.kakao.com/8139362"
+    },
+    {
+      "t": "14:06",
+      "sec": 846,
+      "name": "인제",
+      "area": "인제군",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.988190793167696,
+      "lng": 128.19898760828082,
+      "placeName": "원대리자작나무숲",
+      "address": "강원특별자치도 인제군 인제읍 원대리 산 75-22",
+      "placeUrl": "http://place.map.kakao.com/27301455"
+    },
+    {
+      "t": "18:12",
+      "sec": 1092,
+      "name": "고성",
+      "area": "고성군 강원",
+      "q": [],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 38.3805924324313,
+      "lng": 128.467866303854,
+      "address": "강원특별자치도 고성군"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:08:57.058Z"
+}

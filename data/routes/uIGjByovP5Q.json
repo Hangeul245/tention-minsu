@@ -1,0 +1,98 @@
+{
+  "id": "uIGjByovP5Q",
+  "title": "테슬라 자율주행은 북한 앞에서 멈출까?",
+  "date": "2026-10-15",
+  "tags": [
+    "최전방",
+    "드라이브"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/uIGjByovP5Q/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "10:25",
+      "sec": 625,
+      "name": "화천 사내면 (사방거리)",
+      "area": "화천군",
+      "q": [
+        "사방거리",
+        "사내면"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2082174881093,
+      "lng": 127.66295667325,
+      "placeName": "사방거리",
+      "address": "강원특별자치도 화천군 상서면 영서로 7714-11",
+      "placeUrl": "http://place.map.kakao.com/25753049"
+    },
+    {
+      "t": "14:35",
+      "sec": 875,
+      "name": "평화의 댐",
+      "area": "화천군",
+      "q": [
+        "평화의댐",
+        "평화의 댐"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.206523102919384,
+      "lng": 127.85011321957376,
+      "placeName": "평화의댐 오토캠핑장",
+      "address": "강원특별자치도 화천군 화천읍 비수구미길 145-145",
+      "placeUrl": "http://place.map.kakao.com/12611296"
+    },
+    {
+      "t": "17:53",
+      "sec": 1073,
+      "name": "양구백자박물관",
+      "area": "양구군",
+      "q": [
+        "양구백자박물관"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2074642866826,
+      "lng": 127.951683740524,
+      "placeName": "양구백자박물관",
+      "address": "강원특별자치도 양구군 방산면 평화로 5182",
+      "placeUrl": "http://place.map.kakao.com/20126918"
+    },
+    {
+      "t": "20:43",
+      "sec": 1243,
+      "name": "인제 실버카페",
+      "area": "인제군",
+      "q": [],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 38.0697061389168,
+      "lng": 128.170351448366,
+      "address": "강원특별자치도 인제군"
+    },
+    {
+      "t": "22:20",
+      "sec": 1340,
+      "name": "인제 스마트 복합쉼터",
+      "area": "인제군",
+      "q": [
+        "인제스마트복합쉼터",
+        "스마트복합쉼터 인제"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.012204496091165,
+      "lng": 128.12667964654494,
+      "placeName": "인제 스마트복합쉼터",
+      "address": "강원특별자치도 인제군 남면 설악로 1277",
+      "placeUrl": "http://place.map.kakao.com/1614949333"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:05.038Z"
+}

@@ -1,0 +1,305 @@
+{
+  "id": "95g6H6KzJL8",
+  "title": "1번국도부터 순서대로 따라가면 몇 번까지 갈 수 있을까?",
+  "date": "2026-11-11",
+  "tags": [
+    "국도",
+    "전국일주"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/95g6H6KzJL8/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "00:48",
+      "sec": 48,
+      "name": "파주 통일대교 남단",
+      "area": "파주시",
+      "q": [
+        "통일대교"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.902460481333854,
+      "lng": 126.74377916215005,
+      "placeName": "통일대교",
+      "address": "경기 파주시 문산읍 마정리 1066-1",
+      "placeUrl": "http://place.map.kakao.com/8106684"
+    },
+    {
+      "t": "01:29",
+      "sec": 89,
+      "name": "공릉천",
+      "area": "파주시",
+      "q": [
+        "공릉천"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7495472039718,
+      "lng": 126.761489780786,
+      "placeName": "공릉천",
+      "address": "경기 파주시 교하동",
+      "placeUrl": "http://place.map.kakao.com/21072492"
+    },
+    {
+      "t": "02:12",
+      "sec": 132,
+      "name": "서울월드컵경기장",
+      "area": "마포구",
+      "q": [
+        "서울월드컵경기장"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.56825003712418,
+      "lng": 126.89724365713197,
+      "placeName": "서울월드컵경기장",
+      "address": "서울 마포구 월드컵로 240",
+      "placeUrl": "http://place.map.kakao.com/11512288"
+    },
+    {
+      "t": "03:09",
+      "sec": 189,
+      "name": "오산 맥도날드",
+      "area": "오산시",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.1399372574714,
+      "lng": 127.073860733653,
+      "placeName": "맥도날드 오산DT점",
+      "address": "경기 오산시 경기대로 170",
+      "placeUrl": "http://place.map.kakao.com/7862202"
+    },
+    {
+      "t": "04:48",
+      "sec": 288,
+      "name": "세종 베어트리파크",
+      "area": "세종특별자치시",
+      "q": [
+        "베어트리파크"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.67198590355356,
+      "lng": 127.21011242055079,
+      "placeName": "베어트리파크",
+      "address": "세종특별자치시 전동면 신송로 217",
+      "placeUrl": "http://place.map.kakao.com/21288904"
+    },
+    {
+      "t": "06:22",
+      "sec": 382,
+      "name": "충남 논산",
+      "area": "논산시",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.1024882037596,
+      "lng": 127.10661111460092,
+      "placeName": "논산선샤인랜드",
+      "address": "충남 논산시 연무읍 봉황로 102",
+      "placeUrl": "http://place.map.kakao.com/27515366"
+    },
+    {
+      "t": "06:54",
+      "sec": 414,
+      "name": "전북 완주",
+      "area": "완주군",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.11662742911978,
+      "lng": 127.32976457262953,
+      "placeName": "대둔산케이블카",
+      "address": "전북특별자치도 완주군 운주면 대둔산공원길 55",
+      "placeUrl": "http://place.map.kakao.com/10251979"
+    },
+    {
+      "t": "07:48",
+      "sec": 468,
+      "name": "광주 광산구",
+      "area": "광산구",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.21022874403847,
+      "lng": 126.84009398987908,
+      "placeName": "무양서원",
+      "address": "전남광주통합특별시 광산구 산월로21번길 26",
+      "placeUrl": "http://place.map.kakao.com/7875783"
+    },
+    {
+      "t": "10:18",
+      "sec": 618,
+      "name": "무안 청호쉼터",
+      "area": "무안군",
+      "q": [
+        "청호쉼터"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.788895818249,
+      "lng": 126.51401180430322,
+      "placeName": "무안청호졸음쉼터 영암방향",
+      "address": "전남광주통합특별시 무안군 일로읍 무영로 822",
+      "placeUrl": "http://place.map.kakao.com/27428196"
+    },
+    {
+      "t": "11:24",
+      "sec": 684,
+      "name": "보성 휴게소",
+      "area": "보성군",
+      "q": [
+        "보성녹차휴게소"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.807073975287,
+      "lng": 127.180809225146,
+      "placeName": "보성녹차휴게소 순천방향",
+      "address": "전남광주통합특별시 보성군 겸백면 수남리 403",
+      "placeUrl": "http://place.map.kakao.com/21029005"
+    },
+    {
+      "t": "12:16",
+      "sec": 736,
+      "name": "순천만국가정원",
+      "area": "순천시",
+      "q": [
+        "순천만국가정원"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.9292183256846,
+      "lng": 127.498901621838,
+      "placeName": "순천만국가정원",
+      "address": "전남광주통합특별시 순천시 국가정원1호길 47",
+      "placeUrl": "http://place.map.kakao.com/25052480"
+    },
+    {
+      "t": "15:01",
+      "sec": 901,
+      "name": "경북 김천",
+      "area": "김천시",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.1372925494309,
+      "lng": 128.09281729199557,
+      "placeName": "연화지",
+      "address": "경북 김천시 교동 820-2",
+      "placeUrl": "http://place.map.kakao.com/8500637"
+    },
+    {
+      "t": "15:40",
+      "sec": 940,
+      "name": "대구 명륜진사갈비",
+      "area": "대구광역시",
+      "q": [],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 35.8713802646199,
+      "lng": 128.601805491072,
+      "address": "대구"
+    },
+    {
+      "t": "19:36",
+      "sec": 1176,
+      "name": "죽령고개",
+      "area": "단양군",
+      "q": [
+        "죽령"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.898299583119844,
+      "lng": 128.4362179719987,
+      "placeName": "죽령",
+      "address": "충북 단양군 대강면 용부원리 산 1-13",
+      "placeUrl": "http://place.map.kakao.com/15171338"
+    },
+    {
+      "t": "22:08",
+      "sec": 1328,
+      "name": "평창 평화와번창",
+      "area": "평창군",
+      "q": [
+        "평화와번창"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5977728681421,
+      "lng": 128.312337897214,
+      "placeName": "평화와번창",
+      "address": "강원특별자치도 평창군 봉평면 경강로 464-7",
+      "placeUrl": "http://place.map.kakao.com/1944067631"
+    },
+    {
+      "t": "23:40",
+      "sec": 1420,
+      "name": "횡성 산일리오",
+      "area": "횡성군",
+      "q": [
+        "산일리오"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5649199134703,
+      "lng": 128.225119329249,
+      "placeName": "산일리오",
+      "address": "강원특별자치도 횡성군 둔내면 경강로 5339",
+      "placeUrl": "http://place.map.kakao.com/229207703"
+    },
+    {
+      "t": "24:54",
+      "sec": 1494,
+      "name": "진고개 정상",
+      "area": "평창군",
+      "q": [
+        "진고개휴게소",
+        "진고개"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.76564145570348,
+      "lng": 128.61236257884116,
+      "placeName": "진고개정상휴게소",
+      "address": "강원특별자치도 평창군 대관령면 진고개로 1260-6",
+      "placeUrl": "http://place.map.kakao.com/23792753"
+    },
+    {
+      "t": "25:56",
+      "sec": 1556,
+      "name": "양양 해변 카페",
+      "area": "양양군",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.1172453350287,
+      "lng": 128.631989585196,
+      "placeName": "파스쿠찌 낙산해변점",
+      "address": "강원특별자치도 양양군 강현면 일출로 31-10",
+      "placeUrl": "http://place.map.kakao.com/803805274"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:02.099Z"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "ypTwNyKn6dA",
+  "title": "북한 근처 아파트 가격은 얼마일까?",
+  "date": "2026-08-10",
+  "tags": [
+    "철원",
+    "임장"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/ypTwNyKn6dA/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "00:22",
+      "sec": 22,
+      "name": "철원 와수리",
+      "area": "서면 철원",
+      "q": [
+        "와수리"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2318312973081,
+      "lng": 127.43099553104,
+      "placeName": "와수천",
+      "address": "강원특별자치도 철원군 서면 와수리 1961",
+      "placeUrl": "http://place.map.kakao.com/504134404"
+    },
+    {
+      "t": "05:29",
+      "sec": 329,
+      "name": "철원 동송읍",
+      "area": "철원군",
+      "q": [
+        "동송읍"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.1870016232572,
+      "lng": 127.295051714024,
+      "placeName": "고석정꽃밭",
+      "address": "강원특별자치도 철원군 동송읍 장흥리 10-2",
+      "placeUrl": "http://place.map.kakao.com/1648762660"
+    },
+    {
+      "t": "11:04",
+      "sec": 664,
+      "name": "횃불전망대",
+      "area": "동송읍",
+      "q": [
+        "횃불전망대"
+      ],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 38.2072165163278,
+      "lng": 127.208191410563,
+      "address": "강원특별자치도 철원군 동송읍"
+    },
+    {
+      "t": "12:51",
+      "sec": 771,
+      "name": "철원 갈말읍",
+      "area": "철원군",
+      "q": [
+        "갈말읍"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.17449924620733,
+      "lng": 127.29991318328862,
+      "placeName": "철원한탄강 주상절리길",
+      "address": "강원특별자치도 철원군 갈말읍 군탄리 산 78-2",
+      "placeUrl": "http://place.map.kakao.com/1117877754"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:17.117Z"
+}

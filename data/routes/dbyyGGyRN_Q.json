@@ -1,0 +1,154 @@
+{
+  "id": "dbyyGGyRN_Q",
+  "title": "100시간 제주도 차박 살기.",
+  "date": "2025-11-23",
+  "tags": [
+    "제주",
+    "차박"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/dbyyGGyRN_Q/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "01:57",
+      "sec": 117,
+      "name": "이재모피자",
+      "area": "제주시",
+      "q": [
+        "이재모피자"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.4850357835865,
+      "lng": 126.543506622842,
+      "placeName": "이재모피자 제주점",
+      "address": "제주특별자치도 제주시 간월동로 6",
+      "placeUrl": "http://place.map.kakao.com/750668629"
+    },
+    {
+      "t": "03:04",
+      "sec": 184,
+      "name": "비자림로",
+      "area": "구좌읍",
+      "q": [
+        "비자림로"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.43543497779248,
+      "lng": 126.73204032152246,
+      "placeName": "제주동화마을",
+      "address": "제주특별자치도 제주시 구좌읍 비자림로 1191",
+      "placeUrl": "http://place.map.kakao.com/259569525"
+    },
+    {
+      "t": "03:16",
+      "sec": 196,
+      "name": "비자림",
+      "area": "구좌읍",
+      "q": [
+        "비자림"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.4904083697986,
+      "lng": 126.80998754971,
+      "placeName": "비자림",
+      "address": "제주특별자치도 제주시 구좌읍 비자숲길 55",
+      "placeUrl": "http://place.map.kakao.com/7912085"
+    },
+    {
+      "t": "06:57",
+      "sec": 417,
+      "name": "함덕 해수욕장",
+      "area": "조천읍",
+      "q": [
+        "함덕해수욕장",
+        "함덕서우봉해변"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.5430615661113,
+      "lng": 126.669238934013,
+      "placeName": "함덕해수욕장",
+      "address": "제주특별자치도 제주시 조천읍 조함해안로 525",
+      "placeUrl": "http://place.map.kakao.com/8148451"
+    },
+    {
+      "t": "11:39",
+      "sec": 699,
+      "name": "자매국수",
+      "area": "제주시",
+      "q": [
+        "자매국수"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.498577203781664,
+      "lng": 126.45914433997106,
+      "placeName": "자매국수",
+      "address": "제주특별자치도 제주시 항골남길 46",
+      "placeUrl": "http://place.map.kakao.com/21455793"
+    },
+    {
+      "t": "13:14",
+      "sec": 794,
+      "name": "도깨비도로",
+      "area": "제주시",
+      "q": [
+        "도깨비도로",
+        "신비의도로"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.4504027603323,
+      "lng": 126.487889294452,
+      "placeName": "신비의도로",
+      "address": "제주특별자치도 제주시 노형동 291-16",
+      "placeUrl": "http://place.map.kakao.com/7973783"
+    },
+    {
+      "t": "13:52",
+      "sec": 832,
+      "name": "1100고지",
+      "area": "서귀포시",
+      "q": [
+        "1100고지휴게소",
+        "1100고지"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.35768576943481,
+      "lng": 126.46279797833289,
+      "placeName": "1100고지휴게소 주차장",
+      "address": "제주특별자치도 서귀포시 1100로 1555",
+      "placeUrl": "http://place.map.kakao.com/20848368"
+    },
+    {
+      "t": "16:04",
+      "sec": 964,
+      "name": "516도로 숲터널",
+      "area": "서귀포시",
+      "q": [
+        "516로",
+        "5.16도로"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.2561678782216,
+      "lng": 126.578483348826,
+      "placeName": "유니클로 서귀포점",
+      "address": "제주특별자치도 서귀포시 516로 12",
+      "placeUrl": "http://place.map.kakao.com/582298312"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:51.336Z"
+}

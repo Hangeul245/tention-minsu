@@ -1,0 +1,211 @@
+{
+  "id": "KQtMlmU33Gs",
+  "title": "고속도로로 해안선 돌면 그냥 편리합니다.",
+  "date": "2025-09-20",
+  "tags": [
+    "고속도로",
+    "해안일주"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/KQtMlmU33Gs/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "03:10",
+      "sec": 190,
+      "name": "행담도휴게소",
+      "area": "당진시",
+      "q": [
+        "행담도휴게소"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.94476098916784,
+      "lng": 126.80751283204998,
+      "placeName": "행담도휴게소 양방향",
+      "address": "충남 당진시 신평면 서해안고속도로 275",
+      "placeUrl": "http://place.map.kakao.com/24633845"
+    },
+    {
+      "t": "04:38",
+      "sec": 278,
+      "name": "대천해수욕장",
+      "area": "보령시",
+      "q": [
+        "대천해수욕장"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.3102317300706,
+      "lng": 126.513481592784,
+      "placeName": "대천해수욕장",
+      "address": "충남 보령시 머드로 123",
+      "placeUrl": "http://place.map.kakao.com/24925403"
+    },
+    {
+      "t": "04:38",
+      "sec": 278,
+      "name": "부안",
+      "area": "부안군",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.6242356780005,
+      "lng": 126.466064101223,
+      "placeName": "채석강",
+      "address": "전북특별자치도 부안군 변산면 격포리 301-1",
+      "placeUrl": "http://place.map.kakao.com/8082164"
+    },
+    {
+      "t": "06:27",
+      "sec": 387,
+      "name": "목포 스카이워크",
+      "area": "목포시",
+      "q": [
+        "목포스카이워크",
+        "목포 스카이워크"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.78772666188039,
+      "lng": 126.36728035156898,
+      "placeName": "목포스카이워크",
+      "address": "전남광주통합특별시 목포시 해양대학로 59",
+      "placeUrl": "http://place.map.kakao.com/1154381465"
+    },
+    {
+      "t": "08:15",
+      "sec": 495,
+      "name": "정남진장흥휴게소",
+      "area": "장흥군",
+      "q": [
+        "정남진장흥휴게소",
+        "장흥휴게소"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.720332138189505,
+      "lng": 126.9302416881932,
+      "placeName": "장흥정남진휴게소주유소 순천방향",
+      "address": "전남광주통합특별시 장흥군 부산면 남해고속도로 41",
+      "placeUrl": "http://place.map.kakao.com/145787345"
+    },
+    {
+      "t": "09:03",
+      "sec": 543,
+      "name": "순천",
+      "area": "순천시",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.9292183256846,
+      "lng": 127.498901621838,
+      "placeName": "순천만국가정원",
+      "address": "전남광주통합특별시 순천시 국가정원1호길 47",
+      "placeUrl": "http://place.map.kakao.com/25052480"
+    },
+    {
+      "t": "10:40",
+      "sec": 640,
+      "name": "섬진강휴게소",
+      "area": "광양시",
+      "q": [
+        "섬진강휴게소"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.985697346349916,
+      "lng": 127.76926236959136,
+      "placeName": "섬진강휴게소 순천방향",
+      "address": "전남광주통합특별시 광양시 진월면 신답길 24-14",
+      "placeUrl": "http://place.map.kakao.com/26973740"
+    },
+    {
+      "t": "12:24",
+      "sec": 744,
+      "name": "부산 영도 해안로",
+      "area": "영도구",
+      "q": [],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 35.0912398945932,
+      "lng": 129.06788880232,
+      "address": "부산 영도구"
+    },
+    {
+      "t": "14:03",
+      "sec": 843,
+      "name": "외동휴게소",
+      "area": "경주시",
+      "q": [
+        "외동휴게소"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.6727912001076,
+      "lng": 129.288504648085,
+      "placeName": "외동휴게소 포항방향",
+      "address": "경북 경주시 외동읍 상석길 58-70",
+      "placeUrl": "http://place.map.kakao.com/27417029"
+    },
+    {
+      "t": "16:17",
+      "sec": 977,
+      "name": "울진",
+      "area": "울진군",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.95619752651078,
+      "lng": 129.37961624614192,
+      "placeName": "성류굴",
+      "address": "경북 울진군 근남면 구산리 산 30",
+      "placeUrl": "http://place.map.kakao.com/10487724"
+    },
+    {
+      "t": "18:22",
+      "sec": 1102,
+      "name": "옥계휴게소",
+      "area": "옥계면",
+      "q": [
+        "옥계휴게소"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.6160819125974,
+      "lng": 129.060591824178,
+      "placeName": "옥계휴게소 속초방향",
+      "address": "강원특별자치도 강릉시 옥계면 동해고속도로 320",
+      "placeUrl": "http://place.map.kakao.com/10625790"
+    },
+    {
+      "t": "20:00",
+      "sec": 1200,
+      "name": "속초IC",
+      "area": "속초시",
+      "q": [
+        "속초나들목",
+        "속초IC"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2042449465266,
+      "lng": 128.517475616589,
+      "placeName": "속초IC",
+      "address": "강원특별자치도 속초시 노학동 1071-7",
+      "placeUrl": "http://place.map.kakao.com/979458819"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:58.323Z"
+}

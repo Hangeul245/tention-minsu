@@ -1,0 +1,207 @@
+{
+  "id": "QOtea8nwVdM",
+  "title": "사람도 없는데 고속도로가 왜 필요할까?",
+  "date": "2026-08-31",
+  "tags": [
+    "대중교통",
+    "최전방"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/QOtea8nwVdM/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "00:27",
+      "sec": 27,
+      "name": "인천국제공항",
+      "area": "중구 인천",
+      "q": [
+        "인천국제공항 제1여객터미널",
+        "인천국제공항"
+      ],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 37.4897691941308,
+      "lng": 126.559938977604,
+      "address": "인천 영종구"
+    },
+    {
+      "t": "02:00",
+      "sec": 120,
+      "name": "파주 문산역",
+      "area": "문산읍",
+      "q": [
+        "문산역"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.854626895054,
+      "lng": 126.787395378931,
+      "placeName": "문산역 경의중앙선",
+      "address": "경기 파주시 문산읍 문산역로 94",
+      "placeUrl": "http://place.map.kakao.com/26352372"
+    },
+    {
+      "t": "03:35",
+      "sec": 215,
+      "name": "연천 전곡",
+      "area": "전곡읍",
+      "q": [
+        "전곡역"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.0245988904079,
+      "lng": 127.071368762676,
+      "placeName": "전곡역 (폐역)",
+      "address": "경기 연천군 전곡읍 전곡역로 75",
+      "placeUrl": "http://place.map.kakao.com/8060578"
+    },
+    {
+      "t": "09:05",
+      "sec": 545,
+      "name": "연천 신탄리역",
+      "area": "연천군",
+      "q": [
+        "신탄리역"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2128538558394,
+      "lng": 127.139066881642,
+      "placeName": "신탄리역",
+      "address": "경기 연천군 신서면 고대산길 4",
+      "placeUrl": "http://place.map.kakao.com/1797854745"
+    },
+    {
+      "t": "12:24",
+      "sec": 744,
+      "name": "철원 동송읍",
+      "area": "철원군",
+      "q": [
+        "동송터미널",
+        "동송읍"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2077608069598,
+      "lng": 127.218034915165,
+      "placeName": "동송시외버스공용터미널",
+      "address": "강원특별자치도 철원군 동송읍 금학로 215",
+      "placeUrl": "http://place.map.kakao.com/18166654"
+    },
+    {
+      "t": "18:15",
+      "sec": 1095,
+      "name": "화천 사내면 터미널",
+      "area": "화천군",
+      "q": [
+        "사내버스터미널",
+        "사내면"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.07153703945568,
+      "lng": 127.52286356114624,
+      "placeName": "사창리버스터미널",
+      "address": "강원특별자치도 화천군 사내면 사내로 10-13",
+      "placeUrl": "http://place.map.kakao.com/25504635"
+    },
+    {
+      "t": "19:42",
+      "sec": 1182,
+      "name": "춘천",
+      "area": "춘천시",
+      "q": [
+        "춘천시외버스터미널"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.86318494625545,
+      "lng": 127.71862728721837,
+      "placeName": "춘천시외버스터미널",
+      "address": "강원특별자치도 춘천시 경춘로 2341",
+      "placeUrl": "http://place.map.kakao.com/8117404"
+    },
+    {
+      "t": "21:00",
+      "sec": 1260,
+      "name": "양구",
+      "area": "양구군",
+      "q": [
+        "양구시외버스터미널",
+        "양구터미널"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.1077068360634,
+      "lng": 127.9894043092,
+      "placeName": "양구시외버스터미널",
+      "address": "강원특별자치도 양구군 양구읍 중심로 196",
+      "placeUrl": "http://place.map.kakao.com/18166606"
+    },
+    {
+      "t": "22:31",
+      "sec": 1351,
+      "name": "인제",
+      "area": "인제군",
+      "q": [
+        "인제시외버스터미널",
+        "인제터미널"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.065825416090846,
+      "lng": 128.17484188999794,
+      "placeName": "인제터미널",
+      "address": "강원특별자치도 인제군 인제읍 비봉로 43",
+      "placeUrl": "http://place.map.kakao.com/22643195"
+    },
+    {
+      "t": "25:55",
+      "sec": 1555,
+      "name": "간성",
+      "area": "간성읍",
+      "q": [
+        "간성시외버스터미널",
+        "간성터미널"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.3791372267131,
+      "lng": 128.47242349178,
+      "placeName": "간성터미널",
+      "address": "강원특별자치도 고성군 간성읍 간성로 24",
+      "placeUrl": "http://place.map.kakao.com/10537119"
+    },
+    {
+      "t": "26:19",
+      "sec": 1579,
+      "name": "대진시외버스터미널",
+      "area": "현내면",
+      "q": [
+        "대진시외버스터미널",
+        "대진터미널",
+        "대진항"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.4924716453072,
+      "lng": 128.427602383302,
+      "placeName": "대진시외버스종합터미널",
+      "address": "강원특별자치도 고성군 현내면 금강산로 196",
+      "placeUrl": "http://place.map.kakao.com/25504491"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:13.865Z"
+}

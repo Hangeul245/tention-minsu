@@ -1,0 +1,122 @@
+{
+  "id": "0tudfrbFsYk",
+  "title": "한국에서 가장 악명높다는 섬의 실체. 주민들은 정말 외부인을 감시할까?",
+  "date": "2026-07-23",
+  "tags": [
+    "신안",
+    "섬"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/0tudfrbFsYk/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "00:37",
+      "sec": 37,
+      "name": "목포항",
+      "area": "목포시",
+      "q": [
+        "목포항여객선터미널",
+        "목포연안여객선터미널",
+        "목포항"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.782017851535656,
+      "lng": 126.3842787613771,
+      "placeName": "목포연안여객선터미널",
+      "address": "전남광주통합특별시 목포시 해안로 182",
+      "placeUrl": "http://place.map.kakao.com/18377073"
+    },
+    {
+      "t": "02:52",
+      "sec": 172,
+      "name": "신의도",
+      "area": "신의면",
+      "q": [
+        "신의도"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.58326398628795,
+      "lng": 126.09108402228172,
+      "placeName": "신의도",
+      "address": "전남광주통합특별시 신안군 신의면 상태동리 829",
+      "placeUrl": "http://place.map.kakao.com/18376823"
+    },
+    {
+      "t": "07:49",
+      "sec": 469,
+      "name": "하의도",
+      "area": "하의면",
+      "q": [
+        "하의도"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.5977990281976,
+      "lng": 126.034165622253,
+      "placeName": "하의도",
+      "address": "전남광주통합특별시 신안군 하의면 어은리 73-4",
+      "placeUrl": "http://place.map.kakao.com/18376899"
+    },
+    {
+      "t": "13:03",
+      "sec": 783,
+      "name": "김대중 대통령 생가",
+      "area": "하의면",
+      "q": [
+        "김대중 대통령 생가",
+        "김대중생가"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.6318791646106,
+      "lng": 126.029648626135,
+      "placeName": "김대중대통령생가",
+      "address": "전남광주통합특별시 신안군 하의면 후광길 255",
+      "placeUrl": "http://place.map.kakao.com/10216197"
+    },
+    {
+      "t": "15:51",
+      "sec": 951,
+      "name": "하의도 큰바위얼굴",
+      "area": "하의면",
+      "q": [
+        "큰바위얼굴 하의도",
+        "큰바위얼굴"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.5687307933493,
+      "lng": 126.019703900916,
+      "placeName": "큰바위얼굴조망터",
+      "address": "전남광주통합특별시 신안군 하의면 어은리 산 318-1",
+      "placeUrl": "http://place.map.kakao.com/1075031608"
+    },
+    {
+      "t": "19:17",
+      "sec": 1157,
+      "name": "퍼플섬",
+      "area": "안좌면",
+      "q": [
+        "퍼플섬",
+        "반월도",
+        "박지도"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.7072833831892,
+      "lng": 126.129091687213,
+      "placeName": "박지도",
+      "address": "전남광주통합특별시 신안군 안좌면 박지리",
+      "placeUrl": "http://place.map.kakao.com/10406409"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:18.606Z"
+}

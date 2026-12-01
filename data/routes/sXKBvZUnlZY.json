@@ -1,0 +1,133 @@
+{
+  "id": "sXKBvZUnlZY",
+  "title": "북한에서 얼마나 내려와야 맥도날드가 나올까?",
+  "date": "2026-07-31",
+  "tags": [
+    "최전방",
+    "드라이브"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/sXKBvZUnlZY/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "02:30",
+      "sec": 150,
+      "name": "연천역",
+      "area": "연천군",
+      "q": [
+        "연천역"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.1006071628556,
+      "lng": 127.073673786091,
+      "placeName": "연천역 1호선",
+      "address": "경기 연천군 연천읍 연천로 275",
+      "placeUrl": "http://place.map.kakao.com/2057356921"
+    },
+    {
+      "t": "03:46",
+      "sec": 226,
+      "name": "전곡읍",
+      "area": "전곡읍",
+      "q": [
+        "전곡역"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.0245988904079,
+      "lng": 127.071368762676,
+      "placeName": "전곡역 (폐역)",
+      "address": "경기 연천군 전곡읍 전곡역로 75",
+      "placeUrl": "http://place.map.kakao.com/8060578"
+    },
+    {
+      "t": "05:44",
+      "sec": 344,
+      "name": "동두천",
+      "area": "동두천시",
+      "q": [
+        "동두천역"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.9276132662293,
+      "lng": 127.05492800053,
+      "placeName": "동두천역 1호선",
+      "address": "경기 동두천시 평화로 2687",
+      "placeUrl": "http://place.map.kakao.com/21160609"
+    },
+    {
+      "t": "07:59",
+      "sec": 479,
+      "name": "양주",
+      "area": "양주시",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.73580062615937,
+      "lng": 126.94281120338697,
+      "placeName": "송암스페이스센터",
+      "address": "경기 양주시 장흥면 권율로185번길 103",
+      "placeUrl": "http://place.map.kakao.com/7956717"
+    },
+    {
+      "t": "08:32",
+      "sec": 512,
+      "name": "의정부",
+      "area": "의정부시",
+      "q": [
+        "의정부역"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7378795089645,
+      "lng": 127.046119896907,
+      "placeName": "의정부역",
+      "address": "경기 의정부시 평화로 525",
+      "placeUrl": "http://place.map.kakao.com/1292619299"
+    },
+    {
+      "t": "10:43",
+      "sec": 643,
+      "name": "서울시청",
+      "area": "중구 서울",
+      "q": [
+        "서울특별시청",
+        "서울시청"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.56682420267543,
+      "lng": 126.978652258823,
+      "placeName": "서울특별시청",
+      "address": "서울 중구 세종대로 110",
+      "placeUrl": "http://place.map.kakao.com/8430129"
+    },
+    {
+      "t": "11:24",
+      "sec": 684,
+      "name": "북악팔각정",
+      "area": "종로구",
+      "q": [
+        "북악팔각정",
+        "팔각정 북악"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.601590273158,
+      "lng": 126.980658058024,
+      "placeName": "북악팔각정",
+      "address": "서울 종로구 북악산로 267",
+      "placeUrl": "http://place.map.kakao.com/8572077"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:15.138Z"
+}

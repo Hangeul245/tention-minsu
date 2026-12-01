@@ -1,0 +1,73 @@
+{
+  "id": "vpMLVxRzshI",
+  "title": "교도소 근처 아파트는 저렴할까?",
+  "date": "2026-10-02",
+  "tags": [
+    "임장"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/vpMLVxRzshI/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "00:35",
+      "sec": 35,
+      "name": "춘천교도소",
+      "area": "춘천시",
+      "q": [
+        "춘천교도소"
+      ],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 37.8814016908642,
+      "lng": 127.729772096166,
+      "address": "강원특별자치도 춘천시"
+    },
+    {
+      "t": "05:52",
+      "sec": 352,
+      "name": "청주교도소",
+      "area": "청주시",
+      "q": [
+        "청주교도소"
+      ],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 36.634663979678,
+      "lng": 127.488474273439,
+      "address": "충북 청주시"
+    },
+    {
+      "t": "12:54",
+      "sec": 774,
+      "name": "전주교도소",
+      "area": "전주시",
+      "q": [
+        "전주교도소"
+      ],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 35.8240731508767,
+      "lng": 127.148143800621,
+      "address": "전북특별자치도 전주시"
+    },
+    {
+      "t": "17:15",
+      "sec": 1035,
+      "name": "경북북부교도소 (청송)",
+      "area": "청송군",
+      "q": [
+        "경북북부교도소"
+      ],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 36.4362299589939,
+      "lng": 129.057070558406,
+      "address": "경북 청송군"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:07.806Z"
+}

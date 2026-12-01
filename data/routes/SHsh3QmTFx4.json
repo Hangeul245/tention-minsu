@@ -1,0 +1,32 @@
+{
+  "id": "SHsh3QmTFx4",
+  "title": "북한 근처에는 어떤 생명들이 살고 있을까?",
+  "date": "2026-03-04",
+  "tags": [
+    "최전방",
+    "차박"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/SHsh3QmTFx4/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "03:29",
+      "sec": 209,
+      "name": "평화의 댐 물문화관",
+      "area": "화천군",
+      "q": [
+        "평화의댐",
+        "평화의 댐"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.206523102919384,
+      "lng": 127.85011321957376,
+      "placeName": "평화의댐 오토캠핑장",
+      "address": "강원특별자치도 화천군 화천읍 비수구미길 145-145",
+      "placeUrl": "http://place.map.kakao.com/12611296"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:43.200Z"
+}

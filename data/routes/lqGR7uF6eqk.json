@@ -1,0 +1,250 @@
+{
+  "id": "lqGR7uF6eqk",
+  "title": "1700명의 시청자들과 100만원빵 술래잡기를 해봤습니다.",
+  "date": "2026-04-02",
+  "tags": [
+    "전국일주",
+    "챌린지"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/lqGR7uF6eqk/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "00:36",
+      "sec": 36,
+      "name": "원주",
+      "area": "원주시",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.2942500884713,
+      "lng": 127.788431048773,
+      "placeName": "반계리 은행나무",
+      "address": "강원특별자치도 원주시 문막읍 반계리 1495-1",
+      "placeUrl": "http://place.map.kakao.com/8312554"
+    },
+    {
+      "t": "06:02",
+      "sec": 362,
+      "name": "강릉 정동진",
+      "area": "강동면",
+      "q": [
+        "정동진역",
+        "정동진"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.691430132528666,
+      "lng": 129.03268957371495,
+      "placeName": "정동진역",
+      "address": "강원특별자치도 강릉시 강동면 정동역길 17",
+      "placeUrl": "http://place.map.kakao.com/1995540275"
+    },
+    {
+      "t": "08:14",
+      "sec": 494,
+      "name": "삼척해수욕장",
+      "area": "삼척시",
+      "q": [
+        "삼척해수욕장",
+        "삼척해변"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.4679249803602,
+      "lng": 129.169840592389,
+      "placeName": "삼척해변",
+      "address": "강원특별자치도 삼척시 갈천동 14-22",
+      "placeUrl": "http://place.map.kakao.com/7935331"
+    },
+    {
+      "t": "10:52",
+      "sec": 652,
+      "name": "울진",
+      "area": "울진군",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.95619752651078,
+      "lng": 129.37961624614192,
+      "placeName": "성류굴",
+      "address": "경북 울진군 근남면 구산리 산 30",
+      "placeUrl": "http://place.map.kakao.com/10487724"
+    },
+    {
+      "t": "10:52",
+      "sec": 652,
+      "name": "영양",
+      "area": "영양군",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.7254984662317,
+      "lng": 129.224879125841,
+      "placeName": "영양자작나무숲 안내센터",
+      "address": "경북 영양군 수비면 자작나무길 79",
+      "placeUrl": "http://place.map.kakao.com/592606957"
+    },
+    {
+      "t": "10:52",
+      "sec": 652,
+      "name": "청송",
+      "area": "청송군",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.389350453351845,
+      "lng": 129.16239400732408,
+      "placeName": "주봉",
+      "address": "경북 청송군 주왕산면 상의리 산 8-1",
+      "placeUrl": "http://place.map.kakao.com/10797664"
+    },
+    {
+      "t": "12:28",
+      "sec": 748,
+      "name": "대구",
+      "area": "대구광역시",
+      "q": [],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 35.8713802646199,
+      "lng": 128.601805491072,
+      "address": "대구"
+    },
+    {
+      "t": "15:06",
+      "sec": 906,
+      "name": "부산시민공원",
+      "area": "부산진구",
+      "q": [
+        "부산시민공원"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.1683562959139,
+      "lng": 129.057403818219,
+      "placeName": "부산시민공원",
+      "address": "부산 부산진구 시민공원로 73",
+      "placeUrl": "http://place.map.kakao.com/11585715"
+    },
+    {
+      "t": "22:29",
+      "sec": 1349,
+      "name": "광주 전남대",
+      "area": "북구 광주",
+      "q": [
+        "전남대학교"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.17596181776418,
+      "lng": 126.9085652963471,
+      "placeName": "전남대학교 광주캠퍼스",
+      "address": "전남광주통합특별시 북구 용봉로 77",
+      "placeUrl": "http://place.map.kakao.com/9928123"
+    },
+    {
+      "t": "22:29",
+      "sec": 1349,
+      "name": "장성",
+      "area": "장성군",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.444410667847,
+      "lng": 126.749070276783,
+      "placeName": "국립방장산자연휴양림",
+      "address": "전남광주통합특별시 장성군 북이면 죽청리 산 70-1",
+      "placeUrl": "http://place.map.kakao.com/7895344"
+    },
+    {
+      "t": "24:35",
+      "sec": 1475,
+      "name": "익산",
+      "area": "익산시",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.0124162512757,
+      "lng": 127.031276915824,
+      "placeName": "익산미륵사지",
+      "address": "전북특별자치도 익산시 금마면 기양리 32-2",
+      "placeUrl": "http://place.map.kakao.com/7890451"
+    },
+    {
+      "t": "27:31",
+      "sec": 1651,
+      "name": "군산",
+      "area": "군산시",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.8106890647466,
+      "lng": 126.410505924295,
+      "placeName": "선유도",
+      "address": "전북특별자치도 군산시 옥도면 선유도리",
+      "placeUrl": "http://place.map.kakao.com/14864632"
+    },
+    {
+      "t": "31:10",
+      "sec": 1870,
+      "name": "조치원역",
+      "area": "조치원읍",
+      "q": [
+        "조치원역"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.60107993189985,
+      "lng": 127.29626722125276,
+      "placeName": "조치원역",
+      "address": "세종특별자치시 조치원읍 으뜸길 215",
+      "placeUrl": "http://place.map.kakao.com/8082473"
+    },
+    {
+      "t": "31:10",
+      "sec": 1870,
+      "name": "충주 탄금호",
+      "area": "충주시",
+      "q": [
+        "탄금호",
+        "탄금공원"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.0327488562243,
+      "lng": 127.855972051272,
+      "placeName": "충주탄금호펜션",
+      "address": "충북 충주시 중앙탑면 반천뒷길 11",
+      "placeUrl": "http://place.map.kakao.com/1896272109"
+    },
+    {
+      "t": "34:08",
+      "sec": 2048,
+      "name": "서울",
+      "area": "서울특별시",
+      "q": [],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 37.5668260046608,
+      "lng": 126.978652258309,
+      "address": "서울"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:42.464Z"
+}

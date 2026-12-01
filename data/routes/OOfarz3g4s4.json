@@ -1,0 +1,115 @@
+{
+  "id": "OOfarz3g4s4",
+  "title": "정은아 고마해라. 마이 무따 아이가.",
+  "date": "2025-08-29",
+  "tags": [
+    "교동도",
+    "섬"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/OOfarz3g4s4/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "00:54",
+      "sec": 54,
+      "name": "교동대교",
+      "area": "교동면",
+      "q": [
+        "교동대교"
+      ],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 37.7845285796273,
+      "lng": 126.283014815298,
+      "address": "인천 강화군 교동면"
+    },
+    {
+      "t": "03:40",
+      "sec": 220,
+      "name": "교동읍성",
+      "area": "교동면",
+      "q": [
+        "교동읍성"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.76870301460793,
+      "lng": 126.29563851913997,
+      "placeName": "교동읍성",
+      "address": "인천 강화군 교동면 교동남로212번길 24-4",
+      "placeUrl": "http://place.map.kakao.com/8230507"
+    },
+    {
+      "t": "04:27",
+      "sec": 267,
+      "name": "대룡시장",
+      "area": "교동면",
+      "q": [
+        "대룡시장"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.78215438797638,
+      "lng": 126.27958459778283,
+      "placeName": "교동대룡시장",
+      "address": "인천 강화군 교동면 대룡리 460-2",
+      "placeUrl": "http://place.map.kakao.com/1554511104"
+    },
+    {
+      "t": "07:19",
+      "sec": 439,
+      "name": "화개산 전망대",
+      "area": "교동면",
+      "q": [
+        "화개정원",
+        "화개산"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.783728185066124,
+      "lng": 126.28920135052374,
+      "placeName": "화개정원",
+      "address": "인천 강화군 교동면 고구리 산 236-6",
+      "placeUrl": "http://place.map.kakao.com/498303415"
+    },
+    {
+      "t": "09:29",
+      "sec": 569,
+      "name": "난정저수지",
+      "area": "교동면",
+      "q": [
+        "난정저수지"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.78337718776379,
+      "lng": 126.22605827073453,
+      "placeName": "난정저수지",
+      "address": "인천 강화군 교동면 난정리 306",
+      "placeUrl": "http://place.map.kakao.com/11304534"
+    },
+    {
+      "t": "14:03",
+      "sec": 843,
+      "name": "교동 망향대",
+      "area": "교동면",
+      "q": [
+        "망향대"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.8127554535891,
+      "lng": 126.2483835456471,
+      "placeName": "교동도 망향대",
+      "address": "인천 강화군 교동면 지석리 산 70",
+      "placeUrl": "http://place.map.kakao.com/1164285913"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:59.239Z"
+}

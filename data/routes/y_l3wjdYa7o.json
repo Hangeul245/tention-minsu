@@ -1,0 +1,166 @@
+{
+  "id": "y_l3wjdYa7o",
+  "title": "북한과 가장 가까운 치킨집은 어디일까?",
+  "date": "2026-05-30",
+  "tags": [
+    "최전방",
+    "드라이브"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/y_l3wjdYa7o/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "00:44",
+      "sec": 44,
+      "name": "연천 최전방 치킨집",
+      "area": "연천군",
+      "q": [],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 38.0965222523366,
+      "lng": 127.075355784687,
+      "address": "경기 연천군"
+    },
+    {
+      "t": "01:53",
+      "sec": 113,
+      "name": "철원 대마리",
+      "area": "철원읍",
+      "q": [
+        "대마리"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2574304452421,
+      "lng": 127.166430987934,
+      "placeName": "백마고지역",
+      "address": "강원특별자치도 철원군 철원읍 평화로 3591",
+      "placeUrl": "http://place.map.kakao.com/18502294"
+    },
+    {
+      "t": "03:07",
+      "sec": 187,
+      "name": "철원 고석정",
+      "area": "동송읍",
+      "q": [
+        "고석정"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.185262491597896,
+      "lng": 127.28795429038924,
+      "placeName": "고석정",
+      "address": "강원특별자치도 철원군 동송읍 장흥리 725-13",
+      "placeUrl": "http://place.map.kakao.com/8176583"
+    },
+    {
+      "t": "04:14",
+      "sec": 254,
+      "name": "철원 김화읍",
+      "area": "철원군",
+      "q": [
+        "김화읍"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2453167769948,
+      "lng": 127.369121450398,
+      "placeName": "DMZ 평화의 길 17코스",
+      "address": "강원특별자치도 철원군 김화읍 청양리 1449-2",
+      "placeUrl": "http://place.map.kakao.com/907052640"
+    },
+    {
+      "t": "07:33",
+      "sec": 453,
+      "name": "철원 와수리",
+      "area": "서면 철원",
+      "q": [
+        "와수리"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2318312973081,
+      "lng": 127.43099553104,
+      "placeName": "와수천",
+      "address": "강원특별자치도 철원군 서면 와수리 1961",
+      "placeUrl": "http://place.map.kakao.com/504134404"
+    },
+    {
+      "t": "09:22",
+      "sec": 562,
+      "name": "화천 상서면",
+      "area": "화천군",
+      "q": [
+        "상서면",
+        "산양리"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.1334503159608,
+      "lng": 127.676181165252,
+      "placeName": "DMZ 평화의 길 21코스",
+      "address": "강원특별자치도 화천군 상서면 신대리 840",
+      "placeUrl": "http://place.map.kakao.com/1113227895"
+    },
+    {
+      "t": "14:41",
+      "sec": 881,
+      "name": "평화의 댐",
+      "area": "화천군",
+      "q": [
+        "평화의댐",
+        "평화의 댐"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.206523102919384,
+      "lng": 127.85011321957376,
+      "placeName": "평화의댐 오토캠핑장",
+      "address": "강원특별자치도 화천군 화천읍 비수구미길 145-145",
+      "placeUrl": "http://place.map.kakao.com/12611296"
+    },
+    {
+      "t": "16:17",
+      "sec": 977,
+      "name": "양구 해안면 (펀치볼)",
+      "area": "양구군",
+      "q": [
+        "해안면",
+        "펀치볼"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2882746790787,
+      "lng": 128.143418369818,
+      "placeName": "펀치볼",
+      "address": "강원특별자치도 양구군 해안면 후리",
+      "placeUrl": "http://place.map.kakao.com/8113079"
+    },
+    {
+      "t": "19:21",
+      "sec": 1161,
+      "name": "양구읍",
+      "area": "양구군",
+      "q": [
+        "양구읍"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.13061249799105,
+      "lng": 127.982760869518,
+      "placeName": "한반도섬",
+      "address": "강원특별자치도 양구군 양구읍 한반도섬길 76",
+      "placeUrl": "http://place.map.kakao.com/8599511"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:27.375Z"
+}

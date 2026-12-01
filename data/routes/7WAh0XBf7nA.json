@@ -1,0 +1,100 @@
+{
+  "id": "7WAh0XBf7nA",
+  "title": "북한 근처 역세권 아파트는 얼마일까?",
+  "date": "2026-09-22",
+  "tags": [
+    "연천",
+    "임장"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/7WAh0XBf7nA/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "00:21",
+      "sec": 21,
+      "name": "청산역",
+      "area": "연천군",
+      "q": [
+        "청산역"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.9950890028797,
+      "lng": 127.074273958107,
+      "placeName": "청산역 1호선",
+      "address": "경기 연천군 청산면 학담로 46",
+      "placeUrl": "http://place.map.kakao.com/1701587971"
+    },
+    {
+      "t": "02:16",
+      "sec": 136,
+      "name": "전곡역",
+      "area": "전곡읍",
+      "q": [
+        "전곡역"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.0245988904079,
+      "lng": 127.071368762676,
+      "placeName": "전곡역 (폐역)",
+      "address": "경기 연천군 전곡읍 전곡역로 75",
+      "placeUrl": "http://place.map.kakao.com/8060578"
+    },
+    {
+      "t": "07:20",
+      "sec": 440,
+      "name": "전곡 석미모닝파크",
+      "area": "전곡읍",
+      "q": [
+        "석미모닝파크"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.02631626996763,
+      "lng": 127.07248886583899,
+      "placeName": "석미모닝파크아파트",
+      "address": "경기 연천군 전곡읍 선사로 419",
+      "placeUrl": "http://place.map.kakao.com/11343673"
+    },
+    {
+      "t": "13:18",
+      "sec": 798,
+      "name": "연천역",
+      "area": "연천군",
+      "q": [
+        "연천역"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.1006071628556,
+      "lng": 127.073673786091,
+      "placeName": "연천역 1호선",
+      "address": "경기 연천군 연천읍 연천로 275",
+      "placeUrl": "http://place.map.kakao.com/2057356921"
+    },
+    {
+      "t": "16:11",
+      "sec": 971,
+      "name": "당포성",
+      "area": "미산면",
+      "q": [
+        "당포성",
+        "연천 당포성"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.0231277684141,
+      "lng": 126.985877776443,
+      "placeName": "연천당포성",
+      "address": "경기 연천군 미산면 동이리 778",
+      "placeUrl": "http://place.map.kakao.com/12559305"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:09.081Z"
+}

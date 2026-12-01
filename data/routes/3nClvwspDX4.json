@@ -1,0 +1,72 @@
+{
+  "id": "3nClvwspDX4",
+  "title": "대한민국 도로는 북한 앞에서 어떻게 끝날까?",
+  "date": "2026-06-23",
+  "tags": [
+    "최전방",
+    "DMZ"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/3nClvwspDX4/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "00:41",
+      "sec": 41,
+      "name": "철원 국도 3호선의 끝",
+      "area": "철원군",
+      "q": [],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 38.1467919880831,
+      "lng": 127.313379851684,
+      "address": "강원특별자치도 철원군"
+    },
+    {
+      "t": "05:50",
+      "sec": 350,
+      "name": "용양보 습지",
+      "area": "김화읍",
+      "q": [
+        "용양보"
+      ],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 38.2498053653871,
+      "lng": 127.421185539773,
+      "address": "강원특별자치도 철원군 김화읍"
+    },
+    {
+      "t": "08:05",
+      "sec": 485,
+      "name": "양구 최북단 도로",
+      "area": "양구군",
+      "q": [],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 38.1100012808234,
+      "lng": 127.989950629015,
+      "address": "강원특별자치도 양구군"
+    },
+    {
+      "t": "11:32",
+      "sec": 692,
+      "name": "파주 통일대교",
+      "area": "파주시",
+      "q": [
+        "통일대교"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.902460481333854,
+      "lng": 126.74377916215005,
+      "placeName": "통일대교",
+      "address": "경기 파주시 문산읍 마정리 1066-1",
+      "placeUrl": "http://place.map.kakao.com/8106684"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:25.178Z"
+}

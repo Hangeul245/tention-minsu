@@ -1,0 +1,70 @@
+{
+  "id": "yup4IRmXeXk",
+  "title": "북한 근처 오션뷰 아파트 가격은 얼마일까?",
+  "date": "2026-10-27",
+  "tags": [
+    "고성",
+    "임장"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/yup4IRmXeXk/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "01:07",
+      "sec": 67,
+      "name": "봉포·천진해변",
+      "area": "토성면",
+      "q": [
+        "천진해수욕장",
+        "천진해변",
+        "봉포해수욕장"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.25993755726572,
+      "lng": 128.56070764866394,
+      "placeName": "천진해변",
+      "address": "강원특별자치도 고성군 토성면 천진리",
+      "placeUrl": "http://place.map.kakao.com/10851632"
+    },
+    {
+      "t": "06:42",
+      "sec": 402,
+      "name": "아야진 해변",
+      "area": "토성면",
+      "q": [
+        "아야진해수욕장",
+        "아야진해변",
+        "아야진항"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2768350126307,
+      "lng": 128.553373007462,
+      "placeName": "아야진해수욕장",
+      "address": "강원특별자치도 고성군 토성면 아야진리",
+      "placeUrl": "http://place.map.kakao.com/7990660"
+    },
+    {
+      "t": "11:24",
+      "sec": 684,
+      "name": "거진읍내",
+      "area": "고성군 강원",
+      "q": [
+        "거진항",
+        "거진읍"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.4458860914893,
+      "lng": 128.459195562025,
+      "placeName": "거진항",
+      "address": "강원특별자치도 고성군 거진읍 거진항1길 62-3",
+      "placeUrl": "http://place.map.kakao.com/25038175"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:02.836Z"
+}

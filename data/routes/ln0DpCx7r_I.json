@@ -1,0 +1,177 @@
+{
+  "id": "ln0DpCx7r_I",
+  "title": "북한 근처 마을에도 24시간 편의점이 열릴까?",
+  "date": "2026-06-10",
+  "tags": [
+    "최전방",
+    "야간드라이브"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/ln0DpCx7r_I/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "name": "교동도 (교동대교)",
+      "area": "교동면",
+      "q": [
+        "교동대교"
+      ],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 37.7845285796273,
+      "lng": 126.283014815298,
+      "address": "인천 강화군 교동면"
+    },
+    {
+      "t": "02:50",
+      "sec": 170,
+      "name": "김포 최전방 편의점",
+      "area": "하성면",
+      "q": [],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 37.7201465113611,
+      "lng": 126.631238316931,
+      "address": "경기 김포시 하성면"
+    },
+    {
+      "t": "05:25",
+      "sec": 325,
+      "name": "임진각",
+      "area": "문산읍",
+      "q": [
+        "임진각",
+        "임진각관광지"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.89002487572572,
+      "lng": 126.74054022766998,
+      "placeName": "임진각관광지",
+      "address": "경기 파주시 문산읍 마정리 1325-2",
+      "placeUrl": "http://place.map.kakao.com/8055098"
+    },
+    {
+      "t": "07:42",
+      "sec": 462,
+      "name": "연천 도신리",
+      "area": "연천군",
+      "q": [
+        "도신리"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.15761971756108,
+      "lng": 127.09350539025243,
+      "placeName": "평화누리길 12코스(통일이음길)",
+      "address": "경기 연천군 신서면 도신리 925-4",
+      "placeUrl": "http://place.map.kakao.com/26558703"
+    },
+    {
+      "t": "11:23",
+      "sec": 683,
+      "name": "철원 와수리",
+      "area": "서면 철원",
+      "q": [
+        "와수리"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2318312973081,
+      "lng": 127.43099553104,
+      "placeName": "와수천",
+      "address": "강원특별자치도 철원군 서면 와수리 1961",
+      "placeUrl": "http://place.map.kakao.com/504134404"
+    },
+    {
+      "t": "15:15",
+      "sec": 915,
+      "name": "화천 사창리",
+      "area": "사내면",
+      "q": [
+        "사창리"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.0632096318202,
+      "lng": 127.526160116785,
+      "placeName": "사창천",
+      "address": "강원특별자치도 화천군 사내면 사창리",
+      "placeUrl": "http://place.map.kakao.com/18410548"
+    },
+    {
+      "t": "17:22",
+      "sec": 1042,
+      "name": "양구",
+      "area": "양구군",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.232759998157725,
+      "lng": 127.98194123902937,
+      "placeName": "두타연",
+      "address": "강원특별자치도 양구군 방산면 고방산리 391",
+      "placeUrl": "http://place.map.kakao.com/17358634"
+    },
+    {
+      "t": "18:28",
+      "sec": 1108,
+      "name": "인제",
+      "area": "인제군",
+      "q": [],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.988190793167696,
+      "lng": 128.19898760828082,
+      "placeName": "원대리자작나무숲",
+      "address": "강원특별자치도 인제군 인제읍 원대리 산 75-22",
+      "placeUrl": "http://place.map.kakao.com/27301455"
+    },
+    {
+      "t": "20:01",
+      "sec": 1201,
+      "name": "진부령",
+      "area": "간성읍",
+      "q": [
+        "진부령"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2953382189066,
+      "lng": 128.364447416743,
+      "placeName": "진부령유원지",
+      "address": "강원특별자치도 고성군 간성읍 진부리",
+      "placeUrl": "http://place.map.kakao.com/11156530"
+    },
+    {
+      "t": "20:50",
+      "sec": 1250,
+      "name": "송지호 해수욕장",
+      "area": "죽왕면",
+      "q": [
+        "송지호해수욕장",
+        "송지호해변",
+        "송지호"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.330684523846,
+      "lng": 128.52791763044,
+      "placeName": "송지호해수욕장",
+      "address": "강원특별자치도 고성군 죽왕면 오호리 8",
+      "placeUrl": "http://place.map.kakao.com/7954247"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:30.299Z"
+}

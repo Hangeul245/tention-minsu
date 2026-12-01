@@ -1,0 +1,467 @@
+{
+  "id": "edcmEBDDzjc",
+  "title": "북한을 못 지나가서 한반도를 직접 그려봤습니다.",
+  "date": "2025-12-12",
+  "tags": [
+    "챌린지",
+    "한반도일주"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/edcmEBDDzjc/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "",
+      "sec": 0,
+      "name": "신안산대학교 (신의주)",
+      "area": "단원구",
+      "q": [
+        "신안산대학교"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.312716458485035,
+      "lng": 126.80796960766644,
+      "placeName": "신안산대학교",
+      "address": "경기 안산시 단원구 신안산대학로 135",
+      "placeUrl": "http://place.map.kakao.com/17084183"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "봉안대교",
+      "area": "남양주시",
+      "q": [
+        "봉안대교"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.53023375201767,
+      "lng": 127.28703287341366,
+      "placeName": "봉안대교",
+      "address": "경기 남양주시 조안면 능내리 518-95",
+      "placeUrl": "http://place.map.kakao.com/15240864"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "청평그린휴게소 (중강읍)",
+      "area": "청평면",
+      "q": [
+        "청평그린휴게소"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7183403076848,
+      "lng": 127.402011910898,
+      "placeName": "청평그린휴게소",
+      "address": "경기 가평군 청평면 경춘로 530",
+      "placeUrl": "http://place.map.kakao.com/663205596"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "설악IC교차로",
+      "area": "설악면",
+      "q": [
+        "설악나들목",
+        "설악IC"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.6696309102942,
+      "lng": 127.495617447954,
+      "placeName": "설악IC",
+      "address": "경기 가평군 설악면 신천리",
+      "placeUrl": "http://place.map.kakao.com/7948783"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "두미4교차로",
+      "area": "설악면",
+      "q": [
+        "두미4교차로"
+      ],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 37.675800962675,
+      "lng": 127.494710840944,
+      "address": "경기 가평군 설악면"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "군자숯불닭갈비 (백두산)",
+      "area": "홍천군",
+      "q": [
+        "군자숯불닭갈비"
+      ],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 37.697167316273,
+      "lng": 127.888684130433,
+      "address": "강원특별자치도 홍천군"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "합강정휴게소 (온성군)",
+      "area": "인제읍",
+      "q": [
+        "합강정휴게소",
+        "합강정"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.0775627767482,
+      "lng": 128.186062853004,
+      "placeName": "합강정휴게소",
+      "address": "강원특별자치도 인제군 인제읍 설악로 2254",
+      "placeUrl": "http://place.map.kakao.com/23794918"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "기린초등학교 (선봉군)",
+      "area": "기린면",
+      "q": [
+        "기린초등학교"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.9587939529411,
+      "lng": 128.319742688786,
+      "placeName": "기린 초등학교",
+      "address": "강원특별자치도 인제군 기린면 기린로 76",
+      "placeUrl": "http://place.map.kakao.com/10212986"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "서석면 체육공원",
+      "area": "홍천군",
+      "q": [
+        "서석면체육공원",
+        "서석면"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7181878202362,
+      "lng": 128.17344091698,
+      "placeName": "서석면체육공원",
+      "address": "강원특별자치도 홍천군 서석면 풍암리 1074-16",
+      "placeUrl": "http://place.map.kakao.com/17384762"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "포동2리마을회관",
+      "area": "횡성군",
+      "q": [
+        "포동2리마을회관",
+        "포동리"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5539118944794,
+      "lng": 128.096501327035,
+      "placeName": "포동2리마을회관",
+      "address": "강원특별자치도 횡성군 갑천면 청정로 151",
+      "placeUrl": "http://place.map.kakao.com/22731793"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "강천주유소",
+      "area": "여주시",
+      "q": [
+        "강천주유소"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.2799474195982,
+      "lng": 127.702888707659,
+      "placeName": "강천주유소",
+      "address": "경기 여주시 강천면 강문로 460",
+      "placeUrl": "http://place.map.kakao.com/10127904"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "가야해물칼국수 (문천시)",
+      "area": "충주시",
+      "q": [
+        "가야해물칼국수"
+      ],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 36.9910490160218,
+      "lng": 127.925961035784,
+      "address": "충북 충주시"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "임마누엘교회",
+      "area": "문경시",
+      "q": [],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 36.5865273680411,
+      "lng": 128.186771917242,
+      "address": "경북 문경시"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "경북대학교 상주캠퍼스",
+      "area": "상주시",
+      "q": [
+        "경북대학교 상주캠퍼스",
+        "경북대학교상주캠퍼스"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.37867991380023,
+      "lng": 128.1448311067946,
+      "placeName": "경북대학교 상주캠퍼스",
+      "address": "경북 상주시 경상대로 2559",
+      "placeUrl": "http://place.map.kakao.com/8187666"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "이디야커피 김천시청점",
+      "area": "김천시",
+      "q": [
+        "이디야커피 김천시청점"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.1380531854646,
+      "lng": 128.116744806079,
+      "placeName": "이디야커피 김천시청점",
+      "address": "경북 김천시 시청로 107",
+      "placeUrl": "http://place.map.kakao.com/722987269"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "구미교 (부산광역시)",
+      "area": "구미시",
+      "q": [
+        "구미교"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.130904243803755,
+      "lng": 128.3397630045098,
+      "placeName": "구미교",
+      "address": "경북 구미시 지산동 847-1",
+      "placeUrl": "http://place.map.kakao.com/8191744"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "월곡휴게소식당",
+      "area": "영동군",
+      "q": [
+        "월곡휴게소"
+      ],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 36.1749928212643,
+      "lng": 127.783438619236,
+      "address": "충북 영동군"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "연석산&숲",
+      "area": "완주군",
+      "q": [
+        "연석산"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.90732184913308,
+      "lng": 127.33174207715327,
+      "placeName": "연석산",
+      "address": "전북특별자치도 완주군 동상면 사봉리 산 144-15",
+      "placeUrl": "http://place.map.kakao.com/8000627"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "대둔산숲속휴게소",
+      "area": "운주면",
+      "q": [
+        "대둔산"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.11662742911978,
+      "lng": 127.32976457262953,
+      "placeName": "대둔산케이블카",
+      "address": "전북특별자치도 완주군 운주면 대둔산공원길 55",
+      "placeUrl": "http://place.map.kakao.com/10251979"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "솔바람수변공원 (태안군)",
+      "area": "논산시",
+      "q": [
+        "솔바람수변공원"
+      ],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 36.1871836043026,
+      "lng": 127.098734690891,
+      "address": "충남 논산시"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "신탄진역",
+      "area": "대덕구",
+      "q": [
+        "신탄진역"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.44967221884842,
+      "lng": 127.42861910696047,
+      "placeName": "신탄진역",
+      "address": "대전 대덕구 신탄진로 807",
+      "placeUrl": "http://place.map.kakao.com/10604169"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "풍세교차로 (옹진군)",
+      "area": "동남구 천안",
+      "q": [
+        "풍세교차로",
+        "풍세면"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.7323268271751,
+      "lng": 127.131903704327,
+      "placeName": "풍세교차로",
+      "address": "충남 천안시 동남구 풍세면 보성리",
+      "placeUrl": "http://place.map.kakao.com/15139093"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "염치휴게소",
+      "area": "아산시",
+      "q": [
+        "염치휴게소",
+        "염치읍"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.8389322502131,
+      "lng": 126.966606154871,
+      "placeName": "염치휴게소",
+      "address": "충남 아산시 염치읍 아산로 724",
+      "placeUrl": "http://place.map.kakao.com/987606110"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "소모 아산둔포주유소",
+      "area": "아산시",
+      "q": [
+        "둔포면"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.897279192732945,
+      "lng": 127.01842114502008,
+      "placeName": "윤보선대통령생가",
+      "address": "충남 아산시 둔포면 해위길52번길 29",
+      "placeUrl": "http://place.map.kakao.com/8050939"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "은실근린공원",
+      "area": "평택시",
+      "q": [
+        "은실근린공원"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.006568042341506,
+      "lng": 127.08192888052885,
+      "placeName": "은실공원 (2026년 하반기 예정)",
+      "address": "경기 평택시 세교동 산 86-1",
+      "placeUrl": "http://place.map.kakao.com/1292573482"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "오산종합운동장",
+      "area": "오산시",
+      "q": [
+        "오산종합운동장",
+        "오산시종합운동장"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.1572740186912,
+      "lng": 127.073256170173,
+      "placeName": "오산종합운동장",
+      "address": "경기 오산시 경기동로 15",
+      "placeUrl": "http://place.map.kakao.com/10639059"
+    },
+    {
+      "t": "",
+      "sec": 0,
+      "name": "신안산대학교 (신의주)",
+      "area": "단원구",
+      "q": [
+        "신안산대학교"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.312716458485035,
+      "lng": 126.80796960766644,
+      "placeName": "신안산대학교",
+      "address": "경기 안산시 단원구 신안산대학로 135",
+      "placeUrl": "http://place.map.kakao.com/17084183"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:10:08.350Z"
+}

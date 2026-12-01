@@ -1,0 +1,210 @@
+{
+  "id": "_hDUHSQdE6s",
+  "title": "북한 때문에 막혀버린 해안도로의 끝은 어떤 모습일까?",
+  "date": "2026-07-07",
+  "tags": [
+    "동해안",
+    "7번국도"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/_hDUHSQdE6s/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "02:05",
+      "sec": 125,
+      "name": "삼척 고포마을",
+      "area": "원덕읍",
+      "q": [
+        "고포마을",
+        "고포해변"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.1451695361772,
+      "lng": 129.361362616137,
+      "placeName": "고포마을",
+      "address": "강원특별자치도 삼척시 원덕읍 월천리",
+      "placeUrl": "http://place.map.kakao.com/12652241"
+    },
+    {
+      "t": "03:01",
+      "sec": 181,
+      "name": "새천년해안도로 스카이워크",
+      "area": "삼척시",
+      "q": [
+        "삼척해상케이블카",
+        "새천년해안유원지",
+        "새천년도로"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.28911646950862,
+      "lng": 129.3082554090972,
+      "placeName": "삼척해상케이블카 용화역",
+      "address": "강원특별자치도 삼척시 근덕면 삼척로 2154-31",
+      "placeUrl": "http://place.map.kakao.com/1832162456"
+    },
+    {
+      "t": "05:09",
+      "sec": 309,
+      "name": "동해 어달항",
+      "area": "동해시",
+      "q": [
+        "어달항"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5614896322872,
+      "lng": 129.120466313082,
+      "placeName": "어달항",
+      "address": "강원특별자치도 동해시 어달동",
+      "placeUrl": "http://place.map.kakao.com/8461217"
+    },
+    {
+      "t": "06:17",
+      "sec": 377,
+      "name": "강릉 안인진 (통일공원)",
+      "area": "강동면",
+      "q": [
+        "강릉통일공원",
+        "통일공원 강릉",
+        "안인진"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7200300033938,
+      "lng": 128.997426331926,
+      "placeName": "강릉통일공원",
+      "address": "강원특별자치도 강릉시 강동면 율곡로 1715-38",
+      "placeUrl": "http://place.map.kakao.com/12464380"
+    },
+    {
+      "t": "11:45",
+      "sec": 705,
+      "name": "속초 엑스포타워",
+      "area": "속초시",
+      "q": [
+        "속초엑스포타워",
+        "엑스포타워"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.19156836895128,
+      "lng": 128.58344153100978,
+      "placeName": "피노디아 엑스포타워",
+      "address": "강원특별자치도 속초시 조양동 1544-1",
+      "placeUrl": "http://place.map.kakao.com/12697671"
+    },
+    {
+      "t": "11:45",
+      "sec": 705,
+      "name": "속초 등대전망대",
+      "area": "속초시",
+      "q": [
+        "속초등대전망대",
+        "영금정"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.213644730027674,
+      "lng": 128.6003073880754,
+      "placeName": "속초등대",
+      "address": "강원특별자치도 속초시 영랑동 1-7",
+      "placeUrl": "http://place.map.kakao.com/7952590"
+    },
+    {
+      "t": "14:04",
+      "sec": 844,
+      "name": "아야진 해변",
+      "area": "토성면",
+      "q": [
+        "아야진해수욕장",
+        "아야진항"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2768350126307,
+      "lng": 128.553373007462,
+      "placeName": "아야진해수욕장",
+      "address": "강원특별자치도 고성군 토성면 아야진리",
+      "placeUrl": "http://place.map.kakao.com/7990660"
+    },
+    {
+      "t": "16:47",
+      "sec": 1007,
+      "name": "화진포의 성 (김일성 별장)",
+      "area": "현내면",
+      "q": [
+        "화진포의성",
+        "화진포의 성",
+        "김일성별장"
+      ],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 38.4943416559629,
+      "lng": 128.427309190762,
+      "address": "강원특별자치도 고성군 현내면"
+    },
+    {
+      "t": "17:48",
+      "sec": 1068,
+      "name": "통일안보공원 (출입신고소)",
+      "area": "현내면",
+      "q": [
+        "통일안보공원"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.5146206810916,
+      "lng": 128.417184617099,
+      "placeName": "통일안보공원",
+      "address": "강원특별자치도 고성군 현내면 금강산로 481",
+      "placeUrl": "http://place.map.kakao.com/48416555"
+    },
+    {
+      "t": "18:26",
+      "sec": 1106,
+      "name": "고성 통일전망대",
+      "area": "현내면",
+      "q": [
+        "고성통일전망대",
+        "통일전망대 고성"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.5141367534926,
+      "lng": 128.419358069379,
+      "placeName": "통일전망대주유소",
+      "address": "강원특별자치도 고성군 현내면 금강산로 474",
+      "placeUrl": "http://place.map.kakao.com/11413665"
+    },
+    {
+      "t": "19:47",
+      "sec": 1187,
+      "name": "DMZ박물관",
+      "area": "현내면",
+      "q": [
+        "DMZ박물관"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.57625559782013,
+      "lng": 128.38256802397572,
+      "placeName": "DMZ박물관",
+      "address": "강원특별자치도 고성군 현내면 통일전망대로 369",
+      "placeUrl": "http://place.map.kakao.com/23794385"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:23.094Z"
+}

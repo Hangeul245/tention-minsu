@@ -1,0 +1,67 @@
+{
+  "id": "2_qRijBkBH8",
+  "title": "사설 탐정 VS 일반인. 술래잡기하면 누가 이길까?",
+  "date": "2026-03-14",
+  "tags": [
+    "챌린지"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/2_qRijBkBH8/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "02:28",
+      "sec": 148,
+      "name": "노들섬",
+      "area": "용산구",
+      "q": [
+        "노들섬"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.51766013568054,
+      "lng": 126.95803386590158,
+      "placeName": "노들섬",
+      "address": "서울 용산구 양녕로 445",
+      "placeUrl": "http://place.map.kakao.com/8252248"
+    },
+    {
+      "t": "04:39",
+      "sec": 279,
+      "name": "오두산 통일전망대",
+      "area": "탄현면",
+      "q": [
+        "오두산통일전망대",
+        "오두산 통일전망대"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.773276135695816,
+      "lng": 126.67722749484203,
+      "placeName": "오두산통일전망대",
+      "address": "경기 파주시 탄현면 필승로 369",
+      "placeUrl": "http://place.map.kakao.com/12458133"
+    },
+    {
+      "t": "08:53",
+      "sec": 533,
+      "name": "헤이리 마을",
+      "area": "탄현면",
+      "q": [
+        "헤이리예술마을",
+        "헤이리마을",
+        "헤이리"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.788040908736896,
+      "lng": 126.69930440147027,
+      "placeName": "헤이리예술마을",
+      "address": "경기 파주시 탄현면 헤이리마을길 70-21",
+      "placeUrl": "http://place.map.kakao.com/8616522"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:43.200Z"
+}

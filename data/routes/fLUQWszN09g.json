@@ -1,0 +1,185 @@
+{
+  "id": "fLUQWszN09g",
+  "title": "100시간 동안 고속도로에 갇히면 생기는 일. (절대 따라하지 마세요.)",
+  "date": "2025-09-30",
+  "tags": [
+    "고속도로",
+    "휴게소"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/fLUQWszN09g/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "00:36",
+      "sec": 36,
+      "name": "안산휴게소 (영동고속도로)",
+      "area": "안산시",
+      "q": [
+        "안산휴게소"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.3511829729205,
+      "lng": 126.818641332338,
+      "placeName": "안산휴게소 양방향",
+      "address": "경기 안산시 단원구 영동고속도로 15",
+      "placeUrl": "http://place.map.kakao.com/2118593899"
+    },
+    {
+      "t": "07:44",
+      "sec": 464,
+      "name": "옥산휴게소",
+      "area": "옥산면",
+      "q": [
+        "옥산휴게소"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.6576720529966,
+      "lng": 127.36977697969643,
+      "placeName": "옥산휴게소 부산방향",
+      "address": "충북 청주시 흥덕구 옥산면 경부고속도로 309",
+      "placeUrl": "http://place.map.kakao.com/11187503"
+    },
+    {
+      "t": "09:12",
+      "sec": 552,
+      "name": "추풍령휴게소",
+      "area": "추풍령면",
+      "q": [
+        "추풍령휴게소"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.2106057003962,
+      "lng": 127.98863599848,
+      "placeName": "추풍령졸음쉼터 부산방향",
+      "address": "충북 영동군 추풍령면 추풍령리 604-2",
+      "placeUrl": "http://place.map.kakao.com/452319256"
+    },
+    {
+      "t": "09:48",
+      "sec": 588,
+      "name": "경부고속도로 준공기념탑",
+      "area": "추풍령면",
+      "q": [
+        "경부고속도로 준공기념탑",
+        "준공기념탑"
+      ],
+      "access": "unknown",
+      "precision": "area",
+      "status": "review",
+      "lat": 36.2145778815498,
+      "lng": 127.99863671673,
+      "address": "충북 영동군 추풍령면"
+    },
+    {
+      "t": "12:02",
+      "sec": 722,
+      "name": "경주휴게소",
+      "area": "경주시",
+      "q": [
+        "경주휴게소"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.723736057312955,
+      "lng": 129.19236077712694,
+      "placeName": "경주휴게소 부산방향",
+      "address": "경북 경주시 내남면 경부고속도로 59",
+      "placeUrl": "http://place.map.kakao.com/8178612"
+    },
+    {
+      "t": "16:08",
+      "sec": 968,
+      "name": "문경휴게소",
+      "area": "문경시",
+      "q": [
+        "문경휴게소"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.620680449887,
+      "lng": 128.149820411221,
+      "placeName": "문경휴게소 창원방향",
+      "address": "경북 문경시 중부내륙고속도로 173",
+      "placeUrl": "http://place.map.kakao.com/11426713"
+    },
+    {
+      "t": "17:15",
+      "sec": 1035,
+      "name": "덕평자연휴게소",
+      "area": "이천시",
+      "q": [
+        "덕평자연휴게소",
+        "덕평휴게소"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.241339424505625,
+      "lng": 127.3898467270533,
+      "placeName": "덕평자연휴게소 양방향",
+      "address": "경기 이천시 마장면 덕이로154번길 287-76",
+      "placeUrl": "http://place.map.kakao.com/8256624"
+    },
+    {
+      "t": "21:25",
+      "sec": 1285,
+      "name": "죽전휴게소",
+      "area": "수지구",
+      "q": [
+        "죽전휴게소"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.3324026187663,
+      "lng": 127.104776752218,
+      "placeName": "죽전휴게소 서울방향",
+      "address": "경기 용인시 수지구 경부고속도로 400",
+      "placeUrl": "http://place.map.kakao.com/11426785"
+    },
+    {
+      "t": "23:07",
+      "sec": 1387,
+      "name": "마장휴게소",
+      "area": "마장면",
+      "q": [
+        "마장휴게소",
+        "이천마장휴게소"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.2631722179583,
+      "lng": 127.407322496615,
+      "placeName": "마장프리미엄휴게소 하남방향",
+      "address": "경기 이천시 마장면 중부고속도로 82",
+      "placeUrl": "http://place.map.kakao.com/19357044"
+    },
+    {
+      "t": "27:42",
+      "sec": 1662,
+      "name": "처인휴게소",
+      "area": "처인구",
+      "q": [
+        "처인휴게소"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.34031346575175,
+      "lng": 127.22033897679161,
+      "placeName": "처인휴게소 양방향",
+      "address": "경기 용인시 처인구 모현읍 곡현로619번길 36",
+      "placeUrl": "http://place.map.kakao.com/1786522318"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:55.281Z"
+}

@@ -1,0 +1,209 @@
+{
+  "id": "Fih2fo3mMpw",
+  "title": "직접 가보기 애매한 제주도 코스. 대신 돌아보고 왔습니다.",
+  "date": "2025-12-01",
+  "tags": [
+    "제주",
+    "해안도로"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/Fih2fo3mMpw/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "00:41",
+      "sec": 41,
+      "name": "삼양 해안도로",
+      "area": "제주시",
+      "q": [
+        "삼양해수욕장",
+        "삼양검은모래해변"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.5258670153237,
+      "lng": 126.585537319057,
+      "placeName": "삼양해수욕장",
+      "address": "제주특별자치도 제주시 삼양이동 1960-4",
+      "placeUrl": "http://place.map.kakao.com/7934984"
+    },
+    {
+      "t": "00:53",
+      "sec": 53,
+      "name": "용담-이호 해안도로",
+      "area": "제주시",
+      "q": [
+        "용담해안도로",
+        "이호테우해수욕장"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.5158270736255,
+      "lng": 126.50956060325,
+      "placeName": "용담해안도로",
+      "address": "제주특별자치도 제주시 용담삼동 496",
+      "placeUrl": "http://place.map.kakao.com/8013248"
+    },
+    {
+      "t": "02:43",
+      "sec": 163,
+      "name": "귀덕 해안도로",
+      "area": "한림읍",
+      "q": [
+        "귀덕리",
+        "귀덕"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.4439890305215,
+      "lng": 126.287459086914,
+      "placeName": "귀덕해안도로",
+      "address": "제주특별자치도 제주시 한림읍 한림해안로 738",
+      "placeUrl": "http://place.map.kakao.com/26142595"
+    },
+    {
+      "t": "04:40",
+      "sec": 280,
+      "name": "협재 & 금능 해수욕장",
+      "area": "한림읍",
+      "q": [
+        "협재해수욕장",
+        "금능해수욕장"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.394314495016246,
+      "lng": 126.23965234966808,
+      "placeName": "협재해수욕장",
+      "address": "제주특별자치도 제주시 한림읍 협재리",
+      "placeUrl": "http://place.map.kakao.com/8159415"
+    },
+    {
+      "t": "05:09",
+      "sec": 309,
+      "name": "신창 풍차 해안도로",
+      "area": "한경면",
+      "q": [
+        "신창풍차해안도로",
+        "신창리"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.343081026740045,
+      "lng": 126.17420604655737,
+      "placeName": "신창풍차해안도로",
+      "address": "제주특별자치도 제주시 한경면 신창리 1322-1",
+      "placeUrl": "http://place.map.kakao.com/26239274"
+    },
+    {
+      "t": "06:46",
+      "sec": 406,
+      "name": "송악산",
+      "area": "대정읍",
+      "q": [
+        "송악산"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.19908293934712,
+      "lng": 126.28979142753593,
+      "placeName": "송악산",
+      "address": "제주특별자치도 서귀포시 대정읍 상모리 산 2",
+      "placeUrl": "http://place.map.kakao.com/7956367"
+    },
+    {
+      "t": "09:03",
+      "sec": 543,
+      "name": "사계 해안도로",
+      "area": "안덕면",
+      "q": [
+        "사계해변",
+        "사계리"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.2286582703756,
+      "lng": 126.3085978558,
+      "placeName": "사계해변",
+      "address": "제주특별자치도 서귀포시 안덕면 사계리",
+      "placeUrl": "http://place.map.kakao.com/11055702"
+    },
+    {
+      "t": "12:31",
+      "sec": 751,
+      "name": "섭지코지",
+      "area": "성산읍",
+      "q": [
+        "섭지코지"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.4239380655993,
+      "lng": 126.930609241011,
+      "placeName": "섭지코지",
+      "address": "제주특별자치도 서귀포시 성산읍 섭지코지로 107",
+      "placeUrl": "http://place.map.kakao.com/8413659"
+    },
+    {
+      "t": "13:45",
+      "sec": 825,
+      "name": "성산일출봉",
+      "area": "성산읍",
+      "q": [
+        "성산일출봉"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.4591349705437,
+      "lng": 126.940537521366,
+      "placeName": "성산일출봉",
+      "address": "제주특별자치도 서귀포시 성산읍 성산리 78",
+      "placeUrl": "http://place.map.kakao.com/25285071"
+    },
+    {
+      "t": "14:35",
+      "sec": 875,
+      "name": "종달리 해변 도로",
+      "area": "구좌읍",
+      "q": [
+        "종달리"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.46427438809239,
+      "lng": 126.83652239658699,
+      "placeName": "제주레일바이크",
+      "address": "제주특별자치도 제주시 구좌읍 용눈이오름로 641",
+      "placeUrl": "http://place.map.kakao.com/21777957"
+    },
+    {
+      "t": "16:13",
+      "sec": 973,
+      "name": "월정리 해안도로",
+      "area": "구좌읍",
+      "q": [
+        "월정리해수욕장",
+        "월정리해변",
+        "월정리"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.556469394054,
+      "lng": 126.795805057888,
+      "placeName": "월정리해수욕장",
+      "address": "제주특별자치도 제주시 구좌읍 월정리 33-3",
+      "placeUrl": "http://place.map.kakao.com/17600274"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:49.344Z"
+}

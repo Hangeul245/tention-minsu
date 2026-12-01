@@ -1,0 +1,66 @@
+{
+  "id": "TZOWwoXbK2Q",
+  "title": "이 동네 버스가 제일 험하다 해서 와봤는데... 실망입니다.",
+  "date": "2026-01-24",
+  "tags": [
+    "대중교통",
+    "천안"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/TZOWwoXbK2Q/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "00:32",
+      "sec": 32,
+      "name": "병천면",
+      "area": "동남구 천안",
+      "q": [
+        "병천순대거리",
+        "병천면"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.75999144715513,
+      "lng": 127.29791431805428,
+      "placeName": "병천순대거리",
+      "address": "충남 천안시 동남구 병천면 병천리 178-2",
+      "placeUrl": "http://place.map.kakao.com/12706757"
+    },
+    {
+      "t": "01:26",
+      "sec": 86,
+      "name": "학화 할머니 호두과자",
+      "area": "동남구 천안",
+      "q": [
+        "학화할머니호두과자"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.80893920971591,
+      "lng": 127.14770168599819,
+      "placeName": "할머니학화호도과자 천안역점",
+      "address": "충남 천안시 동남구 대흥로 233",
+      "placeUrl": "http://place.map.kakao.com/1036426287"
+    },
+    {
+      "t": "13:44",
+      "sec": 824,
+      "name": "천안역",
+      "area": "천안시",
+      "q": [
+        "천안역"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.80907913057255,
+      "lng": 127.14677293470254,
+      "placeName": "천안역",
+      "address": "충남 천안시 동남구 대흥로 239",
+      "placeUrl": "http://place.map.kakao.com/23150933"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:43.941Z"
+}

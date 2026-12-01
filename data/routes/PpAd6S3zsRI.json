@@ -1,0 +1,102 @@
+{
+  "id": "PpAd6S3zsRI",
+  "title": "도로가 끊어진 북한 근처 숙소는 어떤 곳일까?",
+  "date": "2026-09-11",
+  "tags": [
+    "김포",
+    "강화",
+    "교동도"
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/PpAd6S3zsRI/hqdefault.jpg",
+  "stops": [
+    {
+      "t": "03:21",
+      "sec": 201,
+      "name": "애기봉 평화생태공원",
+      "area": "하성면",
+      "q": [
+        "애기봉평화생태공원",
+        "애기봉"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7445152745348,
+      "lng": 126.594842020725,
+      "placeName": "애기봉평화생태공원 매표소",
+      "address": "경기 김포시 하성면 가금리 193-7",
+      "placeUrl": "http://place.map.kakao.com/902998021"
+    },
+    {
+      "t": "09:12",
+      "sec": 552,
+      "name": "강화 평화전망대",
+      "area": "강화군",
+      "q": [
+        "강화평화전망대"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.8265155381068,
+      "lng": 126.432998866596,
+      "placeName": "강화제적봉 평화전망대",
+      "address": "인천 강화군 양사면 전망대로 797",
+      "placeUrl": "http://place.map.kakao.com/15539898"
+    },
+    {
+      "t": "11:56",
+      "sec": 716,
+      "name": "강화 스페인마을",
+      "area": "강화군",
+      "q": [
+        "스페인마을 강화"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.6361834718292,
+      "lng": 126.373360157356,
+      "placeName": "스페인마을",
+      "address": "인천 강화군 화도면 해안남로 2677-21",
+      "placeUrl": "http://place.map.kakao.com/30496793"
+    },
+    {
+      "t": "19:45",
+      "sec": 1185,
+      "name": "화개산 모노레일",
+      "area": "교동면",
+      "q": [
+        "화개정원",
+        "화개산"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.783728185066124,
+      "lng": 126.28920135052374,
+      "placeName": "화개정원",
+      "address": "인천 강화군 교동면 고구리 산 236-6",
+      "placeUrl": "http://place.map.kakao.com/498303415"
+    },
+    {
+      "t": "21:12",
+      "sec": 1272,
+      "name": "대룡시장",
+      "area": "교동면",
+      "q": [
+        "대룡시장"
+      ],
+      "access": "unknown",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.78215438797638,
+      "lng": 126.27958459778283,
+      "placeName": "교동대룡시장",
+      "address": "인천 강화군 교동면 대룡리 460-2",
+      "placeUrl": "http://place.map.kakao.com/1554511104"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-01T15:09:10.340Z"
+}
