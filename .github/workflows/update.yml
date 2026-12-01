@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -53,5 +55,6 @@ jobs:
             echo "변경 없음"
           else
             git commit -m "새 영상 루트 자동 추가"
+            git pull --rebase -X theirs origin main
             git push
           fi
