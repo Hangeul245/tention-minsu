@@ -81,14 +81,15 @@ async function callModel(model: string, body: unknown): Promise<Response> {
   });
 }
 
-async function generate(parts: unknown[], lowRes: boolean): Promise<GeminiStop[]> {
+/** Gemini 에 JSON 응답을 요청하는 공통 함수 (무료 한도 재시도, 모델 자동 대체 포함) */
+export async function generateJson<T>(parts: unknown[], responseSchema: unknown, lowRes = false): Promise<T> {
   const models = [env("GEMINI_MODEL", false) || "gemini-flash-latest", ...FALLBACK_MODELS];
   const body = {
     contents: [{ role: "user", parts }],
     generationConfig: {
       temperature: 0.2,
       responseMimeType: "application/json",
-      responseSchema: schema,
+      responseSchema,
       ...(lowRes ? { mediaResolution: "MEDIA_RESOLUTION_LOW" } : {}),
     },
   };
@@ -100,9 +101,7 @@ async function generate(parts: unknown[], lowRes: boolean): Promise<GeminiStop[]
       if (res.ok) {
         const data = (await res.json()) as { candidates?: { content?: { parts?: { text?: string }[] } }[] };
         const text = data.candidates?.[0]?.content?.parts?.map((p) => p.text ?? "").join("") ?? "";
-        const parsed = JSON.parse(text) as { stops: GeminiStop[] };
-        console.log(`  (모델: ${model})`);
-        return parsed.stops ?? [];
+        return JSON.parse(text) as T;
       }
       lastError = `${model} ${res.status}: ${(await res.text()).slice(0, 500)}`;
       if (res.status === 429 && attempt === 0) {
@@ -116,6 +115,11 @@ async function generate(parts: unknown[], lowRes: boolean): Promise<GeminiStop[]
     if (!lastError.includes(" 404:")) break;
   }
   throw new Error(lastError);
+}
+
+async function generate(parts: unknown[], lowRes: boolean): Promise<GeminiStop[]> {
+  const parsed = await generateJson<{ stops: GeminiStop[] }>(parts, schema, lowRes);
+  return parsed.stops ?? [];
 }
 
 /**

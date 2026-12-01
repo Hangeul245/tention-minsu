@@ -25,11 +25,20 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <small>억텐션 루트 손민수</small>
             </Link>
             <a className="header-link" href="https://www.youtube.com/@%EC%96%B5%ED%85%90%EC%85%98" target="_blank" rel="noreferrer">
-              억텐션 채널 ↗
+              억텐션 채널
             </a>
           </div>
         </header>
         <main>{children}</main>
+        <footer className="site-footer">
+          <div className="wrap">
+            영상과 루트의 원작자는{" "}
+            <a href="https://www.youtube.com/@%EC%96%B5%ED%85%90%EC%85%98" target="_blank" rel="noreferrer">
+              억텐션
+            </a>
+            입니다. 이 사이트는 팬이 만든 비공식 루트 모음이에요. 지점 위치는 AI가 정리해서 틀릴 수 있어요.
+          </div>
+        </footer>
       </body>
     </html>
   );

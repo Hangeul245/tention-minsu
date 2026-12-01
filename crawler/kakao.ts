@@ -33,8 +33,18 @@ async function call<T>(path: string, params: Record<string, string>): Promise<T>
   return res.json() as Promise<T>;
 }
 
-export async function searchKeyword(query: string): Promise<KakaoPlace[]> {
-  const data = await call<{ documents: KakaoPlace[] }>("keyword.json", { query, size: "15" });
+/** near 를 주면 그 좌표 반경(최대 20km) 안에서만 찾는다 */
+export async function searchKeyword(
+  query: string,
+  near?: { lat: number; lng: number; radiusM?: number },
+): Promise<KakaoPlace[]> {
+  const params: Record<string, string> = { query, size: "15" };
+  if (near) {
+    params.x = String(near.lng);
+    params.y = String(near.lat);
+    params.radius = String(Math.min(near.radiusM ?? 20000, 20000));
+  }
+  const data = await call<{ documents: KakaoPlace[] }>("keyword.json", params);
   return data.documents;
 }
 

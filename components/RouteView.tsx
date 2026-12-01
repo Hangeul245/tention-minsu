@@ -63,7 +63,7 @@ export default function RouteView({ route, siteUrl }: { route: Route; siteUrl: s
 
       <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
         <div className="panel nav-box">
-          <h2>이 루트 그대로 출발하기</h2>
+          <h2>이 루트 그대로 출발</h2>
           {segs.length === 0 && <p className="nav-hint">아직 좌표가 확정된 지점이 없어요.</p>}
           {segs.map((s, i) => (
             <div className="seg" key={i}>
@@ -86,9 +86,9 @@ export default function RouteView({ route, siteUrl }: { route: Route; siteUrl: s
           )}
           {!isMobile && segs.length > 0 && <p className="nav-hint">네이버지도는 휴대폰 앱에서만 열려요. 이 페이지를 휴대폰으로 열어주세요.</p>}
           {restricted && (
-            <p className="nav-hint">⚠️ 투어나 출입 신청이 필요한 지점이 있어요. 내비가 안내해도 일반 차량은 들어갈 수 없는 구간이 있으니 확인하고 출발하세요.</p>
+            <p className="nav-hint warn">투어나 출입 신청이 필요한 지점이 있어요. 내비가 안내해도 일반 차량은 들어갈 수 없는 구간이 있으니 확인하고 출발하세요.</p>
           )}
-          {approx && <p className="nav-hint">점선 동그라미 지점은 정확한 장소를 못 찾아서 그 지역 중심으로 찍은 대략적인 위치예요.</p>}
+          {approx && <p className="nav-hint">점선 원 지점은 정확한 장소를 못 찾아서 그 지역 중심으로 찍은 대략적인 위치예요.</p>}
         </div>
 
         <div className="panel">

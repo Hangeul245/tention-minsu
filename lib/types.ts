@@ -31,6 +31,8 @@ export interface Stop {
   /** AI가 판단한 근거나 메모 */
   note?: string;
   confidence?: number;
+  /** AI 자동 검수를 마친 시각 (있으면 다시 검수하지 않음) */
+  aiChecked?: string;
 }
 
 export interface Chapter {

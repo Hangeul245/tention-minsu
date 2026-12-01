@@ -20,7 +20,7 @@ export default function VideoGrid({ items }: { items: VideoItem[] }) {
   const topTags = useMemo(() => {
     const count = new Map<string, number>();
     items.forEach((v) => v.tags.forEach((t) => count.set(t, (count.get(t) ?? 0) + 1)));
-    return [...count.entries()].sort((a, b) => b[1] - a[1]).slice(0, 10).map(([t]) => t);
+    return [...count.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8).map(([t]) => t);
   }, [items]);
 
   const shown = items.filter((v) => {
@@ -55,13 +55,13 @@ export default function VideoGrid({ items }: { items: VideoItem[] }) {
             <div className="thumb">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={v.thumbnail} alt="" loading="lazy" />
-              <span className="stop-count">{v.stopCount}개 지점</span>
+              <span className="stop-count">{v.stopCount}곳</span>
             </div>
             <div className="card-body">
               <div className="card-title">{v.title}</div>
               <div className="route-line">{v.path}</div>
               <div className="card-meta">
-                <span>{v.date}</span>
+                <span>{v.date.replaceAll("-", ".")}</span>
                 {v.tags.slice(0, 3).map((t) => (
                   <span key={t} className="tag">
                     {t}

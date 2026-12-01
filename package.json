@@ -10,6 +10,7 @@
     "seed": "tsx crawler/seed.ts",
     "ingest": "tsx crawler/ingest.ts",
     "check-new": "tsx crawler/check-new.ts",
+    "verify": "tsx crawler/verify.ts",
     "test:chapters": "tsx crawler/test-chapters.ts"
   },
   "dependencies": {

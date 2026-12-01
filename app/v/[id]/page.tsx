@@ -33,14 +33,14 @@ export default async function RoutePage({ params }: { params: Promise<{ id: stri
         </Link>
         <h1>{route.title}</h1>
         <div className="card-meta">
-          <span>{route.date}</span>
+          <span>{route.date.replaceAll("-", ".")}</span>
           {route.tags.map((t) => (
             <span key={t} className="tag">
               {t}
             </span>
           ))}
           <a className="mini-link" href={`https://www.youtube.com/watch?v=${route.id}`} target="_blank" rel="noreferrer">
-            유튜브에서 보기 ↗
+            유튜브에서 보기
           </a>
         </div>
       </div>

@@ -99,9 +99,9 @@ export default function KakaoMap({ points, active, onSelect, onMapClick, height 
     const line = new maps.Polyline({
       path,
       strokeWeight: 4,
-      strokeColor: "#1f4e9c",
-      strokeOpacity: 0.55,
-      strokeStyle: "shortdash",
+      strokeColor: "#e3262e",
+      strokeOpacity: 0.7,
+      strokeStyle: "solid",
     });
     line.setMap(map.current);
     layers.current.push(line);
