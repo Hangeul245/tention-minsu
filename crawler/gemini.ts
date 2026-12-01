@@ -1,0 +1,154 @@
+import type { Chapter } from "../lib/types";
+import { env } from "./env";
+import type { DraftStop } from "./geocode";
+import type { VideoInfo } from "./youtube";
+
+const BASE = "https://generativelanguage.googleapis.com/v1beta/models";
+const FALLBACK_MODELS = ["gemini-3.6-flash", "gemini-3.5-flash-lite"];
+
+const schema = {
+  type: "OBJECT",
+  properties: {
+    stops: {
+      type: "ARRAY",
+      items: {
+        type: "OBJECT",
+        properties: {
+          t: { type: "STRING", description: "이 장소가 나오는 영상 시간 MM:SS (가능하면 챕터 시작 시간)" },
+          name: { type: "STRING", description: "사람이 읽을 짧은 장소 이름. 예: '철원 국도 3호선 종점'" },
+          area: { type: "STRING", description: "시/군/구 또는 읍/면 이름 하나. 예: '철원군', '김화읍', '파주시'" },
+          queries: {
+            type: "ARRAY",
+            items: { type: "STRING" },
+            description: "카카오맵 장소 검색에 그대로 넣을 검색어, 정확한 것부터. 예: ['통일대교'], ['용양보']",
+          },
+          access: {
+            type: "STRING",
+            enum: ["open", "tour", "restricted", "unknown"],
+            description: "open=일반 차량 진입 가능, tour=투어·출입 신청 필요(민통선 안 등), restricted=출입 통제, unknown=모름",
+          },
+          confidence: { type: "NUMBER", description: "위치를 얼마나 확신하는지 0~1" },
+          evidence: { type: "STRING", description: "근거: 자막에서 들은 말, 화면 속 표지판·이정표·내비 화면 등" },
+        },
+        required: ["t", "name", "area", "queries", "access", "confidence", "evidence"],
+      },
+    },
+  },
+  required: ["stops"],
+};
+
+function buildPrompt(video: VideoInfo, chapters: Chapter[], withVideo: boolean): string {
+  const chapterText = chapters.length
+    ? chapters.map((c) => `${c.t} ${c.region ? `[${c.region}] ` : ""}${c.title}`).join("\n")
+    : "(타임라인 없음)";
+  return `너는 한국 드라이브·여행 유튜버 '억텐션'의 영상에서 실제로 방문한 장소를 뽑아 지도 루트를 만드는 도우미야.
+${withVideo ? "첨부한 영상의 말(자막)과 화면(도로 표지판, 이정표, 간판, 내비게이션 화면)을 근거로 삼아." : "영상은 볼 수 없으니 제목, 설명란, 타임라인만 보고 판단해. 확실하지 않으면 confidence를 낮게 줘."}
+
+[제목]
+${video.title}
+
+[타임라인]
+${chapterText}
+
+[설명란]
+${video.description.slice(0, 3000)}
+
+규칙:
+- 영상 순서대로, 실제로 차를 타고 들른 지점만 넣어. 인트로·마무리·잡담 챕터처럼 장소가 아닌 것은 빼.
+- 한 챕터에 장소가 여러 곳이면 나눠도 되고, 같은 장소가 이어지면 하나로 합쳐.
+- [철원] 같은 대괄호는 지역 구분이야. 다음 대괄호가 나오기 전까지 같은 지역으로 봐.
+- queries 에는 카카오맵에서 검색했을 때 바로 그 장소가 나올 만한 공식 이름을 넣어 (다리, 댐, 습지, 휴게소, 식당 상호, 해변 이름 등).
+  도로 끝이나 이름 없는 지점처럼 검색어가 없으면 빈 배열로 두고 area 를 최대한 좁게 써.
+- 민통선·DMZ 안쪽처럼 일반인이 마음대로 못 들어가는 곳은 access 를 tour 나 restricted 로 표시해.
+- 지어내지 마. 근거가 약하면 confidence 를 0.5 아래로 줘.`;
+}
+
+interface GeminiStop {
+  t: string;
+  name: string;
+  area: string;
+  queries: string[];
+  access: DraftStop["access"];
+  confidence: number;
+  evidence: string;
+}
+
+async function callModel(model: string, body: unknown): Promise<Response> {
+  return fetch(`${BASE}/${model}:generateContent`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "x-goog-api-key": env("GEMINI_API_KEY") },
+    body: JSON.stringify(body),
+  });
+}
+
+async function generate(parts: unknown[], lowRes: boolean): Promise<GeminiStop[]> {
+  const models = [env("GEMINI_MODEL", false) || "gemini-flash-latest", ...FALLBACK_MODELS];
+  const body = {
+    contents: [{ role: "user", parts }],
+    generationConfig: {
+      temperature: 0.2,
+      responseMimeType: "application/json",
+      responseSchema: schema,
+      ...(lowRes ? { mediaResolution: "MEDIA_RESOLUTION_LOW" } : {}),
+    },
+  };
+
+  let lastError = "";
+  for (const model of models) {
+    for (let attempt = 0; attempt < 2; attempt++) {
+      const res = await callModel(model, body);
+      if (res.ok) {
+        const data = (await res.json()) as { candidates?: { content?: { parts?: { text?: string }[] } }[] };
+        const text = data.candidates?.[0]?.content?.parts?.map((p) => p.text ?? "").join("") ?? "";
+        const parsed = JSON.parse(text) as { stops: GeminiStop[] };
+        console.log(`  (모델: ${model})`);
+        return parsed.stops ?? [];
+      }
+      lastError = `${model} ${res.status}: ${(await res.text()).slice(0, 500)}`;
+      if (res.status === 429 && attempt === 0) {
+        console.log("  무료 한도에 걸려서 40초 기다렸다가 다시 시도해요...");
+        await new Promise((r) => setTimeout(r, 40_000));
+        continue;
+      }
+      break;
+    }
+    // 모델이 없으면(404) 다음 모델로, 그 외 오류는 바로 위로 던짐
+    if (!lastError.includes(" 404:")) break;
+  }
+  throw new Error(lastError);
+}
+
+/**
+ * 영상을 Gemini 에 보여주고 방문 장소를 뽑는다.
+ * 영상 분석이 실패하면(길이 제한, 할당량 등) 제목·설명란만으로 다시 시도한다.
+ */
+export async function extractStops(video: VideoInfo, chapters: Chapter[]): Promise<DraftStop[]> {
+  const url = `https://www.youtube.com/watch?v=${video.id}`;
+  let stops: GeminiStop[];
+  let withVideo = true;
+  try {
+    try {
+      stops = await generate([{ fileData: { fileUri: url } }, { text: buildPrompt(video, chapters, true) }], true);
+    } catch (e) {
+      // 일부 모델은 mediaResolution 을 지원하지 않음
+      if (String(e).includes("400") && String(e).toLowerCase().includes("resolution")) {
+        stops = await generate([{ fileData: { fileUri: url } }, { text: buildPrompt(video, chapters, true) }], false);
+      } else throw e;
+    }
+  } catch (e) {
+    console.warn(`  영상 분석 실패 → 설명란만으로 다시 시도합니다.\n  ${String(e).slice(0, 300)}`);
+    withVideo = false;
+    stops = await generate([{ text: buildPrompt(video, chapters, false) }], false);
+  }
+
+  return stops.map((s) => ({
+    t: s.t,
+    name: s.name,
+    area: s.area || undefined,
+    q: s.queries?.filter(Boolean) ?? [],
+    access: s.access,
+    // 영상을 못 보고 추측한 결과는 확신도를 깎아서 검수로 보내지게
+    confidence: withVideo ? s.confidence : Math.min(s.confidence, 0.5),
+    note: s.evidence,
+  }));
+}

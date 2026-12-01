@@ -1,0 +1,53 @@
+/** 일반 차량으로 갈 수 있는지 */
+export type Access = "open" | "tour" | "restricted" | "unknown";
+
+/**
+ * place  : 장소 검색으로 정확히 찾은 좌표
+ * area   : 장소를 못 찾아서 시/군/읍면 중심 좌표로 대신한 것 (대략적인 위치)
+ * manual : 관리자가 검수 화면에서 직접 찍은 좌표
+ * none   : 좌표 없음
+ */
+export type Precision = "place" | "area" | "manual" | "none";
+
+/** auto: 자동 확정 / review: 검수 필요 / approved: 사람이 확인함 */
+export type StopStatus = "auto" | "review" | "approved";
+
+export interface Stop {
+  /** 영상 속 시간 "MM:SS" 또는 "H:MM:SS" */
+  t: string;
+  sec: number;
+  name: string;
+  area?: string;
+  /** 카카오 키워드 검색에 넣을 검색어 후보 (앞에 있을수록 우선) */
+  q?: string[];
+  lat?: number;
+  lng?: number;
+  placeName?: string;
+  address?: string;
+  placeUrl?: string;
+  precision: Precision;
+  status: StopStatus;
+  access: Access;
+  /** AI가 판단한 근거나 메모 */
+  note?: string;
+  confidence?: number;
+}
+
+export interface Chapter {
+  t: string;
+  sec: number;
+  title: string;
+  region?: string;
+}
+
+export interface Route {
+  id: string;
+  title: string;
+  date: string;
+  tags: string[];
+  thumbnail?: string;
+  chapters?: Chapter[];
+  stops: Stop[];
+  source: "curated" | "ai";
+  updatedAt: string;
+}
