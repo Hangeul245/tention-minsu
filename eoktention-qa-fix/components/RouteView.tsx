@@ -1,0 +1,146 @@
+"use client";
+
+import { useEffect, useMemo, useState } from "react";
+import type { Route, Stop } from "@/lib/types";
+import { kakaoToUrl, naverToUrl, segments } from "@/lib/links";
+import KakaoMap, { type MapPoint } from "./KakaoMap";
+
+function AccessBadge({ stop }: { stop: Stop }) {
+  if (stop.access === "tour") return <span className="badge badge-tour">투어·출입신청 필요</span>;
+  if (stop.access === "restricted") return <span className="badge badge-restricted">출입 통제</span>;
+  return null;
+}
+
+export default function RouteView({ route, siteUrl }: { route: Route; siteUrl: string }) {
+  const [active, setActive] = useState<number | null>(null);
+  const [start, setStart] = useState<{ sec: number; n: number } | null>(null);
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    setIsMobile(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent));
+  }, []);
+
+  const points: MapPoint[] = useMemo(
+    () =>
+      route.stops.flatMap((s, i) =>
+        s.lat !== undefined && s.lng !== undefined
+          ? [{ key: i, label: String(i + 1), lat: s.lat, lng: s.lng, approx: s.precision === "area" && !s.areaLevel }]
+          : [],
+      ),
+    [route.stops],
+  );
+
+  const segs = useMemo(() => segments(route.stops, siteUrl), [route.stops, siteUrl]);
+  const restricted = route.stops.some((s) => s.access === "tour" || s.access === "restricted");
+  const approx = route.stops.some((s) => s.precision === "area" && !s.areaLevel);
+
+  const playerSrc = start
+    ? `https://www.youtube-nocookie.com/embed/${route.id}?start=${start.sec}&autoplay=1&rel=0#${start.n}`
+    : `https://www.youtube-nocookie.com/embed/${route.id}?rel=0`;
+
+  function select(i: number, play = false) {
+    setActive(i);
+    if (play) setStart((prev) => ({ sec: route.stops[i].sec, n: (prev?.n ?? 0) + 1 }));
+  }
+
+  return (
+    <div className="layout">
+      <div className="sticky">
+        <div className="panel">
+          <iframe
+            key={start?.n ?? 0}
+            className="player"
+            src={playerSrc}
+            title={route.title}
+            allow="autoplay; encrypted-media; picture-in-picture"
+            allowFullScreen
+          />
+        </div>
+        <div className="panel">
+          <KakaoMap points={points} active={active} onSelect={(k) => select(k)} />
+        </div>
+      </div>
+
+      <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
+        <div className="panel nav-box">
+          <h2>이 루트 그대로 출발</h2>
+          {segs.length === 0 && <p className="nav-hint">아직 좌표가 확정된 지점이 없어요.</p>}
+          {segs.map((s, i) => (
+            <div className="seg" key={i}>
+              <span className="seg-label">{segs.length > 1 ? `${i + 1}구간` : "전체"} {s.from}→{s.to}</span>
+              <a className="btn btn-kakao" href={s.kakao} target="_blank" rel="noreferrer">
+                카카오맵
+              </a>
+              <a
+                className="btn btn-naver"
+                href={s.naver}
+                aria-disabled={!isMobile}
+                title={isMobile ? "" : "네이버지도 앱이 깔린 휴대폰에서 눌러주세요"}
+              >
+                네이버지도
+              </a>
+            </div>
+          ))}
+          {segs.length > 1 && (
+            <p className="nav-hint">길찾기 한 번에 경유지를 5개까지만 넣을 수 있어서 구간을 나눴어요. 한 구간이 끝나면 다음 구간을 눌러주세요.</p>
+          )}
+          {!isMobile && segs.length > 0 && <p className="nav-hint">네이버지도는 휴대폰 앱에서만 열려요. 이 페이지를 휴대폰으로 열어주세요.</p>}
+          {restricted && (
+            <p className="nav-hint warn">투어나 출입 신청이 필요한 지점이 있어요. 내비가 안내해도 일반 차량은 들어갈 수 없는 구간이 있으니 확인하고 출발하세요.</p>
+          )}
+          {approx && <p className="nav-hint">점선 원 지점은 정확한 장소를 못 찾아서 그 지역 중심으로 찍은 대략적인 위치예요.</p>}
+        </div>
+
+        <div className="panel">
+          <ol className="stops">
+            {route.stops.map((s, i) => {
+              const located = s.lat !== undefined && s.lng !== undefined;
+              const target = located ? { name: s.placeName ?? s.name, lat: s.lat!, lng: s.lng! } : null;
+              return (
+                <li key={i} className={`stop ${active === i ? "active" : ""}`} onClick={() => select(i)}>
+                  <span className={`num ${s.precision === "area" && !s.areaLevel ? "area" : !located ? "none" : ""}`}>{i + 1}</span>
+                  <div>
+                    <div className="stop-name">{s.name}</div>
+                    {(s.placeName || s.address) && (
+                      <div className="stop-sub">
+                        {s.placeName && s.placeName !== s.name ? `${s.placeName} · ` : ""}
+                        {s.address}
+                      </div>
+                    )}
+                    <div className="stop-row">
+                      <button
+                        className="time"
+                        style={{ border: 0, cursor: "pointer" }}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          select(i, true);
+                        }}
+                        title="이 장면부터 영상 재생"
+                      >
+                        ▶ {s.t}
+                      </button>
+                      <AccessBadge stop={s} />
+                      {s.precision === "area" && <span className="badge badge-approx">{s.areaLevel ? "지역 전체" : "대략적인 위치"}</span>}
+                      {target && (
+                        <>
+                          <a className="mini-link" href={kakaoToUrl(target)} target="_blank" rel="noreferrer" onClick={(e) => e.stopPropagation()}>
+                            여기로 카카오 길안내
+                          </a>
+                          {isMobile && (
+                            <a className="mini-link" href={naverToUrl(target, siteUrl)} onClick={(e) => e.stopPropagation()}>
+                              네이버 길안내
+                            </a>
+                          )}
+                        </>
+                      )}
+                    </div>
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
+        </div>
+      </div>
+    </div>
+  );
+}
