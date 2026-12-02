@@ -24,7 +24,7 @@ export default function RouteView({ route, siteUrl }: { route: Route; siteUrl: s
     () =>
       route.stops.flatMap((s, i) =>
         s.lat !== undefined && s.lng !== undefined
-          ? [{ key: i, label: String(i + 1), lat: s.lat, lng: s.lng, approx: s.precision === "area" }]
+          ? [{ key: i, label: String(i + 1), lat: s.lat, lng: s.lng, approx: s.precision === "area" && !s.areaLevel }]
           : [],
       ),
     [route.stops],
@@ -32,7 +32,7 @@ export default function RouteView({ route, siteUrl }: { route: Route; siteUrl: s
 
   const segs = useMemo(() => segments(route.stops, siteUrl), [route.stops, siteUrl]);
   const restricted = route.stops.some((s) => s.access === "tour" || s.access === "restricted");
-  const approx = route.stops.some((s) => s.precision === "area");
+  const approx = route.stops.some((s) => s.precision === "area" && !s.areaLevel);
 
   const playerSrc = start
     ? `https://www.youtube-nocookie.com/embed/${route.id}?start=${start.sec}&autoplay=1&rel=0#${start.n}`
@@ -98,7 +98,7 @@ export default function RouteView({ route, siteUrl }: { route: Route; siteUrl: s
               const target = located ? { name: s.placeName ?? s.name, lat: s.lat!, lng: s.lng! } : null;
               return (
                 <li key={i} className={`stop ${active === i ? "active" : ""}`} onClick={() => select(i)}>
-                  <span className={`num ${s.precision === "area" ? "area" : !located ? "none" : ""}`}>{i + 1}</span>
+                  <span className={`num ${s.precision === "area" && !s.areaLevel ? "area" : !located ? "none" : ""}`}>{i + 1}</span>
                   <div>
                     <div className="stop-name">{s.name}</div>
                     {(s.placeName || s.address) && (
@@ -120,7 +120,7 @@ export default function RouteView({ route, siteUrl }: { route: Route; siteUrl: s
                         ▶ {s.t}
                       </button>
                       <AccessBadge stop={s} />
-                      {s.precision === "area" && <span className="badge badge-approx">대략적인 위치</span>}
+                      {s.precision === "area" && <span className="badge badge-approx">{s.areaLevel ? "지역 전체" : "대략적인 위치"}</span>}
                       {target && (
                         <>
                           <a className="mini-link" href={kakaoToUrl(target)} target="_blank" rel="noreferrer" onClick={(e) => e.stopPropagation()}>

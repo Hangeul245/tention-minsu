@@ -9,7 +9,7 @@ import "./env";
 import type { Route } from "../lib/types";
 import { parseChapters } from "./chapters";
 import { extractStops } from "./gemini";
-import { locateStops } from "./geocode";
+import { GEO_VERSION, locateStops } from "./geocode";
 import { markSkipped, readRoute, writeRoute } from "./store";
 import { getVideo } from "./youtube";
 
@@ -60,6 +60,7 @@ export async function ingest(id: string, force = false): Promise<"done" | "skipp
     stops,
     source: "ai",
     updatedAt: new Date().toISOString(),
+    geoVersion: GEO_VERSION,
   };
   writeRoute(route);
   const review = stops.filter((s) => s.status === "review").length;

@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ThemeToggle from "@/components/ThemeToggle";
 import "./globals.css";
+
+/** 화면이 그려지기 전에 테마를 정해서 깜빡임을 막는다 (저장된 선택 → 없으면 시스템 설정) */
+const themeScript = `(function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.dataset.theme=t}catch(e){}})()`;
 
 export const metadata: Metadata = {
   title: "억텐민수 · 억텐션 루트 그대로 따라가기",
@@ -9,8 +13,11 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="ko">
+    <html lang="ko" suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+        <meta name="theme-color" content="#0e0e10" media="(prefers-color-scheme: dark)" />
         <link
           rel="stylesheet"
           href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
@@ -27,6 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <a className="header-link" href="https://www.youtube.com/@%EC%96%B5%ED%85%90%EC%85%98" target="_blank" rel="noreferrer">
               억텐션 채널
             </a>
+            <ThemeToggle />
           </div>
         </header>
         <main>{children}</main>

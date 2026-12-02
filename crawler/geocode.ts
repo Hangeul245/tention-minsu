@@ -18,6 +18,34 @@ const AUTO_CONFIDENCE = 0.7;
 /** 바로 앞 지점과 이보다 멀면 이상하다고 보고 검수로 보낸다 (km) */
 const MAX_JUMP_KM = 250;
 
+/** 좌표 찾기 로직 버전 (바꾸면 seed 가 curated 루트를 다시 계산함) */
+export const GEO_VERSION = 2;
+
+const PROVINCES = new Set([
+  "서울", "부산", "대구", "인천", "광주", "대전", "울산", "세종", "경기", "강원",
+  "충북", "충남", "전북", "전남", "경북", "경남", "제주",
+]);
+
+/**
+ * "김포", "충남 논산", "광주 광산구"처럼 이름이 전부 지역명이면 true.
+ * 이런 지점을 키워드로 검색하면 김포공항, 논산선샤인랜드 같은 엉뚱한 장소가 잡히므로
+ * 지역 중심 좌표를 써야 한다.
+ */
+export function isAreaOnly(d: DraftStop): boolean {
+  if (d.q?.length) return false;
+  const area = d.area ?? "";
+  const stems = area.split(/\s+/).map((a) => a.replace(/(특별시|광역시|특별자치시|특별자치도|시|군|구|읍|면)$/, ""));
+  return d.name
+    .split(/\s+/)
+    .filter(Boolean)
+    .every(
+      (t) =>
+        PROVINCES.has(t.replace(/도$/, "")) ||
+        stems.some((st) => st && (t === st || t.startsWith(st))) ||
+        /^[가-힣]{1,4}(시|군|구|읍|면)$/.test(t),
+    );
+}
+
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const cache = new Map<string, KakaoPlace[]>();
 
@@ -77,8 +105,19 @@ export async function locateStops(drafts: DraftStop[]): Promise<Stop[]> {
       status: "review",
     };
 
-    const place = await findPlace(d);
-    if (place) {
+    const areaOnly = isAreaOnly(d);
+    const place = areaOnly ? null : await findPlace(d);
+    if (areaOnly && d.area) {
+      const c = await findAreaCenter(d.area);
+      if (c) {
+        base.lat = c.lat;
+        base.lng = c.lng;
+        base.address = c.address;
+        base.precision = "area";
+        base.areaLevel = true;
+        base.status = "auto"; // 지역 단위 지점은 지역 중심이 정답이라 검수 불필요
+      }
+    } else if (place) {
       base.lat = +place.y;
       base.lng = +place.x;
       base.placeName = place.place_name;
@@ -108,7 +147,7 @@ export async function locateStops(drafts: DraftStop[]): Promise<Stop[]> {
       prev = here;
     }
 
-    const mark = base.precision === "place" ? (base.status === "auto" ? "✓" : "?") : base.precision === "area" ? "~" : "✗";
+    const mark = base.areaLevel ? "□" : base.precision === "place" ? (base.status === "auto" ? "✓" : "?") : base.precision === "area" ? "~" : "✗";
     console.log(`  ${mark} ${d.t} ${d.name}  →  ${base.placeName ?? base.address ?? "못 찾음"}`);
     out.push(base);
   }

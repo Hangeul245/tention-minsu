@@ -33,6 +33,8 @@ export interface Stop {
   confidence?: number;
   /** AI 자동 검수를 마친 시각 (있으면 다시 검수하지 않음) */
   aiChecked?: string;
+  /** "김포", "충남 논산"처럼 지점 자체가 시·군 전체를 뜻함 (지역 중심 좌표가 정답) */
+  areaLevel?: boolean;
 }
 
 export interface Chapter {
@@ -52,4 +54,6 @@ export interface Route {
   stops: Stop[];
   source: "curated" | "ai";
   updatedAt: string;
+  /** 좌표 찾기 로직 버전. 로직이 바뀌면 seed 가 자동으로 다시 계산한다 */
+  geoVersion?: number;
 }

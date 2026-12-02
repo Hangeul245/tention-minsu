@@ -181,6 +181,7 @@ async function verifyStop(route: Route, i: number): Promise<void> {
     route.stops[i] = {
       ...s,
       precision: s.precision === "none" ? "none" : s.precision === "place" ? "place" : "area",
+      areaLevel: v.isAreaLevel || undefined,
       status: "auto",
       note: `AI 검수: ${v.isAreaLevel ? "지역 단위 지점" : "정확한 장소 못 찾음"} - ${v.reason}`,
       aiChecked: now,
@@ -215,7 +216,7 @@ async function main() {
         done++;
       } catch (e) {
         failed++;
-        console.error(`  ✗ ${route.stops[i].name} 검수 실패 (다음 실행 때 다시):`, String(e).slice(0, 300));
+        console.error(`  ✗ ${route.stops[i].name} 검수 실패 (다음 실행 때 다시):`, String(e).slice(0, failed === 1 ? 1500 : 300));
         if (String(e).includes(" 429:")) {
           writeRoute({ ...route, updatedAt: new Date().toISOString() });
           console.log("무료 한도 초과로 이번 실행은 여기까지.");
@@ -227,6 +228,11 @@ async function main() {
   }
 
   console.log(`\n검수 완료 ${done}개${failed ? `, 실패 ${failed}개` : ""}`);
+  // 하나도 못 하고 전부 실패했으면 Actions 에 빨간불이 뜨게 (조용히 실패하지 않도록)
+  if (failed > 0 && done === 0) {
+    console.error("검수가 전부 실패했어요. 위 에러 메시지를 확인하세요.");
+    process.exitCode = 1;
+  }
 }
 
 main().catch((e) => {
