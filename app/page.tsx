@@ -16,7 +16,7 @@ export default function Home() {
   return (
     <div className="wrap">
       <section className="hero">
-        <div className="eyebrow">새 영상은 3시간마다 자동으로 추가돼요</div>
+        <div className="eyebrow">새 영상은 매주 자동으로 추가돼요</div>
         <h1>
           억텐션이 달린 길,
           <br />

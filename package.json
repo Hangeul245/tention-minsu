@@ -11,6 +11,7 @@
     "ingest": "tsx crawler/ingest.ts",
     "check-new": "tsx crawler/check-new.ts",
     "verify": "tsx crawler/verify.ts",
+    "enrich": "tsx crawler/enrich.ts",
     "test:chapters": "tsx crawler/test-chapters.ts"
   },
   "dependencies": {

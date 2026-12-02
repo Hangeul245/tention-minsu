@@ -87,7 +87,11 @@ img { display: block; max-width: 100%; }
   background: var(--red); color: #fff; font-size: 14px; font-weight: 800;
 }
 .logo small { font-weight: 500; font-size: 13px; color: var(--ink-3); letter-spacing: -0.01em; margin-left: 2px; }
-.header-link { margin-left: auto; font-size: 13px; font-weight: 600; color: var(--ink-2); padding: 6px 12px; border-radius: 999px; }
+.header-link {
+  margin-left: auto; display: inline-flex; align-items: center; gap: 6px;
+  font-size: 13px; font-weight: 600; color: var(--ink-2); padding: 6px 12px 6px 8px; border-radius: 999px;
+}
+.icon-play { width: 18px; height: 18px; color: var(--red); flex: none; }
 .header-link:hover { background: var(--red-soft); color: var(--red); }
 
 /* ── 홈 ───────────────────────────────────── */
@@ -234,7 +238,9 @@ img { display: block; max-width: 100%; }
 
 /* ── 푸터 ─────────────────────────────────── */
 .site-footer { border-top: 1px solid var(--line); padding: 28px 0 40px; font-size: 12.5px; color: var(--ink-3); }
+.site-footer p { margin: 0; }
 .site-footer a { color: var(--ink-2); font-weight: 600; }
+.footer-meta { display: flex; gap: 14px; margin-top: 8px !important; }
 .site-footer a:hover { color: var(--red); }
 
 @media (max-width: 560px) {

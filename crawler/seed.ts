@@ -30,6 +30,7 @@ async function main() {
     const existing = readRoute(v.id);
     if (existing && !force) {
       if ((existing.geoVersion ?? 1) >= GEO_VERSION) continue;
+      if (existing.enrichedAt) continue; // AI가 구체화한 루트는 건드리지 않음
       // 사람이 직접 고친 지점이 있으면 건드리지 않음
       if (existing.stops.some((s) => s.status === "approved" || s.precision === "manual")) continue;
       console.log(`(좌표 로직이 바뀌어서 다시 계산: v${existing.geoVersion ?? 1} → v${GEO_VERSION})`);

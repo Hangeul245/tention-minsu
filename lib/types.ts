@@ -56,4 +56,6 @@ export interface Route {
   updatedAt: string;
   /** 좌표 찾기 로직 버전. 로직이 바뀌면 seed 가 자동으로 다시 계산한다 */
   geoVersion?: number;
+  /** 사람이 정리한 루트를 AI가 영상을 보고 구체화한 시각 */
+  enrichedAt?: string;
 }

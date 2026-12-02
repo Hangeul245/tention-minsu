@@ -6,6 +6,8 @@ import "./globals.css";
 /** 화면이 그려지기 전에 테마를 정해서 깜빡임을 막는다 (저장된 선택 → 없으면 시스템 설정) */
 const themeScript = `(function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.dataset.theme=t}catch(e){}})()`;
 
+const CHANNEL = "https://www.youtube.com/@%EC%96%B5%ED%85%90%EC%85%98";
+
 export const metadata: Metadata = {
   title: "억텐민수 · 억텐션 루트 그대로 따라가기",
   description: "억텐션 영상 속 루트를 영상별로 모아보고, 카카오맵·네이버지도에 경유지 그대로 넣어 출발하세요.",
@@ -31,7 +33,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               억텐민수
               <small>억텐션 루트 손민수</small>
             </Link>
-            <a className="header-link" href="https://www.youtube.com/@%EC%96%B5%ED%85%90%EC%85%98" target="_blank" rel="noreferrer">
+            <a className="header-link" href={CHANNEL} target="_blank" rel="noreferrer">
+              <svg className="icon-play" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="11" fill="currentColor" />
+                <path d="M10 8.2v7.6l6-3.8z" fill="#fff" />
+              </svg>
               억텐션 채널
             </a>
             <ThemeToggle />
@@ -40,11 +46,19 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main>{children}</main>
         <footer className="site-footer">
           <div className="wrap">
-            영상과 루트의 원작자는{" "}
-            <a href="https://www.youtube.com/@%EC%96%B5%ED%85%90%EC%85%98" target="_blank" rel="noreferrer">
-              억텐션
-            </a>
-            입니다. 이 사이트는 팬이 만든 비공식 루트 모음이에요. 지점 위치는 AI가 정리해서 틀릴 수 있어요.
+            <p>
+              이 사이트는 팬이 만든 비공식 루트 모음입니다. 영상과 루트의 원작자는{" "}
+              <a href={CHANNEL} target="_blank" rel="noreferrer">
+                억텐션
+              </a>
+              입니다. 지점 위치에 오차가 있을 수 있습니다.
+            </p>
+            <p className="footer-meta">
+              <span>제작자: Hangeul245</span>
+              <a href="https://github.com/Hangeul245/tention-minsu" target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+            </p>
           </div>
         </footer>
       </body>

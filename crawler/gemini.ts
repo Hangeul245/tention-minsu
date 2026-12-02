@@ -37,7 +37,13 @@ const schema = {
   required: ["stops"],
 };
 
-function buildPrompt(video: VideoInfo, chapters: Chapter[], withVideo: boolean): string {
+function buildPrompt(video: VideoInfo, chapters: Chapter[], withVideo: boolean, hints?: DraftStop[]): string {
+  const hintText = hints?.length
+    ? `\n[사람이 미리 정리한 대략적인 경로]\n${hints.map((h) => `${h.t} ${h.name}${h.area ? ` (${h.area})` : ""}`).join("\n")}\n` +
+      "이건 뼈대일 뿐이야. 이 지점들은 유지하되, 영상에서 실제로 들른 구체적인 장소를 사이사이에 더 넣어줘.\n" +
+      "예: '교도소 근처 아파트' 영상이면 교도소뿐 아니라 실제로 찾아간 아파트 단지 이름까지.\n" +
+      "아파트·식당·가게는 화면 속 간판이나 단지 표지판, 말한 이름을 근거로 정확한 상호/단지명을 써.\n"
+    : "";
   const chapterText = chapters.length
     ? chapters.map((c) => `${c.t} ${c.region ? `[${c.region}] ` : ""}${c.title}`).join("\n")
     : "(타임라인 없음)";
@@ -52,7 +58,7 @@ ${chapterText}
 
 [설명란]
 ${video.description.slice(0, 3000)}
-
+${hintText}
 규칙:
 - 영상 순서대로, 실제로 차를 타고 들른 지점만 넣어. 인트로·마무리·잡담 챕터처럼 장소가 아닌 것은 빼.
 - 한 챕터에 장소가 여러 곳이면 나눠도 되고, 같은 장소가 이어지면 하나로 합쳐.
@@ -126,23 +132,23 @@ async function generate(parts: unknown[], lowRes: boolean): Promise<GeminiStop[]
  * 영상을 Gemini 에 보여주고 방문 장소를 뽑는다.
  * 영상 분석이 실패하면(길이 제한, 할당량 등) 제목·설명란만으로 다시 시도한다.
  */
-export async function extractStops(video: VideoInfo, chapters: Chapter[]): Promise<DraftStop[]> {
+export async function extractStops(video: VideoInfo, chapters: Chapter[], hints?: DraftStop[]): Promise<DraftStop[]> {
   const url = `https://www.youtube.com/watch?v=${video.id}`;
   let stops: GeminiStop[];
   let withVideo = true;
   try {
     try {
-      stops = await generate([{ fileData: { fileUri: url } }, { text: buildPrompt(video, chapters, true) }], true);
+      stops = await generate([{ fileData: { fileUri: url } }, { text: buildPrompt(video, chapters, true, hints) }], true);
     } catch (e) {
       // 일부 모델은 mediaResolution 을 지원하지 않음
       if (String(e).includes("400") && String(e).toLowerCase().includes("resolution")) {
-        stops = await generate([{ fileData: { fileUri: url } }, { text: buildPrompt(video, chapters, true) }], false);
+        stops = await generate([{ fileData: { fileUri: url } }, { text: buildPrompt(video, chapters, true, hints) }], false);
       } else throw e;
     }
   } catch (e) {
     console.warn(`  영상 분석 실패 → 설명란만으로 다시 시도합니다.\n  ${String(e).slice(0, 300)}`);
     withVideo = false;
-    stops = await generate([{ text: buildPrompt(video, chapters, false) }], false);
+    stops = await generate([{ text: buildPrompt(video, chapters, false, hints) }], false);
   }
 
   return stops.map((s) => ({
