@@ -66,13 +66,12 @@
       "area": "양주시",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 37.73580062615937,
-      "lng": 126.94281120338697,
-      "placeName": "송암스페이스센터",
-      "address": "경기 양주시 장흥면 권율로185번길 103",
-      "placeUrl": "http://place.map.kakao.com/7956717"
+      "lat": 37.7853136973153,
+      "lng": 127.045786084702,
+      "address": "경기 양주시",
+      "areaLevel": true
     },
     {
       "t": "08:32",
@@ -129,5 +128,6 @@
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-01T15:09:15.138Z"
+  "updatedAt": "2026-12-02T02:07:58.879Z",
+  "geoVersion": 2
 }

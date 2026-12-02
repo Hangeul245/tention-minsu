@@ -15,13 +15,12 @@
       "area": "김포시",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 37.7397388602631,
-      "lng": 126.548842630062,
-      "placeName": "문수산",
-      "address": "경기 김포시 월곶면 조강리 산 33-1",
-      "placeUrl": "http://place.map.kakao.com/7877417"
+      "lat": 37.6152686898331,
+      "lng": 126.715657922927,
+      "address": "경기 김포시",
+      "areaLevel": true
     },
     {
       "t": "03:07",
@@ -30,13 +29,12 @@
       "area": "파주시",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 37.788040908736896,
-      "lng": 126.69930440147027,
-      "placeName": "헤이리예술마을",
-      "address": "경기 파주시 탄현면 헤이리마을길 70-21",
-      "placeUrl": "http://place.map.kakao.com/8616522"
+      "lat": 37.7600449967302,
+      "lng": 126.779881359268,
+      "address": "경기 파주시",
+      "areaLevel": true
     },
     {
       "t": "07:08",
@@ -45,13 +43,12 @@
       "area": "철원군",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 38.1381724065196,
-      "lng": 127.277448345307,
-      "placeName": "한탄강",
-      "address": "강원특별자치도 철원군 갈말읍 군탄리",
-      "placeUrl": "http://place.map.kakao.com/8139362"
+      "lat": 38.1467919880831,
+      "lng": 127.313379851684,
+      "address": "강원특별자치도 철원군",
+      "areaLevel": true
     },
     {
       "t": "14:06",
@@ -60,13 +57,12 @@
       "area": "인제군",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 37.988190793167696,
-      "lng": 128.19898760828082,
-      "placeName": "원대리자작나무숲",
-      "address": "강원특별자치도 인제군 인제읍 원대리 산 75-22",
-      "placeUrl": "http://place.map.kakao.com/27301455"
+      "lat": 38.0697061389168,
+      "lng": 128.170351448366,
+      "address": "강원특별자치도 인제군",
+      "areaLevel": true
     },
     {
       "t": "18:12",
@@ -76,12 +72,14 @@
       "q": [],
       "access": "unknown",
       "precision": "area",
-      "status": "review",
+      "status": "auto",
       "lat": 38.3805924324313,
       "lng": 128.467866303854,
-      "address": "강원특별자치도 고성군"
+      "address": "강원특별자치도 고성군",
+      "areaLevel": true
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-01T15:08:57.058Z"
+  "updatedAt": "2026-12-02T02:07:43.458Z",
+  "geoVersion": 2
 }

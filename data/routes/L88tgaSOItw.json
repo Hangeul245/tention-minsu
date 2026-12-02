@@ -16,10 +16,11 @@
       "q": [],
       "access": "unknown",
       "precision": "area",
-      "status": "review",
+      "status": "auto",
       "lat": 37.4560044656442,
       "lng": 126.705258070068,
-      "address": "인천"
+      "address": "인천",
+      "areaLevel": true
     },
     {
       "t": "05:53",
@@ -28,13 +29,12 @@
       "area": "안산시",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 37.246138589609,
-      "lng": 126.596768094707,
-      "placeName": "대부도",
-      "address": "경기 안산시 단원구 대부동동",
-      "placeUrl": "http://place.map.kakao.com/11004596"
+      "lat": 37.3219085506384,
+      "lng": 126.830834434401,
+      "address": "경기 안산시",
+      "areaLevel": true
     },
     {
       "t": "08:12",
@@ -43,13 +43,12 @@
       "area": "당진시",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 37.04492374579673,
-      "lng": 126.52461545756205,
-      "placeName": "왜목마을",
-      "address": "충남 당진시 석문면 왜목길 15-5",
-      "placeUrl": "http://place.map.kakao.com/12119286"
+      "lat": 36.8896748628643,
+      "lng": 126.645888436838,
+      "address": "충남 당진시",
+      "areaLevel": true
     },
     {
       "t": "08:44",
@@ -58,13 +57,12 @@
       "area": "태안군",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 36.7988639112436,
-      "lng": 126.149497313658,
-      "placeName": "천리포수목원",
-      "address": "충남 태안군 소원면 천리포1길 187",
-      "placeUrl": "http://place.map.kakao.com/8082599"
+      "lat": 36.74560468436,
+      "lng": 126.297926066959,
+      "address": "충남 태안군",
+      "areaLevel": true
     },
     {
       "t": "11:57",
@@ -73,13 +71,12 @@
       "area": "군산시",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 35.8106890647466,
-      "lng": 126.410505924295,
-      "placeName": "선유도",
-      "address": "전북특별자치도 군산시 옥도면 선유도리",
-      "placeUrl": "http://place.map.kakao.com/14864632"
+      "lat": 35.9674665619211,
+      "lng": 126.736840487468,
+      "address": "전북특별자치도 군산시",
+      "areaLevel": true
     },
     {
       "t": "15:27",
@@ -88,13 +85,12 @@
       "area": "부안군",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 35.6242356780005,
-      "lng": 126.466064101223,
-      "placeName": "채석강",
-      "address": "전북특별자치도 부안군 변산면 격포리 301-1",
-      "placeUrl": "http://place.map.kakao.com/8082164"
+      "lat": 35.7316577924641,
+      "lng": 126.733011321782,
+      "address": "전북특별자치도 부안군",
+      "areaLevel": true
     },
     {
       "t": "15:42",
@@ -103,13 +99,12 @@
       "area": "고창군",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 35.37539053097195,
-      "lng": 126.54323017579813,
-      "placeName": "넓은들 학원농장",
-      "address": "전북특별자치도 고창군 공음면 학원농장길 150",
-      "placeUrl": "http://place.map.kakao.com/8124918"
+      "lat": 35.4356982163474,
+      "lng": 126.702120365321,
+      "address": "전북특별자치도 고창군",
+      "areaLevel": true
     },
     {
       "t": "16:17",
@@ -118,13 +113,12 @@
       "area": "신안군",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 35.09418876611187,
-      "lng": 126.08901985291271,
-      "placeName": "임자도",
-      "address": "전남광주통합특별시 신안군 임자면 대기리 2222",
-      "placeUrl": "http://place.map.kakao.com/18376832"
+      "lat": 34.833553882858,
+      "lng": 126.351614243402,
+      "address": "전남광주통합특별시 신안군",
+      "areaLevel": true
     },
     {
       "t": "20:34",
@@ -133,13 +127,12 @@
       "area": "진도군",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 34.4568454644215,
-      "lng": 126.242558224904,
-      "placeName": "진도",
-      "address": "전남광주통합특별시 진도군 진도읍 포산리 2040-5",
-      "placeUrl": "http://place.map.kakao.com/18376905"
+      "lat": 34.4868286203469,
+      "lng": 126.263446186439,
+      "address": "전남광주통합특별시 진도군",
+      "areaLevel": true
     },
     {
       "t": "22:52",
@@ -148,13 +141,12 @@
       "area": "완도군",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 34.35161562244848,
-      "lng": 126.69948115548958,
-      "placeName": "완도",
-      "address": "전남광주통합특별시 완도군 완도읍 장좌리 산 16-289",
-      "placeUrl": "http://place.map.kakao.com/18376774"
+      "lat": 34.310978917096,
+      "lng": 126.754998729552,
+      "address": "전남광주통합특별시 완도군",
+      "areaLevel": true
     },
     {
       "t": "20:19",
@@ -163,13 +155,12 @@
       "area": "장흥군",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 34.668118858958,
-      "lng": 126.933782282922,
-      "placeName": "정남진편백숲우드랜드",
-      "address": "전남광주통합특별시 장흥군 장흥읍 우드랜드길 180",
-      "placeUrl": "http://place.map.kakao.com/13642445"
+      "lat": 34.6816120675641,
+      "lng": 126.907058431105,
+      "address": "전남광주통합특별시 장흥군",
+      "areaLevel": true
     },
     {
       "t": "24:53",
@@ -178,13 +169,12 @@
       "area": "고흥군",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 34.5107738852421,
-      "lng": 127.118329678403,
-      "placeName": "소록도",
-      "address": "전남광주통합특별시 고흥군 도양읍 소록리 산 152",
-      "placeUrl": "http://place.map.kakao.com/7963922"
+      "lat": 34.6045630228768,
+      "lng": 127.275461659475,
+      "address": "전남광주통합특별시 고흥군",
+      "areaLevel": true
     },
     {
       "t": "28:15",
@@ -193,13 +183,12 @@
       "area": "여수시",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 34.7419644365358,
-      "lng": 127.736622604701,
-      "placeName": "진남관",
-      "address": "전남광주통합특별시 여수시 동문로 11",
-      "placeUrl": "http://place.map.kakao.com/8076535"
+      "lat": 34.7604010648246,
+      "lng": 127.662331251572,
+      "address": "전남광주통합특별시 여수시",
+      "areaLevel": true
     },
     {
       "t": "30:55",
@@ -208,13 +197,12 @@
       "area": "남해군",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 34.751857862358,
-      "lng": 128.019651638573,
-      "placeName": "국립남해편백자연휴양림",
-      "address": "경남 남해군 삼동면 금암로 658",
-      "placeUrl": "http://place.map.kakao.com/10188423"
+      "lat": 34.8377033412786,
+      "lng": 127.892653150096,
+      "address": "경남 남해군",
+      "areaLevel": true
     },
     {
       "t": "33:04",
@@ -223,13 +211,12 @@
       "area": "거제시",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 34.856814037695536,
-      "lng": 128.57809186192387,
-      "placeName": "거제식물원",
-      "address": "경남 거제시 거제면 거제남서로 3595",
-      "placeUrl": "http://place.map.kakao.com/1330723003"
+      "lat": 34.8805390453822,
+      "lng": 128.621129462965,
+      "address": "경남 거제시",
+      "areaLevel": true
     },
     {
       "t": "38:39",
@@ -239,12 +226,14 @@
       "q": [],
       "access": "unknown",
       "precision": "area",
-      "status": "review",
+      "status": "auto",
       "lat": 35.1797374828769,
       "lng": 129.075067831231,
-      "address": "부산"
+      "address": "부산",
+      "areaLevel": true
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-01T15:38:08.557Z"
+  "updatedAt": "2026-12-02T02:08:16.250Z",
+  "geoVersion": 2
 }

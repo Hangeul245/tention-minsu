@@ -112,13 +112,12 @@
       "area": "양구군",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 38.232759998157725,
-      "lng": 127.98194123902937,
-      "placeName": "두타연",
-      "address": "강원특별자치도 양구군 방산면 고방산리 391",
-      "placeUrl": "http://place.map.kakao.com/17358634"
+      "lat": 38.1100012808234,
+      "lng": 127.989950629015,
+      "address": "강원특별자치도 양구군",
+      "areaLevel": true
     },
     {
       "t": "18:28",
@@ -127,13 +126,12 @@
       "area": "인제군",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 37.988190793167696,
-      "lng": 128.19898760828082,
-      "placeName": "원대리자작나무숲",
-      "address": "강원특별자치도 인제군 인제읍 원대리 산 75-22",
-      "placeUrl": "http://place.map.kakao.com/27301455"
+      "lat": 38.0697061389168,
+      "lng": 128.170351448366,
+      "address": "강원특별자치도 인제군",
+      "areaLevel": true
     },
     {
       "t": "20:01",
@@ -173,5 +171,6 @@
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-01T15:09:30.299Z"
+  "updatedAt": "2026-12-02T02:08:12.256Z",
+  "geoVersion": 2
 }

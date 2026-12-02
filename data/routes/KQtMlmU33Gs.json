@@ -49,13 +49,12 @@
       "area": "부안군",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 35.6242356780005,
-      "lng": 126.466064101223,
-      "placeName": "채석강",
-      "address": "전북특별자치도 부안군 변산면 격포리 301-1",
-      "placeUrl": "http://place.map.kakao.com/8082164"
+      "lat": 35.7316577924641,
+      "lng": 126.733011321782,
+      "address": "전북특별자치도 부안군",
+      "areaLevel": true
     },
     {
       "t": "06:27",
@@ -100,13 +99,12 @@
       "area": "순천시",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 34.9292183256846,
-      "lng": 127.498901621838,
-      "placeName": "순천만국가정원",
-      "address": "전남광주통합특별시 순천시 국가정원1호길 47",
-      "placeUrl": "http://place.map.kakao.com/25052480"
+      "lat": 34.9506097806659,
+      "lng": 127.487382934915,
+      "address": "전남광주통합특별시 순천시",
+      "areaLevel": true
     },
     {
       "t": "10:40",
@@ -162,13 +160,12 @@
       "area": "울진군",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 36.95619752651078,
-      "lng": 129.37961624614192,
-      "placeName": "성류굴",
-      "address": "경북 울진군 근남면 구산리 산 30",
-      "placeUrl": "http://place.map.kakao.com/10487724"
+      "lat": 36.9930349161337,
+      "lng": 129.400547024062,
+      "address": "경북 울진군",
+      "areaLevel": true
     },
     {
       "t": "18:22",
@@ -207,5 +204,6 @@
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-01T15:37:54.154Z"
+  "updatedAt": "2026-12-02T02:08:32.712Z",
+  "geoVersion": 2
 }

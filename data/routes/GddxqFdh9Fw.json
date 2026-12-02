@@ -34,13 +34,12 @@
       "area": "분당구",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 37.370150892237,
-      "lng": 127.10613880132,
-      "placeName": "분당정자동카페골목",
-      "address": "경기 성남시 분당구 정자동 97-3",
-      "placeUrl": "http://place.map.kakao.com/7906021"
+      "lat": 37.3827459572284,
+      "lng": 127.11882993291,
+      "address": "경기 성남시 분당구",
+      "areaLevel": true
     },
     {
       "t": "07:40",
@@ -66,13 +65,12 @@
       "area": "문경시",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 36.7619075850083,
-      "lng": 128.07668565475,
-      "placeName": "문경새재도립공원",
-      "address": "경북 문경시 문경읍 새재로 932",
-      "placeUrl": "http://place.map.kakao.com/11373883"
+      "lat": 36.5865273680411,
+      "lng": 128.186771917242,
+      "address": "경북 문경시",
+      "areaLevel": true
     },
     {
       "t": "11:06",
@@ -82,10 +80,11 @@
       "q": [],
       "access": "unknown",
       "precision": "area",
-      "status": "review",
+      "status": "auto",
       "lat": 35.8713802646199,
       "lng": 128.601805491072,
-      "address": "대구"
+      "address": "대구",
+      "areaLevel": true
     },
     {
       "t": "15:12",
@@ -94,13 +93,12 @@
       "area": "경주시",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 35.8347762643542,
-      "lng": 129.226975518857,
-      "placeName": "동궁과월지",
-      "address": "경북 경주시 원화로 102",
-      "placeUrl": "http://place.map.kakao.com/8179010"
+      "lat": 35.8562184605104,
+      "lng": 129.224781713089,
+      "address": "경북 경주시",
+      "areaLevel": true
     },
     {
       "t": "16:09",
@@ -110,10 +108,11 @@
       "q": [],
       "access": "unknown",
       "precision": "area",
-      "status": "review",
+      "status": "auto",
       "lat": 35.5395955247124,
       "lng": 129.311603446506,
-      "address": "울산"
+      "address": "울산",
+      "areaLevel": true
     },
     {
       "t": "17:28",
@@ -122,15 +121,15 @@
       "area": "금정구",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 35.2454243820506,
-      "lng": 129.063681936853,
-      "placeName": "금정산성 동문",
-      "address": "부산 금정구 동문로 38",
-      "placeUrl": "http://place.map.kakao.com/19265038"
+      "lat": 35.2427772019609,
+      "lng": 129.092095292484,
+      "address": "부산 금정구",
+      "areaLevel": true
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-01T15:37:46.077Z"
+  "updatedAt": "2026-12-02T02:08:13.648Z",
+  "geoVersion": 2
 }

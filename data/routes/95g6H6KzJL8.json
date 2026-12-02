@@ -98,13 +98,12 @@
       "area": "논산시",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 36.1024882037596,
-      "lng": 127.10661111460092,
-      "placeName": "논산선샤인랜드",
-      "address": "충남 논산시 연무읍 봉황로 102",
-      "placeUrl": "http://place.map.kakao.com/27515366"
+      "lat": 36.1871836043026,
+      "lng": 127.098734690891,
+      "address": "충남 논산시",
+      "areaLevel": true
     },
     {
       "t": "06:54",
@@ -113,13 +112,12 @@
       "area": "완주군",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 36.11662742911978,
-      "lng": 127.32976457262953,
-      "placeName": "대둔산케이블카",
-      "address": "전북특별자치도 완주군 운주면 대둔산공원길 55",
-      "placeUrl": "http://place.map.kakao.com/10251979"
+      "lat": 35.9048145963415,
+      "lng": 127.162119017463,
+      "address": "전북특별자치도 완주군",
+      "areaLevel": true
     },
     {
       "t": "07:48",
@@ -128,13 +126,12 @@
       "area": "광산구",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 35.21022874403847,
-      "lng": 126.84009398987908,
-      "placeName": "무양서원",
-      "address": "전남광주통합특별시 광산구 산월로21번길 26",
-      "placeUrl": "http://place.map.kakao.com/7875783"
+      "lat": 35.1395471867532,
+      "lng": 126.793633444381,
+      "address": "전남광주통합특별시 광산구",
+      "areaLevel": true
     },
     {
       "t": "10:18",
@@ -194,13 +191,12 @@
       "area": "김천시",
       "q": [],
       "access": "unknown",
-      "precision": "place",
+      "precision": "area",
       "status": "auto",
-      "lat": 36.1372925494309,
-      "lng": 128.09281729199557,
-      "placeName": "연화지",
-      "address": "경북 김천시 교동 820-2",
-      "placeUrl": "http://place.map.kakao.com/8500637"
+      "lat": 36.1398881671645,
+      "lng": 128.11362447591,
+      "address": "경북 김천시",
+      "areaLevel": true
     },
     {
       "t": "15:40",
@@ -301,5 +297,6 @@
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-02T01:55:28.785Z"
+  "updatedAt": "2026-12-02T02:07:47.609Z",
+  "geoVersion": 2
 }
