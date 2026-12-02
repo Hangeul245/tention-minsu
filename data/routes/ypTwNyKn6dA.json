@@ -51,11 +51,16 @@
         "횃불전망대"
       ],
       "access": "unknown",
-      "precision": "area",
-      "status": "review",
-      "lat": 38.2072165163278,
-      "lng": 127.208191410563,
-      "address": "강원특별자치도 철원군 동송읍"
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2011435344334,
+      "lng": 127.280122297538,
+      "address": "강원특별자치도 철원군 갈말읍 상사리 70-13",
+      "placeName": "한탄강 횃불전망대",
+      "placeUrl": "http://place.map.kakao.com/1956129839",
+      "confidence": 1,
+      "note": "AI 검수: 영상에 등장하는 횃불 모양의 전망대는 강원특별자치도 철원군 갈말읍 상사리에 위치한 '한탄강 횃불전망대'입니다.",
+      "aiChecked": "2026-12-02T03:10:57.528Z"
     },
     {
       "t": "12:51",
@@ -76,6 +81,6 @@
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-02T02:08:00.666Z",
+  "updatedAt": "2026-12-02T03:10:57.528Z",
   "geoVersion": 2
 }

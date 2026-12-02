@@ -17,11 +17,16 @@
         "교동대교"
       ],
       "access": "unknown",
-      "precision": "area",
-      "status": "review",
-      "lat": 37.7845285796273,
-      "lng": 126.283014815298,
-      "address": "인천 강화군 교동면"
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7892474570816,
+      "lng": 126.341301628555,
+      "address": "인천 강화군 양사면 인화리 991-3",
+      "placeName": "교동대교",
+      "placeUrl": "http://place.map.kakao.com/1381462731",
+      "confidence": 0.95,
+      "note": "AI 검수: 영상에서 검문소를 지나 교동도로 연결되는 교동대교를 통과하는 장면이 정확히 나와 후보 0번 교동대교와 일치합니다.",
+      "aiChecked": "2026-12-02T03:08:43.545Z"
     },
     {
       "t": "03:40",
@@ -111,6 +116,6 @@
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-02T02:08:33.505Z",
+  "updatedAt": "2026-12-02T03:08:43.545Z",
   "geoVersion": 2
 }

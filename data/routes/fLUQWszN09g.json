@@ -69,11 +69,16 @@
         "준공기념탑"
       ],
       "access": "unknown",
-      "precision": "area",
-      "status": "review",
-      "lat": 36.2145778815498,
-      "lng": 127.99863671673,
-      "address": "충북 영동군 추풍령면"
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.2011387556389,
+      "lng": 128.002530984361,
+      "address": "경북 김천시 봉산면 광천리 산 178-6",
+      "placeName": "서울부산간고속도로 준공기념탑",
+      "placeUrl": "http://place.map.kakao.com/1767089486",
+      "confidence": 1,
+      "note": "AI 검수: 영상 속 '준공 50주년 기념비'와 특징적인 탑 모양은 경북 김천시 봉산면 광천리에 위치한 '서울부산간고속도로 준공기념탑'과 정확히 일치합니다.",
+      "aiChecked": "2026-12-02T03:09:39.131Z"
     },
     {
       "t": "12:02",
@@ -181,6 +186,6 @@
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-02T02:08:29.828Z",
+  "updatedAt": "2026-12-02T03:09:39.132Z",
   "geoVersion": 2
 }

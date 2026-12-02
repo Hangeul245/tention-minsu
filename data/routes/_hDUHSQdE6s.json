@@ -146,11 +146,16 @@
         "김일성별장"
       ],
       "access": "unknown",
-      "precision": "area",
-      "status": "review",
-      "lat": 38.4943416559629,
-      "lng": 128.427309190762,
-      "address": "강원특별자치도 고성군 현내면"
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.474256642000995,
+      "lng": 128.44363125255867,
+      "address": "강원특별자치도 고성군 거진읍 화포리 606-1",
+      "placeName": "화진포의성 김일성별장",
+      "placeUrl": "http://place.map.kakao.com/8013497",
+      "confidence": 0.97,
+      "note": "AI 검수: 후보 0은 이름이 정확히 '화진포의성 김일성별장'으로 영상 지점과 일치",
+      "aiChecked": "2026-12-02T03:08:49.671Z"
     },
     {
       "t": "17:48",
@@ -206,6 +211,6 @@
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-02T02:08:05.890Z",
+  "updatedAt": "2026-12-02T03:08:49.672Z",
   "geoVersion": 2
 }

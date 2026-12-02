@@ -16,10 +16,12 @@
       "q": [],
       "access": "unknown",
       "precision": "area",
-      "status": "review",
+      "status": "auto",
       "lat": 38.0965222523366,
       "lng": 127.075355784687,
-      "address": "경기 연천군"
+      "address": "경기 연천군",
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보가 없으며, 정확히 일치하는 위치를 확인할 수 없어 -1을 선택했습니다.",
+      "aiChecked": "2026-12-02T03:10:49.428Z"
     },
     {
       "t": "01:53",
@@ -162,6 +164,6 @@
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-02T02:08:09.616Z",
+  "updatedAt": "2026-12-02T03:10:49.428Z",
   "geoVersion": 2
 }

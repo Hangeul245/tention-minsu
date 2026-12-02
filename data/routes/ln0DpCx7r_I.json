@@ -17,11 +17,16 @@
         "교동대교"
       ],
       "access": "unknown",
-      "precision": "area",
-      "status": "review",
-      "lat": 37.7845285796273,
-      "lng": 126.283014815298,
-      "address": "인천 강화군 교동면"
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7892474570816,
+      "lng": 126.341301628555,
+      "address": "인천 강화군 양사면 인화리 991-3",
+      "placeName": "교동대교",
+      "placeUrl": "http://place.map.kakao.com/1381462731",
+      "confidence": 0.95,
+      "note": "AI 검수: 영상에서 교동도로 들어가기 위해 건너는 교동대교 진입 장면과 교동대교 주행 화면이 명확히 일치합니다.",
+      "aiChecked": "2026-12-02T03:09:49.643Z"
     },
     {
       "t": "02:50",
@@ -30,11 +35,16 @@
       "area": "하성면",
       "q": [],
       "access": "unknown",
-      "precision": "area",
-      "status": "review",
-      "lat": 37.7201465113611,
-      "lng": 126.631238316931,
-      "address": "경기 김포시 하성면"
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7182975837506,
+      "lng": 126.631193040337,
+      "address": "경기 김포시 하성면 태산로 16",
+      "placeName": "CU 김포하성점",
+      "placeUrl": "http://place.map.kakao.com/476328845",
+      "confidence": 0.78,
+      "note": "AI 검수: CU 김포하성점(태산로 16)은 기준점에서 0.2km 떨어져 교동대교와 임진각 사이에 위치해 영상 속 '김포 최전방 편의점'과 가장 일치한다",
+      "aiChecked": "2026-12-02T03:10:13.757Z"
     },
     {
       "t": "05:25",
@@ -171,6 +181,6 @@
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-02T02:08:12.256Z",
+  "updatedAt": "2026-12-02T03:10:13.758Z",
   "geoVersion": 2
 }

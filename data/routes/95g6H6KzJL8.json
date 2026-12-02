@@ -205,11 +205,16 @@
       "area": "대구광역시",
       "q": [],
       "access": "unknown",
-      "precision": "area",
-      "status": "review",
-      "lat": 35.8713802646199,
-      "lng": 128.601805491072,
-      "address": "대구"
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.880853851540934,
+      "lng": 128.61198293642389,
+      "address": "대구 동구 신암로 115",
+      "placeName": "명륜진사갈비 대구신암점",
+      "placeUrl": "http://place.map.kakao.com/754399076",
+      "confidence": 0.8,
+      "note": "AI 검수: 후보 10(대구신암점)이 기준점에서 가장 가까운 1.4km 거리이며, 김천과 죽령고개 사이에 위치해 실제 영상 지점과 가장 일치한다",
+      "aiChecked": "2026-12-02T03:08:21.561Z"
     },
     {
       "t": "19:36",
@@ -297,6 +302,6 @@
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-02T02:07:47.609Z",
+  "updatedAt": "2026-12-02T03:08:21.561Z",
   "geoVersion": 2
 }

@@ -18,11 +18,16 @@
         "인천국제공항"
       ],
       "access": "unknown",
-      "precision": "area",
-      "status": "review",
-      "lat": 37.4897691941308,
-      "lng": 126.559938977604,
-      "address": "인천 영종구"
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.449691917253595,
+      "lng": 126.45240378314084,
+      "address": "인천 영종구 공항로 272",
+      "placeName": "인천국제공항 제1여객터미널",
+      "placeUrl": "http://place.map.kakao.com/1731865578",
+      "confidence": 0.85,
+      "note": "AI 검수: 영상에 보이는 인천국제공항은 터미널 건물이며 후보 0이 가장 일반적인 터미널 명칭이므로 일치한다",
+      "aiChecked": "2026-12-02T03:08:45.938Z"
     },
     {
       "t": "02:00",
@@ -203,6 +208,6 @@
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-02T02:07:57.836Z",
+  "updatedAt": "2026-12-02T03:08:45.938Z",
   "geoVersion": 2
 }

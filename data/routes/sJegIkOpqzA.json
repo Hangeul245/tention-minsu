@@ -52,10 +52,12 @@
       ],
       "access": "unknown",
       "precision": "area",
-      "status": "review",
+      "status": "auto",
       "lat": 36.7451352105842,
       "lng": 128.833804437754,
-      "address": "경북 안동시 도산면"
+      "address": "경북 안동시 도산면",
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보에 해당 카페와 정확히 일치하는 위치가 없으므로 선택할 후보가 없습니다.",
+      "aiChecked": "2026-12-02T03:10:16.799Z"
     },
     {
       "t": "07:58",
@@ -113,6 +115,6 @@
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-02T02:08:22.093Z",
+  "updatedAt": "2026-12-02T03:10:16.799Z",
   "geoVersion": 2
 }
