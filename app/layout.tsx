@@ -29,8 +29,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <header className="site-header">
           <div className="wrap">
             <Link href="/" className="logo">
-              <span className="logo-shield">억</span>
-              억텐민수
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img className="logo-img logo-for-light" src="/logo-light.png" alt="억텐민수" width={501} height={120} />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img className="logo-img logo-for-dark" src="/logo-dark.png" alt="억텐민수" width={491} height={120} />
               <small>억텐션 루트 손민수</small>
             </Link>
             <a className="header-link" href={CHANNEL} target="_blank" rel="noreferrer">

@@ -86,6 +86,10 @@ img { display: block; max-width: 100%; }
   display: grid; place-items: center; width: 28px; height: 28px; border-radius: 8px;
   background: var(--red); color: #fff; font-size: 14px; font-weight: 800;
 }
+.logo-img { height: 28px; width: auto; display: block; }
+.logo-for-dark { display: none; }
+[data-theme="dark"] .logo-for-light { display: none; }
+[data-theme="dark"] .logo-for-dark { display: block; }
 .logo small { font-weight: 500; font-size: 13px; color: var(--ink-3); letter-spacing: -0.01em; margin-left: 2px; }
 .header-link {
   margin-left: auto; display: inline-flex; align-items: center; gap: 6px;
@@ -245,7 +249,11 @@ img { display: block; max-width: 100%; }
 
 @media (max-width: 560px) {
   .wrap { padding: 0 18px; }
-  .logo small { display: none; }
+  .logo-img { height: 28px; width: auto; display: block; }
+.logo-for-dark { display: none; }
+[data-theme="dark"] .logo-for-light { display: none; }
+[data-theme="dark"] .logo-for-dark { display: block; }
+.logo small { display: none; }
   .hero { padding-top: 40px; }
   .hero h1 { font-size: 30px; }
   .route-head h1 { font-size: 22px; }
