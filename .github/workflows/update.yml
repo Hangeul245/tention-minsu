@@ -2,7 +2,7 @@ name: 새 영상 자동 업데이트
 
 on:
   schedule:
-    - cron: "17 */3 * * *"
+      - cron: "23 19 * * 0"
   workflow_dispatch: {}
 
 permissions:
@@ -39,9 +39,11 @@ jobs:
           YOUTUBE_CHANNEL_ID: ${{ secrets.YOUTUBE_CHANNEL_ID }}
           YOUTUBE_CHANNEL_HANDLE: "@억텐션"
           KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+          
       - name: AI 자동 검수
         run: npm run verify
         env:
+          VERIFY_MAX: "60"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
