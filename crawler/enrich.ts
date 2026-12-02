@@ -13,7 +13,7 @@ import { GEO_VERSION, locateStops, type DraftStop } from "./geocode";
 import { listRouteIds, readRoute, writeRoute } from "./store";
 import { getVideo } from "./youtube";
 
-const MAX_PER_RUN = Number(process.env.ENRICH_MAX || 3);
+const MAX_PER_RUN = Number(process.env.ENRICH_MAX || 2);
 
 async function enrich(route: Route): Promise<boolean> {
   // 사람이 직접 고친 지점이 있으면 건드리지 않음

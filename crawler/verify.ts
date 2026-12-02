@@ -15,6 +15,7 @@ import "./env";
 import type { Route, Stop } from "../lib/types";
 import { distanceKm } from "../lib/time";
 import { generateJson } from "./gemini";
+import { groqJson, hasGroq } from "./groq";
 import { searchKeyword, type KakaoPlace } from "./kakao";
 import { listRouteIds, readRoute, writeRoute } from "./store";
 
@@ -91,7 +92,7 @@ async function collect(queries: string[], anchor: { lat: number; lng: number } |
   return [...seen.values()].slice(0, 12);
 }
 
-function prompt(route: Route, i: number, cands: Candidate[]): string {
+function prompt(route: Route, i: number, cands: Candidate[], withVideo: boolean): string {
   const s = route.stops[i];
   const prev = route.stops[i - 1];
   const next = route.stops[i + 1];
@@ -108,7 +109,7 @@ function prompt(route: Route, i: number, cands: Candidate[]): string {
     : "(후보 없음)";
 
   return `드라이브 유튜버 '억텐션' 영상 속 지점의 실제 위치를 확인하는 중이야.
-${WITH_VIDEO ? "첨부한 영상 구간(이 지점이 나오는 장면)의 말과 화면(표지판, 간판, 이정표, 내비 화면)을 근거로 삼아." : ""}
+${withVideo ? "첨부한 영상 구간(이 지점이 나오는 장면)의 말과 화면(표지판, 간판, 이정표, 내비 화면)을 근거로 삼아." : ""}
 
 [영상] ${route.title}
 [챕터] ${chapter ? `${chapter.region ? `[${chapter.region}] ` : ""}${chapter.title}` : "없음"}
@@ -126,35 +127,72 @@ ${list}
 - 확실하지 않으면 confidence 를 낮게.`;
 }
 
-async function ask(route: Route, i: number, cands: Candidate[], withVideo: boolean): Promise<Verdict> {
+const VERDICT_SHAPE =
+  '{"choice": 맞는 후보 번호(없으면 -1), "confidence": 0~1, "isAreaLevel": true/false, "newQueries": [검색어 최대 3개], "reason": "근거 한 문장"}';
+
+/** 글만 보고 판단: Groq 가 있으면 Groq(무료 한도 넉넉), 없으면 Gemini */
+async function askText(route: Route, i: number, cands: Candidate[]): Promise<Verdict> {
+  const text = prompt(route, i, cands, false);
+  if (hasGroq()) {
+    try {
+      return normalize(await groqJson<Verdict>(text, VERDICT_SHAPE));
+    } catch (e) {
+      console.log(`    Groq 실패 → Gemini 로 (${String(e).slice(0, 120)})`);
+    }
+  }
+  return normalize(await generateJson<Verdict>([{ text }], verdictSchema));
+}
+
+/** 영상 구간까지 보여주고 판단 (Gemini 만 가능) */
+async function askVideo(route: Route, i: number, cands: Candidate[]): Promise<Verdict> {
   const s = route.stops[i];
-  const text = { text: prompt(route, i, cands) };
-  if (!withVideo) return generateJson<Verdict>([text], verdictSchema);
   const clip = {
     fileData: { fileUri: `https://www.youtube.com/watch?v=${route.id}` },
     videoMetadata: { startOffset: `${s.sec}s`, endOffset: `${s.sec + 90}s` },
   };
-  try {
-    return await generateJson<Verdict>([clip, text], verdictSchema, true);
-  } catch (e) {
-    if (String(e).includes(" 429:")) throw e;
-    console.log(`    영상 구간 분석 실패 → 글만으로 판단 (${String(e).slice(0, 120)})`);
-    return generateJson<Verdict>([text], verdictSchema);
-  }
+  return normalize(await generateJson<Verdict>([clip, { text: prompt(route, i, cands, true) }], verdictSchema, true));
 }
+
+function normalize(v: Partial<Verdict>): Verdict {
+  return {
+    choice: Number.isInteger(v.choice) ? (v.choice as number) : -1,
+    confidence: typeof v.confidence === "number" ? v.confidence : 0,
+    isAreaLevel: !!v.isAreaLevel,
+    newQueries: Array.isArray(v.newQueries) ? v.newQueries.filter((q) => typeof q === "string") : [],
+    reason: typeof v.reason === "string" ? v.reason : "",
+  };
+}
+
+const settled = (v: Verdict) => v.isAreaLevel || (v.choice >= 0 && v.confidence >= ACCEPT);
 
 async function verifyStop(route: Route, i: number): Promise<void> {
   const s = route.stops[i];
   const anchor = anchorOf(route.stops, i);
   let cands = await collect(baseQueries(s), anchor);
-  let v = await ask(route, i, cands, WITH_VIDEO);
 
-  // 못 골랐으면 AI가 제안한 검색어로 한 번 더 (두 번째는 글만 → 한도 절약)
-  if ((v.choice < 0 || v.confidence < ACCEPT) && !v.isAreaLevel && v.newQueries?.length) {
+  // 1) 글로 먼저 판단 (한도 부담 적음)
+  let v = await askText(route, i, cands);
+
+  // 2) 못 골랐으면 AI가 제안한 검색어로 후보를 다시 모아서 한 번 더
+  if (!settled(v) && v.newQueries.length) {
     const more = await collect(v.newQueries.slice(0, 3), anchor);
     if (more.length) {
-      cands = more;
-      v = await ask(route, i, cands, false);
+      const v2 = await askText(route, i, more);
+      if (settled(v2) || v2.confidence > v.confidence) {
+        cands = more;
+        v = v2;
+      }
+    }
+  }
+
+  // 3) 그래도 애매하면 그 장면 영상을 Gemini 에게 보여줌 (한도를 많이 써서 마지막에)
+  if (!settled(v) && WITH_VIDEO && cands.length) {
+    try {
+      const vv = await askVideo(route, i, cands);
+      if (settled(vv) || vv.confidence > v.confidence) v = vv;
+    } catch (e) {
+      if (String(e).includes(" 429:")) throw e;
+      console.log(`    영상 구간 분석 실패 → 글 판단 결과 사용 (${String(e).slice(0, 120)})`);
     }
   }
 

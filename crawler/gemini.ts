@@ -4,7 +4,8 @@ import type { DraftStop } from "./geocode";
 import type { VideoInfo } from "./youtube";
 
 const BASE = "https://generativelanguage.googleapis.com/v1beta/models";
-const FALLBACK_MODELS = ["gemini-3.6-flash", "gemini-3.5-flash-lite"];
+/** 무료 한도는 모델마다 따로라서, 한 모델이 막히면 다음 모델로 넘어간다 */
+const FALLBACK_MODELS = ["gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.5-flash"];
 
 const schema = {
   type: "OBJECT",
@@ -100,27 +101,39 @@ export async function generateJson<T>(parts: unknown[], responseSchema: unknown,
     },
   };
 
-  let lastError = "";
-  for (const model of models) {
-    for (let attempt = 0; attempt < 2; attempt++) {
+  const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+  const errors: string[] = [];
+  for (const model of [...new Set(models)]) {
+    for (let attempt = 0; attempt < 3; attempt++) {
       const res = await callModel(model, body);
       if (res.ok) {
         const data = (await res.json()) as { candidates?: { content?: { parts?: { text?: string }[] } }[] };
         const text = data.candidates?.[0]?.content?.parts?.map((p) => p.text ?? "").join("") ?? "";
+        if (errors.length) console.log(`  (${model} 로 성공)`);
         return JSON.parse(text) as T;
       }
-      lastError = `${model} ${res.status}: ${(await res.text()).slice(0, 500)}`;
-      if (res.status === 429 && attempt === 0) {
-        console.log("  무료 한도에 걸려서 40초 기다렸다가 다시 시도해요...");
-        await new Promise((r) => setTimeout(r, 40_000));
+      const err = `${model} ${res.status}: ${(await res.text()).slice(0, 400)}`;
+      // 503/500: 일시적인 과부하 → 잠깐 쉬고 같은 모델로 다시
+      if ((res.status === 503 || res.status === 500) && attempt < 2) {
+        const wait = attempt === 0 ? 8_000 : 20_000;
+        console.log(`  ${model} 사용량 몰림(${res.status}) → ${wait / 1000}초 후 다시 시도`);
+        await sleep(wait);
         continue;
       }
+      errors.push(err);
       break;
     }
-    // 모델이 없으면(404) 다음 모델로, 그 외 오류는 바로 위로 던짐
-    if (!lastError.includes(" 404:")) break;
+    const last = errors[errors.length - 1] ?? "";
+    // 429(한도 초과)·404(모델 없음)·503(계속 몰림)은 모델마다 따로라서 다음 모델로 넘어감
+    if (/ (429|404|503|500):/.test(last)) {
+      console.log(`  ${model} 사용 불가 → 다음 모델로`);
+      continue;
+    }
+    throw new Error(last); // 그 외(키 오류 등)는 바로 실패
   }
-  throw new Error(lastError);
+  // 전부 막힘: 429 가 섞여 있으면 " 429:" 를 포함시켜서 호출한 쪽이 이번 실행을 멈추게 함
+  const all = errors.join(" | ");
+  throw new Error(errors.some((e) => / 429:/.test(e)) ? `모든 모델 한도 초과 429: ${all}` : all);
 }
 
 async function generate(parts: unknown[], lowRes: boolean): Promise<GeminiStop[]> {
