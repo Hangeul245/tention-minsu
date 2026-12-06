@@ -100,13 +100,22 @@ export default function RouteView({ route, siteUrl }: { route: Route; siteUrl: s
                 <li key={i} className={`stop ${active === i ? "active" : ""}`} onClick={() => select(i)}>
                   <span className={`num ${s.precision === "area" && !s.areaLevel ? "area" : !located ? "none" : ""}`}>{i + 1}</span>
                   <div>
-                    <div className="stop-name">{s.name}</div>
+                    <div className="stop-name">
+                      {s.name}
+                      {s.recommended && <span className="badge badge-pick">억텐션 추천</span>}
+                      {s.rating !== undefined && (
+                        <span className="badge badge-rating" title={s.ratingText}>
+                          ★ {s.rating}
+                        </span>
+                      )}
+                    </div>
                     {(s.placeName || s.address) && (
                       <div className="stop-sub">
                         {s.placeName && s.placeName !== s.name ? `${s.placeName} · ` : ""}
                         {s.address}
                       </div>
                     )}
+                    {s.comment && <div className="stop-comment">억텐션 한줄평 · {s.comment}</div>}
                     <div className="stop-row">
                       <button
                         className="time"

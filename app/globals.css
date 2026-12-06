@@ -91,8 +91,11 @@ img { display: block; max-width: 100%; }
 [data-theme="dark"] .logo-for-light { display: none; }
 [data-theme="dark"] .logo-for-dark { display: block; }
 .logo small { font-weight: 500; font-size: 13px; color: var(--ink-3); letter-spacing: -0.01em; margin-left: 2px; }
+.header-nav { margin-left: auto; display: flex; align-items: center; gap: 2px; }
+.nav-link { font-size: 13px; font-weight: 700; color: var(--ink); padding: 6px 12px; border-radius: 999px; }
+.nav-link:hover { background: var(--red-soft); color: var(--red); }
 .header-link {
-  margin-left: auto; display: inline-flex; align-items: center; gap: 6px;
+  display: inline-flex; align-items: center; gap: 6px;
   font-size: 13px; font-weight: 600; color: var(--ink-2); padding: 6px 12px 6px 8px; border-radius: 999px;
 }
 .icon-play { width: 18px; height: 18px; color: var(--red); flex: none; }
@@ -273,3 +276,31 @@ img { display: block; max-width: 100%; }
 
 /* 다크모드에서 카카오 지도 타일을 어둡게 (마커·선은 그대로) */
 [data-theme="dark"] .map img { filter: invert(0.92) hue-rotate(180deg) brightness(0.95) contrast(0.9); }
+
+/* ── 평점·추천 ───────────────────────────── */
+.badge-pick { background: var(--red); color: #fff; margin-left: 8px; vertical-align: 2px; }
+.badge-rating { background: var(--yellow-bg); color: var(--yellow-ink); margin-left: 6px; vertical-align: 2px; font-variant-numeric: tabular-nums; }
+.stop-comment { font-size: 13px; color: var(--ink-2); margin-top: 4px; }
+.pick-cta {
+  display: inline-flex; align-items: center; margin-top: 20px; padding: 10px 16px; border-radius: 999px;
+  background: var(--red-soft); color: var(--red); font-weight: 700; font-size: 14px;
+}
+.pick-cta:hover { background: var(--red); color: #fff; }
+
+.picks-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 22px; padding-bottom: 80px; align-items: start; }
+@media (max-width: 900px) { .picks-layout { grid-template-columns: 1fr; } }
+.pick-list { display: flex; flex-direction: column; gap: 12px; }
+.pick-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; cursor: pointer; transition: border-color 0.15s; }
+.pick-card:hover { border-color: var(--red-line); }
+.pick-card.active { border-color: var(--red); box-shadow: 0 0 0 3px var(--red-soft); }
+.pick-head { display: flex; align-items: baseline; gap: 4px; flex-wrap: wrap; }
+.pick-name { font-weight: 800; font-size: 16px; letter-spacing: -0.03em; }
+.pick-head .badge-pick { margin-left: 6px; }
+.pick-from { font-size: 12.5px; color: var(--ink-3); margin-top: 8px; }
+.pick-from a { color: var(--ink-2); font-weight: 600; }
+.pick-from a:hover { color: var(--red); }
+.pick-actions { display: flex; gap: 8px; margin-top: 12px; }
+.pick-actions .btn { flex: 0 0 auto; height: 36px; padding: 0 14px; font-size: 13px; }
+.note-ai { font-size: 12.5px; color: var(--ink-3); margin: 0 0 14px; }
+@media (max-width: 560px) { .nav-link { padding: 6px 8px; } .header-link { padding: 6px 8px 6px 6px; } }
+@media (max-width: 900px) { .picks-layout .map { height: 300px !important; } }

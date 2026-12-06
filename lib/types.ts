@@ -35,6 +35,14 @@ export interface Stop {
   aiChecked?: string;
   /** "김포", "충남 논산"처럼 지점 자체가 시·군 전체를 뜻함 (지역 중심 좌표가 정답) */
   areaLevel?: boolean;
+  /** 억텐션이 매긴 점수를 5점 만점으로 환산 (0.5 단위) */
+  rating?: number;
+  /** 영상에서 말한 점수 표현 그대로 (예: "10점 만점에 9점", "별 네 개") */
+  ratingText?: string;
+  /** 억텐션이 직접 추천한 곳 */
+  recommended?: boolean;
+  /** 억텐션의 평가 한 줄 요약 (원문 인용이 아니라 요약) */
+  comment?: string;
 }
 
 export interface Chapter {
@@ -58,4 +66,6 @@ export interface Route {
   geoVersion?: number;
   /** 사람이 정리한 루트를 AI가 영상을 보고 구체화한 시각 */
   enrichedAt?: string;
+  /** 구체화 로직 버전 (평점 추출이 추가되면서 2) */
+  enrichVersion?: number;
 }

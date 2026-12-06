@@ -11,6 +11,10 @@ export interface DraftStop {
   access?: Access;
   confidence?: number;
   note?: string;
+  rating?: number;
+  ratingText?: string;
+  recommended?: boolean;
+  comment?: string;
 }
 
 /** 이 값보다 확신도가 낮으면 좌표를 찾아도 검수 대기열로 보낸다 */
@@ -101,6 +105,10 @@ export async function locateStops(drafts: DraftStop[]): Promise<Stop[]> {
       access: d.access ?? "unknown",
       confidence: d.confidence,
       note: d.note,
+      rating: d.rating,
+      ratingText: d.ratingText,
+      recommended: d.recommended,
+      comment: d.comment,
       precision: "none",
       status: "review",
     };

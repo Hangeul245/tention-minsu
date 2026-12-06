@@ -30,6 +30,15 @@ const schema = {
           },
           confidence: { type: "NUMBER", description: "위치를 얼마나 확신하는지 0~1" },
           evidence: { type: "STRING", description: "근거: 자막에서 들은 말, 화면 속 표지판·이정표·내비 화면 등" },
+          ratingScore: { type: "NUMBER", nullable: true, description: "억텐션이 이 장소에 직접 매긴 점수. 매기지 않았으면 null" },
+          ratingScale: { type: "NUMBER", nullable: true, description: "그 점수의 만점 (5, 10, 100 등). 점수가 없으면 null" },
+          ratingText: { type: "STRING", nullable: true, description: "점수를 말한 표현 그대로 짧게. 예: '10점 만점에 9점'. 없으면 null" },
+          recommended: { type: "BOOLEAN", nullable: true, description: "억텐션이 이 장소를 직접 추천하거나 꼭 가보라고 했으면 true. 아니면 null" },
+          comment: {
+            type: "STRING",
+            nullable: true,
+            description: "억텐션의 평가를 25자 안팎으로 요약 (말을 그대로 옮기지 말고 요약). 평가가 없으면 null",
+          },
         },
         required: ["t", "name", "area", "queries", "access", "confidence", "evidence"],
       },
@@ -67,7 +76,10 @@ ${hintText}
 - queries 에는 카카오맵에서 검색했을 때 바로 그 장소가 나올 만한 공식 이름을 넣어 (다리, 댐, 습지, 휴게소, 식당 상호, 해변 이름 등).
   도로 끝이나 이름 없는 지점처럼 검색어가 없으면 빈 배열로 두고 area 를 최대한 좁게 써.
 - 민통선·DMZ 안쪽처럼 일반인이 마음대로 못 들어가는 곳은 access 를 tour 나 restricted 로 표시해.
-- 지어내지 마. 근거가 약하면 confidence 를 0.5 아래로 줘.`;
+- 지어내지 마. 근거가 약하면 confidence 를 0.5 아래로 줘.
+- 점수(ratingScore)와 추천(recommended)은 억텐션이 영상에서 직접 점수를 매기거나 "추천", "꼭 가보세요", "여기 진짜 좋다"처럼
+  분명하게 말한 경우에만 채워. 분위기로 짐작해서 넣지 말고, 아니면 null 로 둬.
+- comment 는 억텐션의 평가를 짧게 요약한 것이어야 해. 말을 길게 그대로 옮기지 마.`;
 }
 
 interface GeminiStop {
@@ -78,6 +90,19 @@ interface GeminiStop {
   access: DraftStop["access"];
   confidence: number;
   evidence: string;
+  ratingScore?: number | null;
+  ratingScale?: number | null;
+  ratingText?: string | null;
+  recommended?: boolean | null;
+  comment?: string | null;
+}
+
+/** 9/10 → 4.5, 4/5 → 4 (5점 만점, 0.5 단위) */
+export function toFive(score?: number | null, scale?: number | null): number | undefined {
+  if (typeof score !== "number" || !isFinite(score)) return undefined;
+  const sc = typeof scale === "number" && scale > 0 ? scale : score <= 5 ? 5 : score <= 10 ? 10 : 100;
+  const v = Math.round((score / sc) * 5 * 2) / 2;
+  return v >= 0 && v <= 5 ? v : undefined;
 }
 
 async function callModel(model: string, body: unknown): Promise<Response> {
@@ -173,5 +198,10 @@ export async function extractStops(video: VideoInfo, chapters: Chapter[], hints?
     // 영상을 못 보고 추측한 결과는 확신도를 깎아서 검수로 보내지게
     confidence: withVideo ? s.confidence : Math.min(s.confidence, 0.5),
     note: s.evidence,
+    // 영상을 못 본 경우엔 평점·추천을 믿을 수 없으니 버림
+    rating: withVideo ? toFive(s.ratingScore, s.ratingScale) : undefined,
+    ratingText: withVideo ? s.ratingText || undefined : undefined,
+    recommended: withVideo && s.recommended === true ? true : undefined,
+    comment: withVideo ? s.comment || undefined : undefined,
   }));
 }

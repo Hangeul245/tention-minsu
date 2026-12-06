@@ -35,6 +35,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <img className="logo-img logo-for-dark" src="/logo-dark.png" alt="억텐민수" width={491} height={120} />
               <small>억텐션 루트 손민수</small>
             </Link>
+            <nav className="header-nav">
+              <Link href="/picks" className="nav-link">
+                추천 장소
+              </Link>
             <a className="header-link" href={CHANNEL} target="_blank" rel="noreferrer">
               <svg className="icon-play" viewBox="0 0 24 24" aria-hidden="true">
                 <circle cx="12" cy="12" r="11" fill="currentColor" />
@@ -43,6 +47,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               억텐션 채널
             </a>
             <ThemeToggle />
+            </nav>
           </div>
         </header>
         <main>{children}</main>

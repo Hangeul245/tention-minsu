@@ -61,6 +61,8 @@ export async function ingest(id: string, force = false): Promise<"done" | "skipp
     source: "ai",
     updatedAt: new Date().toISOString(),
     geoVersion: GEO_VERSION,
+    // 새 영상은 처음 뽑을 때부터 평점·추천까지 같이 뽑으므로 구체화가 따로 필요 없음
+    enrichVersion: 2,
   };
   writeRoute(route);
   const review = stops.filter((s) => s.status === "review").length;
