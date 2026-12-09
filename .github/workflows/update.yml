@@ -2,7 +2,7 @@ name: 새 영상 자동 업데이트
 
 on:
   schedule:
-      - cron: "23 19 * * 0"
+    - cron: "23 19 * * 0"   # 매주 월요일 한국시간 새벽 4시 23분
   workflow_dispatch: {}
 
 permissions:
@@ -15,7 +15,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
@@ -39,7 +39,15 @@ jobs:
           YOUTUBE_CHANNEL_ID: ${{ secrets.YOUTUBE_CHANNEL_ID }}
           YOUTUBE_CHANNEL_HANDLE: "@억텐션"
           KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
-          
+      - name: 기존 루트 구체화
+        continue-on-error: true
+        run: npm run enrich
+        env:
+          ENRICH_MAX: "3"
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
       - name: AI 자동 검수
         run: npm run verify
         env:
