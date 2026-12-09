@@ -9,14 +9,17 @@
   "thumbnail": "https://i.ytimg.com/vi/95g6H6KzJL8/hqdefault.jpg",
   "stops": [
     {
-      "t": "00:48",
-      "sec": 48,
-      "name": "파주 통일대교 남단",
+      "t": "00:40",
+      "sec": 40,
+      "name": "통일대교 남단",
       "area": "파주시",
       "q": [
+        "통일대교남단",
         "통일대교"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.95,
+      "note": "자막 '통일대교에서부터 시작되는 1번 국도', 표지판 '전방 1.5km 부터 민통선 지역임(미승인차량 회차)' 및 유턴 지점",
       "precision": "place",
       "status": "auto",
       "lat": 37.902460481333854,
@@ -26,46 +29,58 @@
       "placeUrl": "http://place.map.kakao.com/8106684"
     },
     {
-      "t": "01:29",
-      "sec": 89,
-      "name": "공릉천",
-      "area": "파주시",
+      "t": "01:33",
+      "sec": 93,
+      "name": "필리핀군참전기념비",
+      "area": "고양시 덕양구",
       "q": [
-        "공릉천"
+        "필리핀군참전비",
+        "필리핀참전기념비"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.95,
+      "note": "영상 화면 핀 '필리핀군참전기념비', '고양시 덕양구입니다' 언급",
       "precision": "place",
       "status": "auto",
-      "lat": 37.7495472039718,
-      "lng": 126.761489780786,
-      "placeName": "공릉천",
-      "address": "경기 파주시 교하동",
-      "placeUrl": "http://place.map.kakao.com/21072492"
+      "lat": 37.68846834699005,
+      "lng": 126.87292911248484,
+      "placeName": "필리핀군참전기념비",
+      "address": "경기 고양시 덕양구 관산동 154-8",
+      "placeUrl": "http://place.map.kakao.com/8131621"
     },
     {
-      "t": "02:12",
-      "sec": 132,
-      "name": "서울월드컵경기장",
-      "area": "마포구",
+      "t": "02:40",
+      "sec": 160,
+      "name": "컴인워시 양천신월점",
+      "area": "양천구",
       "q": [
-        "서울월드컵경기장"
+        "컴인워시 양천신월점",
+        "컴인워시"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.9,
+      "note": "내비게이션 및 세차장 부스 'COME IN WASH', 서울을 벗어나기 직전 1번 국도변 세차장 방문",
+      "comment": "깨끗해져서 운전할 맛이 난다고 평가함",
       "precision": "place",
       "status": "auto",
-      "lat": 37.56825003712418,
-      "lng": 126.89724365713197,
-      "placeName": "서울월드컵경기장",
-      "address": "서울 마포구 월드컵로 240",
-      "placeUrl": "http://place.map.kakao.com/11512288"
+      "lat": 37.510668505014486,
+      "lng": 126.87106856145981,
+      "placeName": "컴인워시 HD신정점",
+      "address": "서울 양천구 목동로 17",
+      "placeUrl": "http://place.map.kakao.com/233974507"
     },
     {
-      "t": "03:09",
-      "sec": 189,
-      "name": "오산 맥도날드",
+      "t": "03:13",
+      "sec": 193,
+      "name": "맥도날드 오산DT점",
       "area": "오산시",
-      "q": [],
-      "access": "unknown",
+      "q": [
+        "맥도날드 오산DT점"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "오산 진입 후 1번 국도변 맥도날드 드라이브스루 매장 방문, 빅아치 버거 시식",
+      "comment": "빅맥과 쿼터파운더가 합쳐진 맛이라 평가함",
       "precision": "place",
       "status": "auto",
       "lat": 37.1399372574714,
@@ -75,14 +90,58 @@
       "placeUrl": "http://place.map.kakao.com/7862202"
     },
     {
-      "t": "04:48",
-      "sec": 288,
-      "name": "세종 베어트리파크",
+      "t": "04:06",
+      "sec": 246,
+      "name": "1번국도카페",
+      "area": "천안시 서북구",
+      "q": [
+        "1번국도카페",
+        "라이더카페 1번국도"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 카카오맵에 후보가 없으며, 제공된 정보와 일치하는 구체적인 장소를 찾을 수 없으므로 선택할 후보가 없습니다.",
+      "recommended": true,
+      "comment": "국도 여행자를 위한 쉼터 콘셉트를 호평함",
+      "precision": "area",
+      "status": "auto",
+      "lat": 36.8784484280164,
+      "lng": 127.154969215538,
+      "address": "충남 천안시 서북구",
+      "aiChecked": "2026-12-09T04:29:33.937Z"
+    },
+    {
+      "t": "04:45",
+      "sec": 285,
+      "name": "원조할머니학화호두과자 남천안점",
+      "area": "천안시 동남구",
+      "q": [
+        "원조할머니학화호두과자 남천안점",
+        "원조할머니학화호두과자"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "간판 '원조 할머니학화 호두과자 남천안점', 1번 국도변 호두과자 구매",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.8008354963597,
+      "lng": 127.164861625569,
+      "placeName": "할머니학화호도과자 천안구성동본점",
+      "address": "충남 천안시 동남구 천안대로 590",
+      "placeUrl": "http://place.map.kakao.com/9594565"
+    },
+    {
+      "t": "04:55",
+      "sec": 295,
+      "name": "베어트리파크",
       "area": "세종특별자치시",
       "q": [
         "베어트리파크"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "입구 간판 'BEARTREEPARK', 입장권 구매 및 곰 사육장 관람",
+      "comment": "곰들이 귀여워서 입장료가 아깝지 않았다고 함",
       "precision": "place",
       "status": "auto",
       "lat": 36.67198590355356,
@@ -92,56 +151,54 @@
       "placeUrl": "http://place.map.kakao.com/21288904"
     },
     {
-      "t": "06:22",
-      "sec": 382,
-      "name": "충남 논산",
-      "area": "논산시",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
-      "status": "auto",
-      "lat": 36.1871836043026,
-      "lng": 127.098734690891,
-      "address": "충남 논산시",
-      "areaLevel": true
-    },
-    {
       "t": "06:54",
       "sec": 414,
-      "name": "전북 완주",
+      "name": "완주 삼계졸음쉼터",
       "area": "완주군",
-      "q": [],
-      "access": "unknown",
+      "q": [
+        "삼계졸음쉼터"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보에 완주 삼계졸음쉼터와 정확히 일치하는 위치가 없으므로 선택할 후보가 없음",
       "precision": "area",
       "status": "auto",
       "lat": 35.9048145963415,
       "lng": 127.162119017463,
       "address": "전북특별자치도 완주군",
-      "areaLevel": true
+      "aiChecked": "2026-12-09T04:29:35.928Z"
     },
     {
-      "t": "07:48",
-      "sec": 468,
-      "name": "광주 광산구",
-      "area": "광산구",
-      "q": [],
-      "access": "unknown",
+      "t": "08:44",
+      "sec": 524,
+      "name": "광주 모텔 (숙소)",
+      "area": "광주광역시",
+      "q": [
+        "광주 북구 모텔"
+      ],
+      "access": "open",
+      "confidence": 0.7,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제시된 후보들은 모두 북구에 위치한 호텔·모텔이며, 영상에 나온 광산구 1번 국도변 모텔과 일치하는 후보가 없어",
+      "comment": "모기 때문에 잠을 설쳤다고 언급함",
       "precision": "area",
       "status": "auto",
-      "lat": 35.1395471867532,
-      "lng": 126.793633444381,
-      "address": "전남광주통합특별시 광산구",
-      "areaLevel": true
+      "lat": 35.1601037626652,
+      "lng": 126.851629955742,
+      "address": "전남광주통합특별시",
+      "aiChecked": "2026-12-09T04:30:19.139Z"
     },
     {
-      "t": "10:18",
-      "sec": 618,
-      "name": "무안 청호쉼터",
+      "t": "10:19",
+      "sec": 619,
+      "name": "청호쉼터",
       "area": "무안군",
       "q": [
         "청호쉼터"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.95,
+      "note": "'2번 국도에 있는 청호쉼터라고 하는 곳입니다' 언급, 운동기구 및 화장실 이용",
+      "comment": "화장실이 깨끗하다고 언급함",
       "precision": "place",
       "status": "auto",
       "lat": 34.788895818249,
@@ -151,21 +208,45 @@
       "placeUrl": "http://place.map.kakao.com/27428196"
     },
     {
-      "t": "11:24",
-      "sec": 684,
-      "name": "보성 휴게소",
-      "area": "보성군",
+      "t": "10:57",
+      "sec": 657,
+      "name": "강진천변생태호수공원",
+      "area": "강진군",
       "q": [
-        "보성녹차휴게소"
+        "강진천변생태호수공원"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면 핀 '강진천변생태호수공원', 공원 내 호수와 산책로, 강아지와 마주침",
+      "comment": "시설에 비해 방문객이 적어 쓸쓸하다고 함",
       "precision": "place",
       "status": "auto",
-      "lat": 34.807073975287,
-      "lng": 127.180809225146,
-      "placeName": "보성녹차휴게소 순천방향",
-      "address": "전남광주통합특별시 보성군 겸백면 수남리 403",
-      "placeUrl": "http://place.map.kakao.com/21029005"
+      "lat": 34.6392913395286,
+      "lng": 126.752078430447,
+      "placeName": "강진천변생태호수공원",
+      "address": "전남광주통합특별시 강진군 강진읍 지전로안길 281",
+      "placeUrl": "http://place.map.kakao.com/27056122"
+    },
+    {
+      "t": "11:24",
+      "sec": 684,
+      "name": "보성녹차골휴게소",
+      "area": "보성군",
+      "q": [
+        "보성녹차골휴게소",
+        "녹차골휴게소"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면 핀 '보성녹차골휴게소', GS25 편의점에서 컵라면 취식 및 화장실 이용",
+      "comment": "화장실 인테리어가 매우 세련되었다고 호평함",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.7602616979783,
+      "lng": 127.103681295512,
+      "placeName": "보성녹차골휴게소",
+      "address": "전남광주통합특별시 보성군 보성읍 녹색로 2836",
+      "placeUrl": "http://place.map.kakao.com/10269871"
     },
     {
       "t": "12:16",
@@ -175,7 +256,11 @@
       "q": [
         "순천만국가정원"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "'대한민국 1호 국가정원 순천만 국가정원입니다', 입장권 바코드 스캔 후 정원 산책",
+      "recommended": true,
+      "comment": "지상낙원 같은 느낌이라며 극찬함",
       "precision": "place",
       "status": "auto",
       "lat": 34.9292183256846,
@@ -185,63 +270,157 @@
       "placeUrl": "http://place.map.kakao.com/25052480"
     },
     {
-      "t": "15:01",
-      "sec": 901,
-      "name": "경북 김천",
-      "area": "김천시",
-      "q": [],
-      "access": "unknown",
+      "t": "13:05",
+      "sec": 785,
+      "name": "배둔교차로 (2호선-3호선 분기점)",
+      "area": "진주시",
+      "q": [
+        "배둔교차로"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 영상 속 위치는 진주에서 국도 2호선과 국도 3호선이 교차하는 진주시 가좌동 부근(가좌교차로 일대)이나, 제시된 후보는 고성군 청광사거리로 일치하지 않습니다.",
       "precision": "area",
       "status": "auto",
-      "lat": 36.1398881671645,
-      "lng": 128.11362447591,
-      "address": "경북 김천시",
-      "areaLevel": true
+      "lat": 35.1802228341536,
+      "lng": 128.107706335688,
+      "address": "경남 진주시",
+      "aiChecked": "2026-12-09T04:31:12.640Z"
     },
     {
-      "t": "15:40",
-      "sec": 940,
-      "name": "대구 명륜진사갈비",
-      "area": "대구광역시",
-      "q": [],
-      "access": "unknown",
+      "t": "15:25",
+      "sec": 925,
+      "name": "동아아이비인후과의원",
+      "area": "대구 북구",
+      "q": [
+        "동아아이비인후과의원"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보 목록에 실제 영상에 나오는 동아아이비인후과의원과 정확히 일치하는 항목이 없으므로 선택할 후보가 없습니다.",
+      "precision": "area",
+      "status": "auto",
+      "lat": 35.8856831131871,
+      "lng": 128.582781134786,
+      "address": "대구 북구",
+      "aiChecked": "2026-12-09T04:31:17.040Z"
+    },
+    {
+      "t": "15:51",
+      "sec": 951,
+      "name": "명륜진사갈비 대구태전점",
+      "area": "대구 북구",
+      "q": [
+        "명륜진사갈비 대구태전점"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "간판 '명륜진사갈비 대구태전점', 1인 식사 후 고기 구워 먹음",
+      "recommended": true,
+      "comment": "인심 좋게 맞아주셔서 맛있게 먹었다고 함",
       "precision": "place",
       "status": "auto",
-      "lat": 35.880853851540934,
-      "lng": 128.61198293642389,
-      "address": "대구 동구 신암로 115",
-      "placeName": "명륜진사갈비 대구신암점",
-      "placeUrl": "http://place.map.kakao.com/754399076",
-      "confidence": 0.8,
-      "note": "AI 검수: 후보 10(대구신암점)이 기준점에서 가장 가까운 1.4km 거리이며, 김천과 죽령고개 사이에 위치해 실제 영상 지점과 가장 일치한다",
-      "aiChecked": "2026-12-02T03:08:21.561Z"
+      "lat": 35.9127519267201,
+      "lng": 128.548062960887,
+      "placeName": "명륜진사갈비 대구태전점",
+      "address": "대구 북구 칠곡중앙대로 187",
+      "placeUrl": "http://place.map.kakao.com/873494669"
     },
     {
-      "t": "19:36",
-      "sec": 1176,
-      "name": "죽령고개",
+      "t": "16:29",
+      "sec": 989,
+      "name": "호텔 소호 (HOTEL SOHO 102)",
+      "area": "대구 북구",
+      "q": [
+        "호텔소호",
+        "HOTEL SOHO 102"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "건물 외벽 간판 'HOTEL SOHO 102', 주말 6만원대 숙소 투숙",
+      "comment": "깔끔하고 따뜻한 물도 잘 나와 매우 만족함",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.914466822230146,
+      "lng": 128.5477119822996,
+      "placeName": "호텔소호102",
+      "address": "대구 북구 학정로9길 10",
+      "placeUrl": "http://place.map.kakao.com/1622309806"
+    },
+    {
+      "t": "18:43",
+      "sec": 1123,
+      "name": "마늘하우스 (GARLIC HOUSE)",
+      "area": "의성군",
+      "q": [
+        "마늘하우스",
+        "의성 마늘하우스"
+      ],
+      "access": "open",
+      "confidence": 0.85,
+      "note": "AI 검수: 후보는 이름이 '갈릭하우스'이며 의성군 단촌면에 위치해 영상 속 '마늘하우스 (GARLIC HOUSE)'와 일치한다",
+      "comment": "바삭하고 빵 맛도 나서 맛있다고 호평함",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.395021152349,
+      "lng": 128.680386501376,
+      "address": "경북 의성군 단촌면 경북대로 6256",
+      "placeName": "갈릭하우스",
+      "placeUrl": "http://place.map.kakao.com/658652289",
+      "aiChecked": "2026-12-09T04:31:20.164Z"
+    },
+    {
+      "t": "19:56",
+      "sec": 1196,
+      "name": "죽령휴게소",
       "area": "단양군",
       "q": [
-        "죽령"
+        "죽령휴게소"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면 핀 '죽령휴게소', 영주-단양 경계 중령고개 정상 휴게소에서 따뜻한 레몬차 음용",
+      "comment": "목이 풀린다며 깔끔한 시설을 칭찬함",
       "precision": "place",
       "status": "auto",
-      "lat": 36.898299583119844,
-      "lng": 128.4362179719987,
-      "placeName": "죽령",
-      "address": "충북 단양군 대강면 용부원리 산 1-13",
-      "placeUrl": "http://place.map.kakao.com/15171338"
+      "lat": 36.8987742823407,
+      "lng": 128.435856654318,
+      "placeName": "단양죽령휴게소",
+      "address": "충북 단양군 대강면 용부원리 43-83",
+      "placeUrl": "http://place.map.kakao.com/2107094496"
     },
     {
-      "t": "22:08",
-      "sec": 1328,
-      "name": "평창 평화와번창",
+      "t": "21:13",
+      "sec": 1273,
+      "name": "GS25 횡성동문점",
+      "area": "횡성군",
+      "q": [
+        "GS25 횡성동문점"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 카카오맵에 해당 정확한 'GS25 횡성동문점' 후보가 없으므로 선택할 수 없습니다.",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.4917832355593,
+      "lng": 127.985070911254,
+      "address": "강원특별자치도 횡성군",
+      "aiChecked": "2026-12-09T04:31:22.226Z"
+    },
+    {
+      "t": "22:17",
+      "sec": 1337,
+      "name": "평화와번창 펜션",
       "area": "평창군",
       "q": [
-        "평화와번창"
+        "평화와번창",
+        "평화와번창 펜션"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.95,
+      "note": "간판 '평화와번창', 닌텐도 스위치가 비치된 펜션 숙박",
+      "recommended": true,
+      "comment": "스위치 게임기 덕분에 대성공한 숙소라 평가함",
       "precision": "place",
       "status": "auto",
       "lat": 37.5977728681421,
@@ -253,12 +432,16 @@
     {
       "t": "23:40",
       "sec": 1420,
-      "name": "횡성 산일리오",
+      "name": "산일리오",
       "area": "횡성군",
       "q": [
         "산일리오"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면 핀 '산일리오', 평창 메밀 막걸리 라떼 주문, 대형 정원 산책",
+      "recommended": true,
+      "comment": "대자연 속 테마파크 같은 거대한 정원 카페",
       "precision": "place",
       "status": "auto",
       "lat": 37.5649199134703,
@@ -268,15 +451,37 @@
       "placeUrl": "http://place.map.kakao.com/229207703"
     },
     {
-      "t": "24:54",
-      "sec": 1494,
-      "name": "진고개 정상",
+      "t": "24:34",
+      "sec": 1474,
+      "name": "케렌시아 (QUERENCIA)",
       "area": "평창군",
       "q": [
-        "진고개휴게소",
-        "진고개"
+        "카페 케렌시아 평창",
+        "케렌시아 평창"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.9,
+      "note": "건물 간판 'QUERENCIA', 아메리카노 테이크아웃",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.67513866207234,
+      "lng": 128.5964875936545,
+      "placeName": "케렌시아",
+      "address": "강원특별자치도 평창군 진부면 진고개로 86-2",
+      "placeUrl": "http://place.map.kakao.com/518558134"
+    },
+    {
+      "t": "25:05",
+      "sec": 1505,
+      "name": "진고개 정상휴게소",
+      "area": "평창군",
+      "q": [
+        "진고개정상휴게소",
+        "진고개휴게소"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "간판 '진고개 정상 휴게소', 해발 960m 표지판",
       "precision": "place",
       "status": "auto",
       "lat": 37.76564145570348,
@@ -288,20 +493,177 @@
     {
       "t": "25:56",
       "sec": 1556,
-      "name": "양양 해변 카페",
+      "name": "모하나 카페 (MOHANA)",
       "area": "양양군",
-      "q": [],
-      "access": "unknown",
+      "q": [
+        "모하나",
+        "양양 모하나",
+        "모하나 카페"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "간판 'MOHANA', 하조대 해변 교통표지판 조형물 앞 카페, 24시간 전국일주 당시 방문했던 추억의 장소",
+      "recommended": true,
+      "comment": "카페 뷰가 바다 바로 앞이라 너무 예쁘다고 함",
       "precision": "place",
       "status": "auto",
-      "lat": 38.1172453350287,
-      "lng": 128.631989585196,
-      "placeName": "파스쿠찌 낙산해변점",
-      "address": "강원특별자치도 양양군 강현면 일출로 31-10",
-      "placeUrl": "http://place.map.kakao.com/803805274"
+      "lat": 37.99411974142267,
+      "lng": 128.74197916594227,
+      "placeName": "모하나",
+      "address": "강원특별자치도 양양군 현북면 잔교리 4-9",
+      "placeUrl": "http://place.map.kakao.com/253988586"
+    },
+    {
+      "t": "27:04",
+      "sec": 1624,
+      "name": "제진검문소",
+      "area": "고성군",
+      "q": [
+        "제진검문소"
+      ],
+      "access": "restricted",
+      "confidence": 0.95,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 카카오맵에 제진검문소에 해당하는 후보가 없으므로 정확히 일치하는 장소를 찾을 수 없음",
+      "precision": "area",
+      "status": "auto",
+      "lat": 38.3805924324313,
+      "lng": 128.467866303854,
+      "address": "강원특별자치도 고성군",
+      "aiChecked": "2026-12-09T04:31:23.973Z"
+    },
+    {
+      "t": "27:48",
+      "sec": 1668,
+      "name": "고성 통일전망타워 (7호선 종점)",
+      "area": "고성군",
+      "q": [
+        "고성통일전망타워",
+        "통일전망대"
+      ],
+      "access": "tour",
+      "confidence": 1,
+      "note": "간판 '고성통일전망타워', 7번 국도의 마지막 지점에서 북한 쪽 바라봄",
+      "recommended": true,
+      "comment": "7번 국도의 끝이자 이번 국도 릴레이의 종착점",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.58668704824648,
+      "lng": 128.3748882244336,
+      "placeName": "고성통일전망타워",
+      "address": "강원특별자치도 고성군 현내면 통일전망대로 457",
+      "placeUrl": "http://place.map.kakao.com/1439312170"
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-02T03:08:21.561Z",
-  "geoVersion": 2
+  "updatedAt": "2026-12-09T04:31:23.974Z",
+  "geoVersion": 2,
+  "chapters": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "title": "여정의 시작"
+    },
+    {
+      "t": "00:48",
+      "sec": 48,
+      "title": "파주 통일대교 남단"
+    },
+    {
+      "t": "01:29",
+      "sec": 89,
+      "title": "공릉천"
+    },
+    {
+      "t": "02:12",
+      "sec": 132,
+      "title": "서울 월드컵경기장"
+    },
+    {
+      "t": "03:09",
+      "sec": 189,
+      "title": "오산 맥도날드"
+    },
+    {
+      "t": "04:06",
+      "sec": 246,
+      "title": "1번국도카페"
+    },
+    {
+      "t": "04:48",
+      "sec": 288,
+      "title": "세종 베어트리파크"
+    },
+    {
+      "t": "06:22",
+      "sec": 382,
+      "title": "충남 논산"
+    },
+    {
+      "t": "06:54",
+      "sec": 414,
+      "title": "전북 완주"
+    },
+    {
+      "t": "07:48",
+      "sec": 468,
+      "title": "광주 광산구"
+    },
+    {
+      "t": "10:18",
+      "sec": 618,
+      "title": "무안 청호쉼터"
+    },
+    {
+      "t": "11:24",
+      "sec": 684,
+      "title": "보성 휴게소"
+    },
+    {
+      "t": "12:16",
+      "sec": 736,
+      "title": "순천만 국가정원"
+    },
+    {
+      "t": "15:01",
+      "sec": 901,
+      "title": "경북 김천"
+    },
+    {
+      "t": "15:40",
+      "sec": 940,
+      "title": "대구 명륜진사갈비"
+    },
+    {
+      "t": "19:36",
+      "sec": 1176,
+      "title": "영주~단양 죽령고개"
+    },
+    {
+      "t": "22:08",
+      "sec": 1328,
+      "title": "평창 평화와번창"
+    },
+    {
+      "t": "23:40",
+      "sec": 1420,
+      "title": "횡성 산일리오"
+    },
+    {
+      "t": "24:54",
+      "sec": 1494,
+      "title": "진고개 정상"
+    },
+    {
+      "t": "25:56",
+      "sec": 1556,
+      "title": "양양 해변 카페"
+    },
+    {
+      "t": "26:42",
+      "sec": 1602,
+      "title": "최종 도착지"
+    }
+  ],
+  "enrichedAt": "2026-12-09T04:28:04.067Z",
+  "enrichVersion": 2
 }

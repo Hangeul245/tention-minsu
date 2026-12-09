@@ -11,75 +11,227 @@
     {
       "t": "00:18",
       "sec": 18,
-      "name": "김포",
+      "name": "스타벅스 김포애기봉생태공원점",
       "area": "김포시",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
+      "q": [
+        "스타벅스 김포애기봉생태공원점",
+        "애기봉평화생태공원"
+      ],
+      "access": "tour",
+      "confidence": 1,
+      "note": "화면 그래픽 '김포 애기봉평화생태공원', 스타벅스 매장 및 사이렌 오더 화면 '김포애기봉생태공원'",
+      "comment": "풍경이 너무 좋고 찾아온 보람이 느껴지는 곳",
+      "precision": "place",
       "status": "auto",
-      "lat": 37.6152686898331,
-      "lng": 126.715657922927,
-      "address": "경기 김포시",
-      "areaLevel": true
+      "lat": 37.7554368325198,
+      "lng": 126.595394107226,
+      "placeName": "스타벅스 김포애기봉생태공원점",
+      "address": "경기 김포시 월곶면 평화공원로 289",
+      "placeUrl": "http://place.map.kakao.com/1531363449"
+    },
+    {
+      "t": "03:22",
+      "sec": 202,
+      "name": "쉐이크쉑 파주프리미엄아울렛점",
+      "area": "파주시",
+      "q": [
+        "쉐이크쉑 파주프리미엄아울렛점",
+        "파주프리미엄아울렛"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 안내 그래픽 및 건물 간판 'SHAKE SHACK', '파주 프리미엄 아울렛'",
+      "comment": "푸짐하고 패티 맛이 확 느껴지나 세트는 과한 편",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.76935123203182,
+      "lng": 126.69538496317304,
+      "placeName": "쉐이크쉑 파주점",
+      "address": "경기 파주시 탄현면 필승로 200",
+      "placeUrl": "http://place.map.kakao.com/1608947209"
+    },
+    {
+      "t": "07:14",
+      "sec": 434,
+      "name": "올리브영 철원동송점",
+      "area": "철원군",
+      "q": [
+        "올리브영 철원동송점"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "영상 자막 및 정보 그래픽 '철원 동송읍', 매장 간판 'OLIVE YOUNG'",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.207622389218066,
+      "lng": 127.21834734334836,
+      "placeName": "올리브영 철원동송점",
+      "address": "강원특별자치도 철원군 동송읍 금학로 213",
+      "placeUrl": "http://place.map.kakao.com/444433093"
+    },
+    {
+      "t": "09:21",
+      "sec": 561,
+      "name": "현대모텔",
+      "area": "철원군",
+      "q": [
+        "현대모텔 동송읍",
+        "철원 현대모텔"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "철원 동송읍 숙소 탐색 중 간판 '현대모텔', 객실 키 '현대모텔 810호'",
+      "comment": "시설은 깨끗하나 방음 등 손님 운이 아쉬웠음",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2089475398087,
+      "lng": 127.217412761789,
+      "placeName": "현대파크",
+      "address": "강원특별자치도 철원군 동송읍 금학로 229",
+      "placeUrl": "http://place.map.kakao.com/13617890"
+    },
+    {
+      "t": "14:14",
+      "sec": 854,
+      "name": "CGV 원통",
+      "area": "인제군",
+      "q": [
+        "CGV 원통",
+        "원통체육문화센터"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "원통체육문화센터 건물 외벽 간판 'CGV', 영수증 'CGV 원통'",
+      "comment": "상영관을 단독 대관한 듯 편하게 즐기기 좋음",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.120186660266945,
+      "lng": 128.20656313767458,
+      "placeName": "CGV 원통",
+      "address": "강원특별자치도 인제군 북면 금강로11번길 19",
+      "placeUrl": "http://place.map.kakao.com/1869889806"
+    },
+    {
+      "t": "16:52",
+      "sec": 1012,
+      "name": "도미노피자 인제원통점",
+      "area": "인제군",
+      "q": [
+        "도미노피자 인제원통점"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "매장 간판 'Domino's Pizza 인제원통점'",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.06635715739562,
+      "lng": 128.1751797102862,
+      "placeName": "도미노피자 인제원통점",
+      "address": "강원특별자치도 인제군 인제읍 인제로206번길 38",
+      "placeUrl": "http://place.map.kakao.com/72587541"
+    },
+    {
+      "t": "17:15",
+      "sec": 1035,
+      "name": "미시령옛길",
+      "area": "인제군",
+      "q": [
+        "미시령옛길"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "도로 표지판 '미시령 옛길', '미시령옛길 교통안내'",
+      "comment": "안개가 심해 아찔했으나 타이어 접지력이 든든했음",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2166145272268,
+      "lng": 128.420869426612,
+      "placeName": "플로팅웨일 설악도적폭포스테이",
+      "address": "강원특별자치도 인제군 북면 미시령옛길 140",
+      "placeUrl": "http://place.map.kakao.com/1564596104"
+    },
+    {
+      "t": "18:13",
+      "sec": 1093,
+      "name": "소노펠리체 델피노",
+      "area": "고성군",
+      "q": [
+        "소노펠리체 델피노",
+        "소노펠리체 델피노 이스트타워"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "정보 그래픽 '고성 토성면 소노호텔앤리조트', 건물 'DEL PINO', 'SONO FELICE EAST TOWER', 객실문 표기 'SONO FELICE E212'",
+      "comment": "울산바위 뷰와 온천수 자쿠지가 매우 인상적임",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.20924186429029,
+      "lng": 128.4969170886013,
+      "placeName": "소노펠리체 델피노",
+      "address": "강원특별자치도 고성군 토성면 미시령옛길 1153",
+      "placeUrl": "http://place.map.kakao.com/1811452203"
+    },
+    {
+      "t": "22:14",
+      "sec": 1334,
+      "name": "더엠브로시아",
+      "area": "고성군",
+      "q": [
+        "더엠브로시아"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "소노펠리체 10층 카페 간판 'THE AMBROSIA', 설악산 울산바위 통창 뷰",
+      "comment": "울산바위가 한눈에 보이는 최고의 전망 명소",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.209127107017125,
+      "lng": 128.4970859910626,
+      "placeName": "소노펠리체 델피노 더엠브로시아",
+      "address": "강원특별자치도 고성군 토성면 미시령옛길 1153",
+      "placeUrl": "http://place.map.kakao.com/2032527565"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-09T04:26:30.920Z",
+  "geoVersion": 2,
+  "chapters": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "title": "인트로"
+    },
+    {
+      "t": "00:18",
+      "sec": 18,
+      "title": "김포"
     },
     {
       "t": "03:07",
       "sec": 187,
-      "name": "파주",
-      "area": "파주시",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
-      "status": "auto",
-      "lat": 37.7600449967302,
-      "lng": 126.779881359268,
-      "address": "경기 파주시",
-      "areaLevel": true
+      "title": "파주"
     },
     {
       "t": "07:08",
       "sec": 428,
-      "name": "철원",
-      "area": "철원군",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
-      "status": "auto",
-      "lat": 38.1467919880831,
-      "lng": 127.313379851684,
-      "address": "강원특별자치도 철원군",
-      "areaLevel": true
+      "title": "철원"
+    },
+    {
+      "t": "09:08",
+      "sec": 548,
+      "title": "숙소"
     },
     {
       "t": "14:06",
       "sec": 846,
-      "name": "인제",
-      "area": "인제군",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
-      "status": "auto",
-      "lat": 38.0697061389168,
-      "lng": 128.170351448366,
-      "address": "강원특별자치도 인제군",
-      "areaLevel": true
+      "title": "인제"
     },
     {
       "t": "18:12",
       "sec": 1092,
-      "name": "고성",
-      "area": "고성군 강원",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
-      "status": "auto",
-      "lat": 38.3805924324313,
-      "lng": 128.467866303854,
-      "address": "강원특별자치도 고성군",
-      "areaLevel": true
+      "title": "고성"
     }
   ],
-  "source": "curated",
-  "updatedAt": "2026-12-02T02:07:43.458Z",
-  "geoVersion": 2
+  "enrichedAt": "2026-12-09T04:26:30.920Z",
+  "enrichVersion": 2
 }

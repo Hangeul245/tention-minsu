@@ -9,23 +9,144 @@
   "thumbnail": "https://i.ytimg.com/vi/yup4IRmXeXk/hqdefault.jpg",
   "stops": [
     {
-      "t": "01:07",
-      "sec": 67,
-      "name": "봉포·천진해변",
+      "t": "01:15",
+      "sec": 75,
+      "name": "봉포스위트엠오션파크",
       "area": "토성면",
       "q": [
-        "천진해수욕장",
-        "천진해변",
-        "봉포해수욕장"
+        "봉포스위트엠오션파크"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "화면에 아파트 단지명 '봉포스위트엠오션파크' 자막 및 외벽 로고 표시",
+      "comment": "속초 대비 저렴하나 단지 주변 인프라가 아쉬움",
       "precision": "place",
       "status": "auto",
-      "lat": 38.25993755726572,
-      "lng": 128.56070764866394,
-      "placeName": "천진해변",
-      "address": "강원특별자치도 고성군 토성면 천진리",
-      "placeUrl": "http://place.map.kakao.com/10851632"
+      "lat": 38.24815668380975,
+      "lng": 128.56531037357988,
+      "placeName": "봉포스위트엠오션파크아파트",
+      "address": "강원특별자치도 고성군 토성면 광포1길 7",
+      "placeUrl": "http://place.map.kakao.com/1636930837"
+    },
+    {
+      "t": "01:54",
+      "sec": 114,
+      "name": "봉포해풍공원",
+      "area": "토성면",
+      "q": [
+        "봉포해풍공원"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "도로 표지판 '봉포해변길' 및 '해풍공원' 안내판, 국토종주 자전거길 봉포해변 인증센터 부스",
+      "comment": "여유롭고 평화로운 분위기의 해변 공원",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2487404777836,
+      "lng": 128.568003875321,
+      "placeName": "해풍공원",
+      "address": "강원특별자치도 고성군 토성면 토성로 20",
+      "placeUrl": "http://place.map.kakao.com/275090089"
+    },
+    {
+      "t": "02:26",
+      "sec": 146,
+      "name": "영순네횟집",
+      "area": "토성면",
+      "q": [
+        "영순네횟집",
+        "봉포항 영순네횟집"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "간판 '영순네횟집', 주문 영수증 '성게알미역국 20,000원'",
+      "comment": "가격은 다소 비싸지만 바다 보며 먹기 좋음",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.24954779972059,
+      "lng": 128.56771965404738,
+      "placeName": "영순네횟집",
+      "address": "강원특별자치도 고성군 토성면 봉포해변길 99",
+      "placeUrl": "http://place.map.kakao.com/16855061"
+    },
+    {
+      "t": "03:32",
+      "sec": 212,
+      "name": "한신더휴오션프레스티지",
+      "area": "토성면",
+      "q": [
+        "한신더휴오션프레스티지"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면에 '한신더휴오션프레스티지' 단지명 자막 표시",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.255424930121535,
+      "lng": 128.55592723474163,
+      "placeName": "고성천진한신더휴아파트",
+      "address": "강원특별자치도 고성군 토성면 천진7길 29",
+      "placeUrl": "http://place.map.kakao.com/1852899004"
+    },
+    {
+      "t": "03:56",
+      "sec": 236,
+      "name": "봉포코아루오션비치",
+      "area": "토성면",
+      "q": [
+        "봉포코아루오션비치"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "아파트 단지명 표지석 '고성 봉포 오션비치 코아루', 하나로마트 인접",
+      "comment": "바로 옆 하나로마트와 상권이 있어 입지가 좋음",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.25384585577359,
+      "lng": 128.5608743372726,
+      "placeName": "고성봉포코아루오션비치아파트",
+      "address": "강원특별자치도 고성군 토성면 학사촌길 91-7",
+      "placeUrl": "http://place.map.kakao.com/963911535"
+    },
+    {
+      "t": "04:39",
+      "sec": 279,
+      "name": "경동대학교 글로벌캠퍼스",
+      "area": "토성면",
+      "q": [
+        "경동대학교 글로벌캠퍼스"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "정문 입구 '경동대학교' 및 '경동 글로벌 캠퍼스' 배너와 만국기",
+      "comment": "외국인 유학생이 많고 캠퍼스가 예쁨",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.25092423815747,
+      "lng": 128.555876943903,
+      "placeName": "경동대학교 글로벌캠퍼스",
+      "address": "강원특별자치도 고성군 토성면 봉포4길 46",
+      "placeUrl": "http://place.map.kakao.com/1341335910"
+    },
+    {
+      "t": "06:00",
+      "sec": 360,
+      "name": "유진클래시움아파트",
+      "area": "토성면",
+      "q": [
+        "유진클래시움아파트"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "단지명 자막 '유진클래시움아파트' 및 매물 화면",
+      "comment": "1억 원대로 오션뷰 세컨하우스 가성비가 괜찮음",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.26821659457386,
+      "lng": 128.55469305604544,
+      "placeName": "유진클래시움아파트",
+      "address": "강원특별자치도 고성군 토성면 아야진해변길 1",
+      "placeUrl": "http://place.map.kakao.com/11184351"
     },
     {
       "t": "06:42",
@@ -33,11 +154,14 @@
       "name": "아야진 해변",
       "area": "토성면",
       "q": [
-        "아야진해수욕장",
         "아야진해변",
-        "아야진항"
+        "아야진해수욕장"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "아야진 해변 무지개 방호벽 및 조형물 'AYAJIN'",
+      "recommended": true,
+      "comment": "알록달록 방호벽과 푸른 바다가 예쁜 핫플레이스",
       "precision": "place",
       "status": "auto",
       "lat": 38.2768350126307,
@@ -47,25 +171,200 @@
       "placeUrl": "http://place.map.kakao.com/7990660"
     },
     {
-      "t": "11:24",
-      "sec": 684,
-      "name": "거진읍내",
-      "area": "고성군 강원",
+      "t": "07:25",
+      "sec": 445,
+      "name": "잔디바다",
+      "area": "토성면",
       "q": [
-        "거진항",
-        "거진읍"
+        "잔디바다",
+        "카페 잔디바다"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "외벽 곰돌이 로고, '잔디바다' 안내 표지판 및 넓은 잔디마당",
+      "recommended": true,
+      "comment": "완벽한 포토존이자 바다 보며 힐링하기 좋은 카페",
       "precision": "place",
       "status": "auto",
-      "lat": 38.4458860914893,
-      "lng": 128.459195562025,
-      "placeName": "거진항",
-      "address": "강원특별자치도 고성군 거진읍 거진항1길 62-3",
-      "placeUrl": "http://place.map.kakao.com/25038175"
+      "lat": 38.280499003249,
+      "lng": 128.55184546191018,
+      "placeName": "잔디바다",
+      "address": "강원특별자치도 고성군 토성면 아야진해변길 208",
+      "placeUrl": "http://place.map.kakao.com/1801960836"
+    },
+    {
+      "t": "08:38",
+      "sec": 518,
+      "name": "아야진라메르데시앙",
+      "area": "토성면",
+      "q": [
+        "아야진라메르데시앙"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "아파트 외벽 'DESIAN' 로고 및 '아야진라메르데시앙' 단지 문주",
+      "comment": "고급 커뮤니티를 갖춘 고지대 오션뷰 신축 단지",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2716206283455,
+      "lng": 128.55204953893,
+      "placeName": "아야진라메르데시앙아파트",
+      "address": "강원특별자치도 고성군 토성면 아야진길 24-10",
+      "placeUrl": "http://place.map.kakao.com/949282445"
+    },
+    {
+      "t": "10:25",
+      "sec": 625,
+      "name": "성원오션상떼빌",
+      "area": "거진읍",
+      "q": [
+        "성원오션상떼빌"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "아파트 외벽 'ocean Santevill 101' 로고 및 진전해변 안내판",
+      "comment": "해변 모래사장이 바로 앞에 붙어 있어 뷰가 최고",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.434922803326,
+      "lng": 128.455044347378,
+      "placeName": "거진오션상떼빌아파트",
+      "address": "강원특별자치도 고성군 거진읍 해오름해변길 70",
+      "placeUrl": "http://place.map.kakao.com/8024242"
+    },
+    {
+      "t": "11:42",
+      "sec": 702,
+      "name": "거진읍내 (거진전통시장 부근)",
+      "area": "거진읍",
+      "q": [
+        "거진전통시장",
+        "거진종합버스터미널"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "거리 간판 '거진전통시장', '거진시외버스터미널', 방치된 삼진아파트 건물",
+      "comment": "전체적으로 인프라가 낡고 활력이 다소 부족함",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.4483110096703,
+      "lng": 128.454198672281,
+      "placeName": "거진전통시장 주차장",
+      "address": "강원특별자치도 고성군 거진읍 거진리 267-6",
+      "placeUrl": "http://place.map.kakao.com/1235070741"
+    },
+    {
+      "t": "12:48",
+      "sec": 768,
+      "name": "백섬해상전망대",
+      "area": "거진읍",
+      "q": [
+        "백섬해상전망대"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "해상 데크길 및 '백섬 해상전망대' 자막 언급",
+      "comment": "호두와의 추억이 담긴 아름다운 해상 전망대",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.4502436303763,
+      "lng": 128.468318917323,
+      "placeName": "백섬해상전망대",
+      "address": "강원특별자치도 고성군 거진읍 거진리 산 105",
+      "placeUrl": "http://place.map.kakao.com/1905804128"
+    },
+    {
+      "t": "13:24",
+      "sec": 804,
+      "name": "비치수산회센터",
+      "area": "토성면",
+      "q": [
+        "비치수산회센터",
+        "봉포항 비치수산회센터"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "건물 간판 '비치 수산 회 센터', 모듬회 40,000원 포장 주문",
+      "comment": "1인 포장으로 알차게 회를 떠올 수 있었던 곳",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.24402542789285,
+      "lng": 128.57098200419455,
+      "placeName": "비치수산회센터",
+      "address": "강원특별자치도 고성군 토성면 봉포해변길 19",
+      "placeUrl": "http://place.map.kakao.com/733861331"
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-02T02:07:48.272Z",
-  "geoVersion": 2
+  "updatedAt": "2026-12-09T04:29:25.351Z",
+  "geoVersion": 2,
+  "chapters": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "title": "인트로"
+    },
+    {
+      "t": "00:28",
+      "sec": 28,
+      "title": "속초를 지나 고성으로"
+    },
+    {
+      "t": "01:07",
+      "sec": 67,
+      "title": "봉포·천진해변 오션뷰"
+    },
+    {
+      "t": "02:20",
+      "sec": 140,
+      "title": "해풍공원"
+    },
+    {
+      "t": "04:14",
+      "sec": 254,
+      "title": "봉포리 상권"
+    },
+    {
+      "t": "05:28",
+      "sec": 328,
+      "title": "배달 및 배송 인프라 체크"
+    },
+    {
+      "t": "05:52",
+      "sec": 352,
+      "title": "1억 원대 가성비 오션뷰"
+    },
+    {
+      "t": "06:42",
+      "sec": 402,
+      "title": "아야진 해변"
+    },
+    {
+      "t": "08:33",
+      "sec": 513,
+      "title": "아야진 최고급 신축 단지"
+    },
+    {
+      "t": "10:09",
+      "sec": 609,
+      "title": "대한민국 최북단 오션뷰 아파트"
+    },
+    {
+      "t": "11:24",
+      "sec": 684,
+      "title": "거진읍내 상권"
+    },
+    {
+      "t": "13:14",
+      "sec": 794,
+      "title": "1인 모둠회 포장하기"
+    },
+    {
+      "t": "15:40",
+      "sec": 940,
+      "title": "고성 임장 총평: 실거주 vs 한 달 살기 결론"
+    }
+  ],
+  "enrichedAt": "2026-12-09T04:29:25.351Z",
+  "enrichVersion": 2
 }
