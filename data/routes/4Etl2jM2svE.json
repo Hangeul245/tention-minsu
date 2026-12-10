@@ -1,0 +1,76 @@
+{
+  "id": "4Etl2jM2svE",
+  "title": "서울 한복판에서 저를 찾으면 20만원 드립니다.",
+  "date": "2026-05-01",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/4Etl2jM2svE/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "00:03",
+      "sec": 3,
+      "name": "서울월드컵경기장 북측주차장",
+      "area": "마포구",
+      "q": [
+        "서울월드컵경기장 북측주차장",
+        "서울월드컵경기장"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '서울월드컵경기장에서요', 화면 속 경기장 구조 및 카톡 공지 '마포구 서울월드컵경기장 2번출구 있는 북측 주차장'",
+      "comment": "차박 숨바꼭질을 진행했으나 위치가 특정되어 검거됨",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.56825003712418,
+      "lng": 126.89724365713197,
+      "placeName": "서울월드컵경기장",
+      "address": "서울 마포구 월드컵로 240",
+      "placeUrl": "http://place.map.kakao.com/11512288"
+    },
+    {
+      "t": "06:37",
+      "sec": 397,
+      "name": "메가박스 상암월드컵경기장점",
+      "area": "마포구",
+      "q": [
+        "메가박스 상암월드컵경기장",
+        "메가박스 상암"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 속 MEGABOX 키오스크 및 상영관, 리클라이닝 좌석 컴포트관 화면",
+      "comment": "리클라이닝 좌석에서 편하게 쉬며 영화 관람",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.569187914348674,
+      "lng": 126.89821583795988,
+      "placeName": "메가박스 상암월드컵경기장점",
+      "address": "서울 마포구 월드컵로 240",
+      "placeUrl": "http://place.map.kakao.com/320786874"
+    },
+    {
+      "t": "08:21",
+      "sec": 501,
+      "name": "불광천",
+      "area": "마포구",
+      "q": [
+        "불광천"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "경기장 옆 하천 산책로로 내려가며 자막 '여기는 불광천이라고 하는 곳입니다'",
+      "comment": "산책하기 좋아 보이나 금방 다시 이동함",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5675385744485,
+      "lng": 126.899715607188,
+      "placeName": "불광천",
+      "address": "서울 마포구 성산동 405",
+      "placeUrl": "http://place.map.kakao.com/1826274860"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-10T03:50:10.202Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

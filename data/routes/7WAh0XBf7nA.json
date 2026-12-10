@@ -14,9 +14,13 @@
       "name": "청산역",
       "area": "연천군",
       "q": [
+        "청산역 1호선",
         "청산역"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 속 청산역 역사 간판 및 타임라인 '청산역'",
+      "comment": "역은 깔끔하나 유동 인구와 편의시설이 부족함",
       "precision": "place",
       "status": "auto",
       "lat": 37.9950890028797,
@@ -26,31 +30,185 @@
       "placeUrl": "http://place.map.kakao.com/1701587971"
     },
     {
-      "t": "02:16",
-      "sec": 136,
+      "t": "00:55",
+      "sec": 55,
+      "name": "태창그린빌리지",
+      "area": "청산면",
+      "q": [
+        "태창그린빌리지 아파트",
+        "태창그린빌리지"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 자막 '태창그린빌리지 (2003년식 / 80세대)' 및 건물 외벽 '태창 101'",
+      "comment": "청산역 도보 5분 거리의 저렴한 아파트",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.995714525988014,
+      "lng": 127.07238359893665,
+      "placeName": "태창그린빌리지아파트",
+      "address": "경기 연천군 청산면 학담로 68",
+      "placeUrl": "http://place.map.kakao.com/11334777"
+    },
+    {
+      "t": "02:21",
+      "sec": 141,
       "name": "전곡역",
       "area": "전곡읍",
       "q": [
+        "전곡역 1호선",
         "전곡역"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 속 전곡역 역사 외관 및 타임라인 '전곡역'",
+      "comment": "청산역보다 활기차고 규모가 큰 번화가 역세권",
       "precision": "place",
       "status": "auto",
-      "lat": 38.0245988904079,
-      "lng": 127.071368762676,
-      "placeName": "전곡역 (폐역)",
-      "address": "경기 연천군 전곡읍 전곡역로 75",
-      "placeUrl": "http://place.map.kakao.com/8060578"
+      "lat": 38.0244410116172,
+      "lng": 127.071725088088,
+      "placeName": "전곡역 1호선",
+      "address": "경기 연천군 전곡읍 전곡리 333-10",
+      "placeUrl": "http://place.map.kakao.com/1478266836"
+    },
+    {
+      "t": "02:55",
+      "sec": 175,
+      "name": "제일풍경채 리버파크",
+      "area": "전곡읍",
+      "q": [
+        "전곡제일풍경채리버파크 아파트",
+        "전곡제일풍경채리버파크"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 자막 '제일풍경채리버파크 (2024년식 / 845세대)' 및 문주 간판",
+      "comment": "신축 대단지이나 공장 냄새 우려 및 역과 거리 있음",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.012726577537066,
+      "lng": 127.07121035415207,
+      "placeName": "전곡제일풍경채리버파크아파트",
+      "address": "경기 연천군 전곡읍 전곡로6번길 28-11",
+      "placeUrl": "http://place.map.kakao.com/1654679787"
+    },
+    {
+      "t": "03:56",
+      "sec": 236,
+      "name": "예일쎄띠앙",
+      "area": "전곡읍",
+      "q": [
+        "전곡예일쎄띠앙 아파트",
+        "전곡예일쎄띠앙"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보에 예일쎄띠앙과 정확히 일치하는 위치가 없으므로 선택할 후보가 없습니다.",
+      "comment": "국도변 상가 접근성이 좋고 가성비 괜찮은 단지",
+      "precision": "area",
+      "status": "auto",
+      "lat": 38.0280339296486,
+      "lng": 127.063864039262,
+      "address": "경기 연천군 전곡읍",
+      "aiChecked": "2026-12-10T03:57:22.238Z"
+    },
+    {
+      "t": "04:35",
+      "sec": 275,
+      "name": "가람채",
+      "area": "전곡읍",
+      "q": [
+        "전곡가람채 아파트",
+        "전곡가람채"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 자막 '가람채 (2009년식 / 114세대)' 및 건물 외벽",
+      "comment": "가격은 저렴하나 주변 인프라가 다소 휑함",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.033576024599405,
+      "lng": 127.06458417478134,
+      "placeName": "가람채아파트",
+      "address": "경기 연천군 전곡읍 평화로698번길 81",
+      "placeUrl": "http://place.map.kakao.com/11367991"
+    },
+    {
+      "t": "05:17",
+      "sec": 317,
+      "name": "유명아파트",
+      "area": "전곡읍",
+      "q": [
+        "전곡유명아파트",
+        "유명아파트 전곡"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 자막 '유명아파트 (1995년식 / 90세대)' 및 외벽 '유명'",
+      "comment": "역과 상권이 가까우며 외관 관리가 잘된 아파트",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.02045678608985,
+      "lng": 127.070785071938,
+      "placeName": "유명아파트",
+      "address": "경기 연천군 전곡읍 전곡로87번길 34",
+      "placeUrl": "http://place.map.kakao.com/11178965"
+    },
+    {
+      "t": "06:23",
+      "sec": 383,
+      "name": "망향비빔국수 본점",
+      "area": "청산면",
+      "q": [
+        "망향비빔국수 본점"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "간판 '본점 망향비빔국수 경기도 연천군 청산면 궁평로 5' 자막",
+      "recommended": true,
+      "comment": "면이 쫄깃하고 뜨끈한 육수가 맛있는 연천 대표 맛집",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.023877838277,
+      "lng": 127.109300275306,
+      "placeName": "망향비빔국수 본점",
+      "address": "경기 연천군 청산면 궁평로 5",
+      "placeUrl": "http://place.map.kakao.com/1890069478"
+    },
+    {
+      "t": "06:59",
+      "sec": 419,
+      "name": "오모나 (O'MONA)",
+      "area": "청산면",
+      "q": [
+        "카페 오모나 연천",
+        "오모나 연천"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "매장 입구 'O'MONA' 간판 및 실내 분위기",
+      "comment": "비빔국수 먹고 들르기 좋은 분위기 예쁜 카페",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.0235898279662,
+      "lng": 127.108992345648,
+      "placeName": "오모나",
+      "address": "경기 연천군 청산면 청창로 469",
+      "placeUrl": "http://place.map.kakao.com/1115206375"
     },
     {
       "t": "07:20",
       "sec": 440,
-      "name": "전곡 석미모닝파크",
+      "name": "석미모닝파크",
       "area": "전곡읍",
       "q": [
-        "석미모닝파크"
+        "석미모닝파크 아파트",
+        "전곡석미모닝파크"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 자막 '석미모닝파크 (2006년식 / 171세대)' 및 단지 표지판",
+      "comment": "역·상권·공원·마트가 인접해 경쟁력 높은 아파트",
       "precision": "place",
       "status": "auto",
       "lat": 38.02631626996763,
@@ -60,14 +218,59 @@
       "placeUrl": "http://place.map.kakao.com/11343673"
     },
     {
-      "t": "13:18",
-      "sec": 798,
-      "name": "연천역",
-      "area": "연천군",
+      "t": "11:10",
+      "sec": 670,
+      "name": "군남로 드라이브 코스",
+      "area": "군남면",
       "q": [
+        "상리초등학교",
+        "진상리"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "구독자 추천 자막 '상리초에서 진상리로 이어지는 군남로' 및 주행 영상",
+      "comment": "길과 마을 풍경이 예쁜 추천 드라이브 코스",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.0762854102266,
+      "lng": 127.033602153941,
+      "placeName": "스튜디오108",
+      "address": "경기 연천군 군남면 진은로 147",
+      "placeUrl": "http://place.map.kakao.com/1466853577"
+    },
+    {
+      "t": "11:34",
+      "sec": 694,
+      "name": "연천회관",
+      "area": "군남면",
+      "q": [
+        "연천회관"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 속 건물 간판 '연천회관' 및 율무 시그니처 커피",
+      "comment": "별관 인테리어 분위기가 멋진 율무 커피 맛집",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.114174898442975,
+      "lng": 127.04520268772627,
+      "placeName": "옥계2리마을회관",
+      "address": "경기 연천군 군남면 군남로 833",
+      "placeUrl": "http://place.map.kakao.com/23815443"
+    },
+    {
+      "t": "13:19",
+      "sec": 799,
+      "name": "연천역",
+      "area": "연천읍",
+      "q": [
+        "연천역 1호선",
         "연천역"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 속 연천역 역사 및 타임라인 '연천역'",
+      "comment": "마을이 깔끔하게 정비된 수도권 전철 1호선 종착역",
       "precision": "place",
       "status": "auto",
       "lat": 38.1006071628556,
@@ -77,15 +280,81 @@
       "placeUrl": "http://place.map.kakao.com/2057356921"
     },
     {
-      "t": "16:11",
-      "sec": 971,
+      "t": "13:30",
+      "sec": 810,
+      "name": "조흥아파트",
+      "area": "연천읍",
+      "q": [
+        "연천조흥아파트",
+        "조흥아파트 연천"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 자막 '조흥아파트 (1996년식 / 213세대)' 및 건물 외벽",
+      "comment": "연식 대비 관리가 잘 되어 외관이 깔끔한 아파트",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.10194812807253,
+      "lng": 127.07994460367169,
+      "placeName": "조흥아파트",
+      "address": "경기 연천군 연천읍 차옥로 81",
+      "placeUrl": "http://place.map.kakao.com/11352208"
+    },
+    {
+      "t": "13:50",
+      "sec": 830,
+      "name": "로하스아파트",
+      "area": "연천읍",
+      "q": [
+        "연천로하스아파트",
+        "로하스아파트 연천"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 자막 '로하스아파트 (2014년식 / 91세대)' 및 정문 표지",
+      "comment": "구조가 넓고 깔끔하며 가격 가성비 좋은 아파트",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.10626514943187,
+      "lng": 127.07748652299622,
+      "placeName": "로하스아파트",
+      "address": "경기 연천군 연천읍 연천로336번길 40-10",
+      "placeUrl": "http://place.map.kakao.com/26554016"
+    },
+    {
+      "t": "14:16",
+      "sec": 856,
+      "name": "e편한세상 연천 웰스하임",
+      "area": "연천읍",
+      "q": [
+        "e편한세상연천웰스하임아파트",
+        "e편한세상연천웰스하임"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 자막 'e편한세상웰스하임 (2023년식 / 499세대)' 및 단지 전경",
+      "comment": "산책로와 조경이 잘 갖춰진 2억대 신축 아파트",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.1045916892624,
+      "lng": 127.079530188536,
+      "placeName": "e편한세상연천웰스하임아파트",
+      "address": "경기 연천군 연천읍 차옥로 149",
+      "placeUrl": "http://place.map.kakao.com/1783915155"
+    },
+    {
+      "t": "16:20",
+      "sec": 980,
       "name": "당포성",
       "area": "미산면",
       "q": [
-        "당포성",
-        "연천 당포성"
+        "연천 당포성",
+        "당포성"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "도로 표지판 '별빛 밝히는 당포성' 및 구독자 추천 댓글",
+      "comment": "밤에 별 보고 소원 빌기 좋은 고구려 유적지",
       "precision": "place",
       "status": "auto",
       "lat": 38.0231277684141,
@@ -96,6 +365,70 @@
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-02T02:07:53.638Z",
-  "geoVersion": 2
+  "updatedAt": "2026-12-10T03:57:22.238Z",
+  "geoVersion": 2,
+  "chapters": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "title": "인트로"
+    },
+    {
+      "t": "00:21",
+      "sec": 21,
+      "title": "청산역"
+    },
+    {
+      "t": "02:16",
+      "sec": 136,
+      "title": "전곡역"
+    },
+    {
+      "t": "06:14",
+      "sec": 374,
+      "title": "로컬 맛집 비빔국수 & 카페"
+    },
+    {
+      "t": "07:20",
+      "sec": 440,
+      "title": "전곡 석미모닝파크 & 중심 상권"
+    },
+    {
+      "t": "08:42",
+      "sec": 522,
+      "title": "연천 주민·구독자와의 깜짝 만남"
+    },
+    {
+      "t": "10:25",
+      "sec": 625,
+      "title": "구독자 추천 드라이브 코스"
+    },
+    {
+      "t": "12:08",
+      "sec": 728,
+      "title": "연천 거주 혜택 & 똑버스"
+    },
+    {
+      "t": "13:18",
+      "sec": 798,
+      "title": "연천역"
+    },
+    {
+      "t": "14:15",
+      "sec": 855,
+      "title": "e편한세상 웰스하임"
+    },
+    {
+      "t": "15:13",
+      "sec": 913,
+      "title": "연천 임장 마무리"
+    },
+    {
+      "t": "16:11",
+      "sec": 971,
+      "title": "야경 명소 당포성"
+    }
+  ],
+  "enrichedAt": "2026-12-10T03:57:11.120Z",
+  "enrichVersion": 2
 }

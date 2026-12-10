@@ -1,0 +1,116 @@
+{
+  "id": "O_-iDnMJjF4",
+  "title": "부산에서 운전이 제일 쉬웠어요.",
+  "date": "2026-02-27",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/O_-iDnMJjF4/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "00:43",
+      "sec": 43,
+      "name": "호포역",
+      "area": "양산시",
+      "q": [
+        "호포역",
+        "호포역 부산2호선"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '시작점은 양산시에 위치한 호포역입니다', 화면에 호포역 건물 등장",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.2808327093335,
+      "lng": 129.017518090893,
+      "placeName": "호포역 부산2호선",
+      "address": "경남 양산시 동면 양산대로 62",
+      "placeUrl": "http://place.map.kakao.com/21160877"
+    },
+    {
+      "t": "03:11",
+      "sec": 191,
+      "name": "녹산요금소",
+      "area": "부산 강서구",
+      "q": [
+        "녹산요금소",
+        "녹산TG"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면에 '녹산 NOKSAN' 요금소 표지판 통과 및 김해 방면 첫 번째 탈출 성공 지점",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.1723465193185,
+      "lng": 128.872831318039,
+      "placeName": "서부산TG",
+      "address": "부산 강서구 범방동 1779",
+      "placeUrl": "http://place.map.kakao.com/15140036"
+    },
+    {
+      "t": "05:05",
+      "sec": 305,
+      "name": "김해금관가야휴게소",
+      "area": "김해시",
+      "q": [
+        "김해금관가야휴게소",
+        "김해금관가야휴게소 기장방향"
+      ],
+      "access": "open",
+      "confidence": 0.85,
+      "note": "화면 뒤편 ex-OIL 주유소와 전기차 충전소, 2차 탈출 후 휴게소에서 간식 섭취",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.269440750263975,
+      "lng": 129.00383209880215,
+      "placeName": "김해금관가야휴게소 양방향",
+      "address": "경남 김해시 대동면 동남로 400",
+      "placeUrl": "http://place.map.kakao.com/1795462185"
+    },
+    {
+      "t": "10:24",
+      "sec": 624,
+      "name": "상학초등학교",
+      "area": "부산 북구",
+      "q": [
+        "상학초등학교",
+        "부산 상학초등학교"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "지도 및 화면에 만덕1동 산꼭대기에 위치한 '상학초등학교' 전경 등장",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.2190253532251,
+      "lng": 129.040018385924,
+      "placeName": "상학초등학교",
+      "address": "부산 북구 상학산복길 191",
+      "placeUrl": "http://place.map.kakao.com/7925476"
+    },
+    {
+      "t": "12:13",
+      "sec": 733,
+      "name": "청사포",
+      "area": "부산 해운대구",
+      "q": [
+        "청사포",
+        "청사포항",
+        "청사포다릿돌전망대"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '가족들이 있는 청사포로 향했습니다', '청사포 다릿돌' 안내판 및 청사포 해변",
+      "comment": "해변 열차로 유명하고 밤에 더 예쁜 바닷가",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.1592915773208,
+      "lng": 129.191520969114,
+      "placeName": "청사포어항동방파제등대",
+      "address": "부산 해운대구 중동 591-21",
+      "placeUrl": "http://place.map.kakao.com/27456398"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-10T03:52:00.559Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

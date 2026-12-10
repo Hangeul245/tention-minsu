@@ -1,0 +1,76 @@
+{
+  "id": "kUkqsssegX4",
+  "title": "운전 험하다는 자동차들 꽁무니만 따라 다녀 봤습니다.",
+  "date": "2026-01-05",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/kUkqsssegX4/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "05:27",
+      "sec": 327,
+      "name": "잠원한강공원",
+      "area": "서초구",
+      "q": [
+        "잠원한강공원",
+        "잠원한강공원 주차장"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "자막과 음성 '여기는 잠원 한강공원입니다', 한강공원 주차장 및 화장실",
+      "comment": "공기가 상쾌하나 무척 춥고 주차 상태 확인",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5195178349586,
+      "lng": 127.009922804923,
+      "placeName": "잠원 한강공원 수영장",
+      "address": "서울 서초구 잠원동 121",
+      "placeUrl": "http://place.map.kakao.com/21331649"
+    },
+    {
+      "t": "07:40",
+      "sec": 460,
+      "name": "정서진",
+      "area": "서구",
+      "q": [
+        "정서진",
+        "경인아라뱃길 정서진"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "AI 검수: 지역 단위 지점 - 영상에 언급된 '정서진'은 인천 서구의 동네 전체를 의미하며, 제시된 카카오맵 후보들은 특정 시설명으로 실제 위치와 일치하지 않는다",
+      "comment": "해맞이 인파는 많았으나 렌터카는 거의 없었음",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.5915361392,
+      "lng": 126.681571626731,
+      "address": "인천 검단구",
+      "areaLevel": true,
+      "aiChecked": "2026-12-10T03:57:26.526Z"
+    },
+    {
+      "t": "10:41",
+      "sec": 641,
+      "name": "목동종합운동장",
+      "area": "양천구",
+      "q": [
+        "목동종합운동장",
+        "목동주경기장"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "화면에 서울 이랜드 FC 티켓박스 및 목동종합운동장 주경기장 외관",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5307291364642,
+      "lng": 126.882098732698,
+      "placeName": "목동운동장",
+      "address": "서울 양천구 안양천로 939",
+      "placeUrl": "http://place.map.kakao.com/8346229"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-10T03:57:26.526Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

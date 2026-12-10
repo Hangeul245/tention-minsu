@@ -1,0 +1,136 @@
+{
+  "id": "jh1xkCujXhs",
+  "title": "자동차 옵션은 돈 낭비일까? 35가지 옵션을 모두 써봤습니다.",
+  "date": "2026-02-03",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/jh1xkCujXhs/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "01:34",
+      "sec": 94,
+      "name": "컴인워시 양재점",
+      "area": "서초구",
+      "q": [
+        "컴인워시 양재점",
+        "컴인워시 HD양재점"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "내비게이션 화면에 '컴인워시 양재점 서울 서초구 헌릉로 80-60' 표시 및 세차장 진입",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.46107841836125,
+      "lng": 127.0495573006893,
+      "placeName": "컴인워시 양재점",
+      "address": "서울 서초구 염곡동 257",
+      "placeUrl": "http://place.map.kakao.com/1401398643"
+    },
+    {
+      "t": "02:46",
+      "sec": 166,
+      "name": "맥도날드 양재SK DT점",
+      "area": "서초구",
+      "q": [
+        "맥도날드 양재SK DT점",
+        "맥도날드 양재SK점"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "내비게이션 화면에 '맥도날드 양재SKDT점 서울 서초구 바우뫼로 178' 표시 및 드라이브스루 이용",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.4781698603516,
+      "lng": 127.039547238523,
+      "placeName": "맥도날드 양재SK DT점",
+      "address": "서울 서초구 바우뫼로 178",
+      "placeUrl": "http://place.map.kakao.com/21555292"
+    },
+    {
+      "t": "04:25",
+      "sec": 265,
+      "name": "반포한강공원",
+      "area": "서초구",
+      "q": [
+        "반포한강공원",
+        "반포한강공원 주차장"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "\"여기는 제가 자주 오는 반포 한강공원입니다\" 음성 및 세빛섬 배경",
+      "comment": "자주 찾는 한강 공원",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.51081992690844,
+      "lng": 126.99716104081192,
+      "placeName": "반포한강공원",
+      "address": "서울 서초구 반포동 115-5",
+      "placeUrl": "http://place.map.kakao.com/8142957"
+    },
+    {
+      "t": "07:31",
+      "sec": 451,
+      "name": "자유로휴게소",
+      "area": "파주시",
+      "q": [
+        "자유로휴게소"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면에 '자유로 휴게소' 도로 표지판 및 SK주유소, 휴게소 건물 등장",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.699547507120315,
+      "lng": 126.68427041697494,
+      "placeName": "파주출판도시 자유로휴게소",
+      "address": "경기 파주시 자유로 2210",
+      "placeUrl": "http://place.map.kakao.com/420473965"
+    },
+    {
+      "t": "08:27",
+      "sec": 507,
+      "name": "임진각 국민관광지",
+      "area": "파주시",
+      "q": [
+        "임진각",
+        "임진각국민관광지",
+        "파주 임진각 평화곤돌라"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "\"여기는 임진각입니다\" 멘트와 파주 임진각 평화곤돌라 건물 및 임진각 주차장",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.89002487572572,
+      "lng": 126.74054022766998,
+      "placeName": "임진각관광지",
+      "address": "경기 파주시 문산읍 마정리 1325-2",
+      "placeUrl": "http://place.map.kakao.com/8055098"
+    },
+    {
+      "t": "12:49",
+      "sec": 769,
+      "name": "고양휴게소",
+      "area": "고양시",
+      "q": [
+        "고양휴게소",
+        "고양휴게소 서울방향"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "산단 톨게이트를 통과한 후 진입로의 Goyang 조형물 및 휴게소 건물",
+      "comment": "처음 가보는 휴게소",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.6305904359289,
+      "lng": 126.852228206086,
+      "placeName": "고양휴게소 문산방향",
+      "address": "경기 고양시 덕양구 수원문산고속도로 52",
+      "placeUrl": "http://place.map.kakao.com/856504154"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-10T03:53:27.963Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}
