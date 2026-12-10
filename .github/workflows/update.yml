@@ -2,7 +2,7 @@ name: 새 영상 자동 업데이트
 
 on:
   schedule:
-    - cron: "23 19 * * 0"   # 매주 월요일 한국시간 새벽 4시 23분
+    - cron: "23 19 * * *"   # 매일 한국시간 새벽 4시 23분
   workflow_dispatch: {}
 
 permissions:
