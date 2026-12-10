@@ -75,3 +75,26 @@ export async function latestVideoIds(channelId: string): Promise<string[]> {
   const xml = await res.text();
   return [...xml.matchAll(/<yt:videoId>([^<]+)<\/yt:videoId>/g)].map((m) => m[1]);
 }
+
+/**
+ * 채널에 올라간 영상 전체 ID (최신순). 업로드 재생목록을 50개씩 넘겨가며 읽는다.
+ * playlistItems 호출 1번에 할당량 1이라 수백 개여도 부담 없음.
+ */
+export async function allUploadIds(channelId: string, limit = 2000): Promise<string[]> {
+  type Ch = { items?: { contentDetails: { relatedPlaylists: { uploads: string } } }[] };
+  const ch = await api<Ch>("channels", { part: "contentDetails", id: channelId });
+  const uploads = ch.items?.[0]?.contentDetails.relatedPlaylists.uploads;
+  if (!uploads) throw new Error("업로드 재생목록을 찾을 수 없어요");
+
+  type Page = { items: { contentDetails: { videoId: string } }[]; nextPageToken?: string };
+  const ids: string[] = [];
+  let pageToken: string | undefined;
+  do {
+    const params: Record<string, string> = { part: "contentDetails", playlistId: uploads, maxResults: "50" };
+    if (pageToken) params.pageToken = pageToken;
+    const page = await api<Page>("playlistItems", params);
+    ids.push(...page.items.map((i) => i.contentDetails.videoId));
+    pageToken = page.nextPageToken;
+  } while (pageToken && ids.length < limit);
+  return ids;
+}

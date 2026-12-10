@@ -21,7 +21,7 @@ export function parseVideoId(input: string): string {
   return m ? m[1] : input.trim();
 }
 
-export async function ingest(id: string, force = false): Promise<"done" | "skipped" | "exists"> {
+export async function ingest(id: string, force = false): Promise<"done" | "skipped" | "short" | "exists"> {
   const existing = readRoute(id);
   if (existing && !force) return "exists";
   // 사람이 승인한 지점이 있는 루트는 덮어쓰지 않도록 보호
@@ -36,7 +36,7 @@ export async function ingest(id: string, force = false): Promise<"done" | "skipp
   if (video.durationSec < MIN_DURATION_SEC) {
     markSkipped(id, "짧은 영상(쇼츠)");
     console.log("  짧은 영상이라 건너뜀");
-    return "skipped";
+    return "short";
   }
 
   const chapters = parseChapters(video.description);
