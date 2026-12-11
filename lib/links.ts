@@ -12,6 +12,7 @@ export interface Segment {
   to: number;
   kakao: string;
   naver: string;
+  tmap: string;
 }
 
 /** 카카오맵 길찾기 링크는 경유지 최대 5개 → 출발+경유5+도착 = 7지점 */
@@ -90,6 +91,7 @@ export function segments(stops: Stop[], appname: string, numbers?: number[]): Se
     to: pts[pts.length - 1].index,
     kakao: kakaoRouteUrl(pts),
     naver: naverRouteUrl(pts, appname),
+    tmap: tmapToUrl(pts[pts.length - 1]),
   }));
 }
 

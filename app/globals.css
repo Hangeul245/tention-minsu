@@ -312,3 +312,20 @@ img { display: block; max-width: 100%; }
 .more-btn { width: 100%; height: 44px; border-radius: 12px; border: 1px solid var(--line); background: var(--paper); color: var(--ink-2); font-weight: 700; }
 .more-btn:hover { border-color: var(--red-line); color: var(--red); }
 @media (max-width: 560px) { .header-link-text { display: none; } .header-link { padding: 6px; } }
+
+/* ── 홈 바로가기 ───────────────────────── */
+.shortcuts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 28px 0 8px; }
+.shortcut {
+  display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: var(--radius);
+  background: var(--paper); border: 1px solid var(--line); color: var(--ink); transition: border-color 0.15s, transform 0.15s;
+}
+.shortcut span { font-size: 13px; color: var(--ink-2); font-weight: 600; }
+.shortcut b { font-size: 20px; letter-spacing: -0.04em; font-weight: 800; }
+.shortcut:hover { border-color: var(--red); transform: translateY(-1px); }
+.shortcut-pick { background: var(--red); border-color: var(--red); }
+.shortcut-pick span, .shortcut-pick b { color: #fff; }
+.shortcut-pick:hover { background: var(--red-dark, var(--red)); }
+@media (max-width: 640px) {
+  .shortcuts { grid-template-columns: repeat(2, 1fr); }
+  .shortcut-pick { grid-column: 1 / -1; }
+}

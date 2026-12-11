@@ -33,6 +33,8 @@ export default function PlacesView({ places, siteUrl, initialPicksOnly = false, 
 
   useEffect(() => {
     setIsMobile(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent));
+    const q = new URLSearchParams(window.location.search).get("cat");
+    if (q && CATEGORIES.some((c) => c.id === q)) setCat(q as Category);
   }, []);
 
   const reset = () => {
@@ -110,6 +112,7 @@ export default function PlacesView({ places, siteUrl, initialPicksOnly = false, 
           <div>
             <p className="note-ai">
               {shown.length}곳 · 분류와 점수, 한줄평은 AI가 영상에서 정리한 거라 실제와 조금 다를 수 있어요.
+              {!isMobile && " 네이버지도·티맵 버튼은 휴대폰에서 열면 나와요."}
             </p>
             <div className="pick-list">
               {listed.map((p, i) => {

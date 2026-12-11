@@ -108,17 +108,25 @@ export default function RouteView({ route, siteUrl }: { route: Route; siteUrl: s
               >
                 네이버지도
               </a>
+              <a
+                className="btn btn-tmap"
+                href={s.tmap}
+                aria-disabled={!isMobile}
+                title={isMobile ? "" : "티맵 앱이 깔린 휴대폰에서 눌러주세요"}
+              >
+                티맵
+              </a>
             </div>
           ))}
           {segs.length > 1 && (
             <p className="nav-hint">길찾기 한 번에 경유지를 5개까지만 넣을 수 있어서 구간을 나눴어요. 한 구간이 끝나면 다음 구간을 눌러주세요.</p>
           )}
-          {!isMobile && segs.length > 0 && <p className="nav-hint">네이버지도는 휴대폰 앱에서만 열려요. 이 페이지를 휴대폰으로 열어주세요.</p>}
+          {!isMobile && segs.length > 0 && <p className="nav-hint">네이버지도와 티맵 버튼은 휴대폰에서 열어야 눌려요.</p>}
           {restricted && (
             <p className="nav-hint warn">투어나 출입 신청이 필요한 지점이 있어요. 내비가 안내해도 일반 차량은 들어갈 수 없는 구간이 있으니 확인하고 출발하세요.</p>
           )}
           {isMobile && segs.length > 0 && (
-            <p className="nav-hint">티맵은 경로를 통째로 넘길 수 없어서, 아래 지점마다 있는 &quot;티맵&quot; 버튼으로 하나씩 보내요.</p>
+            <p className="nav-hint">티맵은 경유지를 받지 못해서 구간 도착지로 바로 안내해요. 중간에 들를 곳은 아래 지점마다 있는 &quot;티맵&quot; 버튼으로 하나씩 보내주세요.</p>
           )}
           {approx && <p className="nav-hint">점선 원 지점은 정확한 장소를 못 찾아서 그 지역 중심으로 찍은 대략적인 위치예요.</p>}
         </div>
