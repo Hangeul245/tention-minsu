@@ -207,6 +207,7 @@ async function verifyStop(route: Route, i: number): Promise<void> {
       placeName: pick.place_name,
       address: pick.road_address_name || pick.address_name,
       placeUrl: pick.place_url,
+      kakaoCategory: pick.category_name || undefined,
       precision: "place",
       status: "auto",
       confidence: v.confidence,

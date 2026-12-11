@@ -29,7 +29,9 @@ function mergeRatings(stops: Stop[], drafts: DraftStop[]): Stop[] {
         (x.rating !== undefined || x.recommended || x.comment) &&
         (Math.abs(toSec(x.t) - s.sec) <= 90 || norm(x.name).includes(norm(s.name)) || norm(s.name).includes(norm(x.name))),
     );
-    return d ? { ...s, rating: d.rating, ratingText: d.ratingText, recommended: d.recommended, comment: d.comment } : s;
+    return d
+      ? { ...s, rating: d.rating, ratingText: d.ratingText, recommended: d.recommended, comment: d.comment, category: d.category ?? s.category }
+      : s;
   });
 }
 

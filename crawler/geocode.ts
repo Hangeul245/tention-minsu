@@ -1,4 +1,5 @@
 import type { Access, Stop } from "../lib/types";
+import { inferCategory, type Category } from "../lib/category";
 import { distanceKm, toSec } from "../lib/time";
 import { inArea, searchAddress, searchKeyword, type KakaoPlace } from "./kakao";
 
@@ -15,6 +16,7 @@ export interface DraftStop {
   ratingText?: string;
   recommended?: boolean;
   comment?: string;
+  category?: Category;
 }
 
 /** 이 값보다 확신도가 낮으면 좌표를 찾아도 검수 대기열로 보낸다 */
@@ -109,6 +111,7 @@ export async function locateStops(drafts: DraftStop[]): Promise<Stop[]> {
       ratingText: d.ratingText,
       recommended: d.recommended,
       comment: d.comment,
+      category: d.category,
       precision: "none",
       status: "review",
     };
@@ -131,6 +134,7 @@ export async function locateStops(drafts: DraftStop[]): Promise<Stop[]> {
       base.placeName = place.place_name;
       base.address = place.road_address_name || place.address_name;
       base.placeUrl = place.place_url;
+      base.kakaoCategory = place.category_name || undefined;
       base.precision = "place";
       base.status = d.confidence === undefined || d.confidence >= AUTO_CONFIDENCE ? "auto" : "review";
     } else if (d.area) {
@@ -157,6 +161,7 @@ export async function locateStops(drafts: DraftStop[]): Promise<Stop[]> {
 
     const mark = base.areaLevel ? "□" : base.precision === "place" ? (base.status === "auto" ? "✓" : "?") : base.precision === "area" ? "~" : "✗";
     console.log(`  ${mark} ${d.t} ${d.name}  →  ${base.placeName ?? base.address ?? "못 찾음"}`);
+    if (!base.category) base.category = inferCategory(base);
     out.push(base);
   }
   return out;

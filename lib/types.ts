@@ -1,3 +1,5 @@
+import type { Category } from "./category";
+
 /** 일반 차량으로 갈 수 있는지 */
 export type Access = "open" | "tour" | "restricted" | "unknown";
 
@@ -43,6 +45,10 @@ export interface Stop {
   recommended?: boolean;
   /** 억텐션의 평가 한 줄 요약 (원문 인용이 아니라 요약) */
   comment?: string;
+  /** 달려온 길 / 먹어온 길 / 숙소 / 들른 곳 (없으면 이름으로 추정) */
+  category?: Category;
+  /** 카카오 장소 분류 (예: "음식점 > 한식 > 국밥") */
+  kakaoCategory?: string;
 }
 
 export interface Chapter {

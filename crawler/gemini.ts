@@ -30,6 +30,12 @@ const schema = {
           },
           confidence: { type: "NUMBER", description: "위치를 얼마나 확신하는지 0~1" },
           evidence: { type: "STRING", description: "근거: 자막에서 들은 말, 화면 속 표지판·이정표·내비 화면 등" },
+          category: {
+            type: "STRING",
+            enum: ["drive", "food", "stay", "spot"],
+            description:
+              "drive=달려온 길(도로·고개·다리·해안도로·휴게소·그냥 지나간 도시), food=먹어온 길(식당·카페·시장에서 먹은 곳), stay=숙소(호텔·펜션·캠핑장·차박지), spot=들른 곳(관광지·마을·그 외)",
+          },
           ratingScore: { type: "NUMBER", nullable: true, description: "억텐션이 이 장소에 직접 매긴 점수. 매기지 않았으면 null" },
           ratingScale: { type: "NUMBER", nullable: true, description: "그 점수의 만점 (5, 10, 100 등). 점수가 없으면 null" },
           ratingText: { type: "STRING", nullable: true, description: "점수를 말한 표현 그대로 짧게. 예: '10점 만점에 9점'. 없으면 null" },
@@ -40,7 +46,7 @@ const schema = {
             description: "억텐션의 평가를 25자 안팎으로 요약 (말을 그대로 옮기지 말고 요약). 평가가 없으면 null",
           },
         },
-        required: ["t", "name", "area", "queries", "access", "confidence", "evidence"],
+        required: ["t", "name", "area", "queries", "access", "confidence", "evidence", "category"],
       },
     },
   },
@@ -79,6 +85,7 @@ ${hintText}
 - 지어내지 마. 근거가 약하면 confidence 를 0.5 아래로 줘.
 - 점수(ratingScore)와 추천(recommended)은 억텐션이 영상에서 직접 점수를 매기거나 "추천", "꼭 가보세요", "여기 진짜 좋다"처럼
   분명하게 말한 경우에만 채워. 분위기로 짐작해서 넣지 말고, 아니면 null 로 둬.
+- category 는 그 지점에서 실제로 한 일 기준이야. 휴게소에서 밥을 먹었으면 food, 그냥 쉬었으면 drive. 잠을 잔 곳은 stay.
 - comment 는 억텐션의 평가를 짧게 요약한 것이어야 해. 말을 길게 그대로 옮기지 마.`;
 }
 
@@ -90,6 +97,7 @@ interface GeminiStop {
   access: DraftStop["access"];
   confidence: number;
   evidence: string;
+  category?: "drive" | "food" | "stay" | "spot";
   ratingScore?: number | null;
   ratingScale?: number | null;
   ratingText?: string | null;
@@ -198,6 +206,7 @@ export async function extractStops(video: VideoInfo, chapters: Chapter[], hints?
     // 영상을 못 보고 추측한 결과는 확신도를 깎아서 검수로 보내지게
     confidence: withVideo ? s.confidence : Math.min(s.confidence, 0.5),
     note: s.evidence,
+    category: s.category,
     // 영상을 못 본 경우엔 평점·추천을 믿을 수 없으니 버림
     rating: withVideo ? toFive(s.ratingScore, s.ratingScale) : undefined,
     ratingText: withVideo ? s.ratingText || undefined : undefined,

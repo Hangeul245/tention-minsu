@@ -17,11 +17,12 @@ export interface Segment {
 /** 카카오맵 길찾기 링크는 경유지 최대 5개 → 출발+경유5+도착 = 7지점 */
 const MAX_POINTS = 7;
 
-export function toPoints(stops: Stop[]): Point[] {
+/** numbers: 화면에 보이는 지점 번호 (카테고리로 걸러도 원래 번호를 유지하려고) */
+export function toPoints(stops: Stop[], numbers?: number[]): Point[] {
   return stops
-    .map((s, i) => ({ s, i }))
+    .map((s, i) => ({ s, n: numbers?.[i] ?? i + 1 }))
     .filter(({ s }) => s.lat !== undefined && s.lng !== undefined)
-    .map(({ s, i }) => ({ name: s.placeName ?? s.name, lat: s.lat!, lng: s.lng!, index: i + 1 }));
+    .map(({ s, n }) => ({ name: s.placeName ?? s.name, lat: s.lat!, lng: s.lng!, index: n }));
 }
 
 /** URLSearchParams 는 공백을 + 로 바꿔서 앱에서 그대로 보일 수 있으므로 %20 으로 직접 인코딩 */
@@ -83,11 +84,23 @@ export function naverToUrl(p: Pick<Point, "name" | "lat" | "lng">, appname: stri
   ])}`;
 }
 
-export function segments(stops: Stop[], appname: string): Segment[] {
-  return chunk(toPoints(stops)).map((pts) => ({
+export function segments(stops: Stop[], appname: string, numbers?: number[]): Segment[] {
+  return chunk(toPoints(stops, numbers)).map((pts) => ({
     from: pts[0].index,
     to: pts[pts.length - 1].index,
     kakao: kakaoRouteUrl(pts),
     naver: naverRouteUrl(pts, appname),
   }));
+}
+
+/**
+ * 티맵 앱 길안내 (목적지 하나). 공식 문서는 없지만 iOS·안드로이드 모두 열리는 형식.
+ * 웹에서 경유지를 넘기는 방법은 보장되지 않아서 지점마다 하나씩 보낸다.
+ */
+export function tmapToUrl(p: Pick<Point, "name" | "lat" | "lng">): string {
+  return `tmap://route?${query([
+    ["goalname", clean(p.name)],
+    ["goalx", p.lng],
+    ["goaly", p.lat],
+  ])}`;
 }

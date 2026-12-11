@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Analytics } from "@vercel/analytics/next";
 import ThemeToggle from "@/components/ThemeToggle";
 import "./globals.css";
 
@@ -36,15 +37,18 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <small>억텐션 루트 손민수</small>
             </Link>
             <nav className="header-nav">
+              <Link href="/places" className="nav-link">
+                모아보기
+              </Link>
               <Link href="/picks" className="nav-link">
-                추천 장소
+                추천
               </Link>
             <a className="header-link" href={CHANNEL} target="_blank" rel="noreferrer">
               <svg className="icon-play" viewBox="0 0 24 24" aria-hidden="true">
                 <circle cx="12" cy="12" r="11" fill="currentColor" />
                 <path d="M10 8.2v7.6l6-3.8z" fill="#fff" />
               </svg>
-              억텐션 채널
+              <span className="header-link-text">억텐션 채널</span>
             </a>
             <ThemeToggle />
             </nav>
@@ -68,6 +72,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </p>
           </div>
         </footer>
+        <Analytics />
       </body>
     </html>
   );

@@ -2,7 +2,8 @@
 
 import { useEffect, useMemo, useState } from "react";
 import type { Route, Stop } from "@/lib/types";
-import { kakaoToUrl, naverToUrl, segments } from "@/lib/links";
+import { kakaoToUrl, naverToUrl, segments, tmapToUrl } from "@/lib/links";
+import { CATEGORIES, categoryLabel, categoryOf, type Category } from "@/lib/category";
 import KakaoMap, { type MapPoint } from "./KakaoMap";
 
 function AccessBadge({ stop }: { stop: Stop }) {
@@ -15,22 +16,38 @@ export default function RouteView({ route, siteUrl }: { route: Route; siteUrl: s
   const [active, setActive] = useState<number | null>(null);
   const [start, setStart] = useState<{ sec: number; n: number } | null>(null);
   const [isMobile, setIsMobile] = useState(false);
+  const [cat, setCat] = useState<Category | "all">("all");
 
   useEffect(() => {
     setIsMobile(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent));
   }, []);
 
+  const counts = useMemo(() => {
+    const c: Record<string, number> = {};
+    route.stops.forEach((s) => (c[categoryOf(s)] = (c[categoryOf(s)] ?? 0) + 1));
+    return c;
+  }, [route.stops]);
+
+  // 카테고리로 거른 지점 (번호는 원래 순서 유지)
+  const visible = useMemo(
+    () => route.stops.map((s, i) => ({ s, i })).filter(({ s }) => cat === "all" || categoryOf(s) === cat),
+    [route.stops, cat],
+  );
+
   const points: MapPoint[] = useMemo(
     () =>
-      route.stops.flatMap((s, i) =>
+      visible.flatMap(({ s, i }) =>
         s.lat !== undefined && s.lng !== undefined
           ? [{ key: i, label: String(i + 1), lat: s.lat, lng: s.lng, approx: s.precision === "area" && !s.areaLevel }]
           : [],
       ),
-    [route.stops],
+    [visible],
   );
 
-  const segs = useMemo(() => segments(route.stops, siteUrl), [route.stops, siteUrl]);
+  const segs = useMemo(
+    () => segments(visible.map((v) => v.s), siteUrl, visible.map((v) => v.i + 1)),
+    [visible, siteUrl],
+  );
   const restricted = route.stops.some((s) => s.access === "tour" || s.access === "restricted");
   const approx = route.stops.some((s) => s.precision === "area" && !s.areaLevel);
 
@@ -62,8 +79,20 @@ export default function RouteView({ route, siteUrl }: { route: Route; siteUrl: s
       </div>
 
       <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
+        {Object.keys(counts).length > 1 && (
+          <div className="cat-tabs">
+            <button className="chip" aria-pressed={cat === "all"} onClick={() => setCat("all")}>
+              전체 이동경로 {route.stops.length}
+            </button>
+            {CATEGORIES.filter((c) => counts[c.id]).map((c) => (
+              <button key={c.id} className="chip" aria-pressed={cat === c.id} onClick={() => setCat(c.id)}>
+                {c.label} {counts[c.id]}
+              </button>
+            ))}
+          </div>
+        )}
         <div className="panel nav-box">
-          <h2>이 루트 그대로 출발</h2>
+          <h2>{cat === "all" ? "이 루트 그대로 출발" : `${categoryLabel(cat)}만 따라가기`}</h2>
           {segs.length === 0 && <p className="nav-hint">아직 좌표가 확정된 지점이 없어요.</p>}
           {segs.map((s, i) => (
             <div className="seg" key={i}>
@@ -88,12 +117,15 @@ export default function RouteView({ route, siteUrl }: { route: Route; siteUrl: s
           {restricted && (
             <p className="nav-hint warn">투어나 출입 신청이 필요한 지점이 있어요. 내비가 안내해도 일반 차량은 들어갈 수 없는 구간이 있으니 확인하고 출발하세요.</p>
           )}
+          {isMobile && segs.length > 0 && (
+            <p className="nav-hint">티맵은 경로를 통째로 넘길 수 없어서, 아래 지점마다 있는 &quot;티맵&quot; 버튼으로 하나씩 보내요.</p>
+          )}
           {approx && <p className="nav-hint">점선 원 지점은 정확한 장소를 못 찾아서 그 지역 중심으로 찍은 대략적인 위치예요.</p>}
         </div>
 
         <div className="panel">
           <ol className="stops">
-            {route.stops.map((s, i) => {
+            {visible.map(({ s, i }) => {
               const located = s.lat !== undefined && s.lng !== undefined;
               const target = located ? { name: s.placeName ?? s.name, lat: s.lat!, lng: s.lng! } : null;
               return (
@@ -128,17 +160,23 @@ export default function RouteView({ route, siteUrl }: { route: Route; siteUrl: s
                       >
                         ▶ {s.t}
                       </button>
+                      {cat === "all" && <span className="badge badge-cat">{categoryLabel(categoryOf(s))}</span>}
                       <AccessBadge stop={s} />
                       {s.precision === "area" && <span className="badge badge-approx">{s.areaLevel ? "지역 전체" : "대략적인 위치"}</span>}
                       {target && (
                         <>
                           <a className="mini-link" href={kakaoToUrl(target)} target="_blank" rel="noreferrer" onClick={(e) => e.stopPropagation()}>
-                            여기로 카카오 길안내
+                            {isMobile ? "카카오" : "여기로 카카오 길안내"}
                           </a>
                           {isMobile && (
-                            <a className="mini-link" href={naverToUrl(target, siteUrl)} onClick={(e) => e.stopPropagation()}>
-                              네이버 길안내
-                            </a>
+                            <>
+                              <a className="mini-link" href={naverToUrl(target, siteUrl)} onClick={(e) => e.stopPropagation()}>
+                                네이버
+                              </a>
+                              <a className="mini-link" href={tmapToUrl(target)} onClick={(e) => e.stopPropagation()}>
+                                티맵
+                              </a>
+                            </>
                           )}
                         </>
                       )}

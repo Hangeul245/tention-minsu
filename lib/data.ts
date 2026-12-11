@@ -1,6 +1,7 @@
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import type { Route } from "./types";
+import { categoryOf, type Category } from "./category";
 
 const DIR = join(process.cwd(), "data", "routes");
 
@@ -18,7 +19,7 @@ export function getRoute(id: string): Route | null {
   return JSON.parse(readFileSync(p, "utf8")) as Route;
 }
 
-export interface Pick {
+export interface Place {
   routeId: string;
   routeTitle: string;
   routeDate: string;
@@ -35,16 +36,19 @@ export interface Pick {
   recommended?: boolean;
   comment?: string;
   approx: boolean;
+  category: Category;
+  pick: boolean;
 }
 
 /** 추천 기준: 억텐션이 직접 추천했거나 5점 만점에 4점 이상 */
 export const isPick = (s: { recommended?: boolean; rating?: number }) => !!s.recommended || (s.rating ?? 0) >= 4;
 
-export function getPicks(): Pick[] {
+/** 모든 영상의 좌표 있는 지점 (추천 → 점수 → 최신 영상 순) */
+export function getPlaces(): Place[] {
   return getAllRoutes()
     .flatMap((r) =>
       r.stops.flatMap((s, i) =>
-        isPick(s) && s.lat !== undefined && s.lng !== undefined
+        s.lat !== undefined && s.lng !== undefined
           ? [
               {
                 routeId: r.id,
@@ -63,6 +67,8 @@ export function getPicks(): Pick[] {
                 recommended: s.recommended,
                 comment: s.comment,
                 approx: s.precision === "area" && !s.areaLevel,
+                category: categoryOf(s),
+                pick: isPick(s),
               },
             ]
           : [],
@@ -70,8 +76,12 @@ export function getPicks(): Pick[] {
     )
     .sort(
       (a, b) =>
+        Number(b.pick) - Number(a.pick) ||
         Number(!!b.recommended) - Number(!!a.recommended) ||
         (b.rating ?? 0) - (a.rating ?? 0) ||
-        b.routeDate.localeCompare(a.routeDate),
+        b.routeDate.localeCompare(a.routeDate) ||
+        a.index - b.index,
     );
 }
+
+export const getPicks = (): Place[] => getPlaces().filter((p) => p.pick);
