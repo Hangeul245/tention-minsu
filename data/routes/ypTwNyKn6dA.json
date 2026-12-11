@@ -9,78 +9,293 @@
   "thumbnail": "https://i.ytimg.com/vi/ypTwNyKn6dA/hqdefault.jpg",
   "stops": [
     {
-      "t": "00:22",
-      "sec": 22,
-      "name": "철원 와수리",
-      "area": "서면 철원",
-      "q": [
-        "와수리"
-      ],
-      "access": "unknown",
-      "precision": "place",
-      "status": "auto",
-      "lat": 38.2318312973081,
-      "lng": 127.43099553104,
-      "placeName": "와수천",
-      "address": "강원특별자치도 철원군 서면 와수리 1961",
-      "placeUrl": "http://place.map.kakao.com/504134404"
-    },
-    {
-      "t": "05:29",
-      "sec": 329,
-      "name": "철원 동송읍",
+      "t": "00:24",
+      "sec": 24,
+      "name": "신원아파트",
       "area": "철원군",
       "q": [
-        "동송읍"
+        "신원아파트",
+        "서면 신원아파트"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "00:24 아파트 벽면 101 신원, 00:31 자막 #1 신원아파트(철원군 서면)",
+      "comment": "30년 연식 아파트로 주차가 좁고 주변 상권이 다소 한적함",
       "precision": "place",
       "status": "auto",
-      "lat": 38.1870016232572,
-      "lng": 127.295051714024,
-      "placeName": "고석정꽃밭",
-      "address": "강원특별자치도 철원군 동송읍 장흥리 10-2",
-      "placeUrl": "http://place.map.kakao.com/1648762660"
+      "lat": 38.24384341971303,
+      "lng": 127.44412540399071,
+      "placeName": "신원아파트",
+      "address": "강원특별자치도 철원군 서면 와수로 246-1",
+      "placeUrl": "http://place.map.kakao.com/11073854"
+    },
+    {
+      "t": "02:34",
+      "sec": 154,
+      "name": "서면 쉬리공원",
+      "area": "철원군",
+      "q": [
+        "서면 쉬리공원",
+        "쉬리공원"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "02:37 구조물 간판 서면 쉬리공원, 인공폭포 전경",
+      "comment": "인공폭포 소리가 시원하고 가볍게 산책하기 좋은 공원",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2474679190922,
+      "lng": 127.41374205266,
+      "placeName": "화강쉬리공원",
+      "address": "강원특별자치도 철원군 김화읍 호국로 6442",
+      "placeUrl": "http://place.map.kakao.com/14550554"
+    },
+    {
+      "t": "04:24",
+      "sec": 264,
+      "name": "카페 보이드",
+      "area": "철원군",
+      "q": [
+        "카페 보이드",
+        "VOID"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "04:24 입간판 VOID 영업중, 04:28 카페 전경 및 내부",
+      "recommended": true,
+      "comment": "철원으로 이사 온다면 자주 방문하고 싶다고 평가한 단골 카페",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.1894174237665,
+      "lng": 127.296643536492,
+      "placeName": "카페보이드",
+      "address": "강원특별자치도 철원군 동송읍 태봉로 1772",
+      "placeUrl": "http://place.map.kakao.com/1925209682"
+    },
+    {
+      "t": "05:33",
+      "sec": 333,
+      "name": "산호그린빌아파트",
+      "area": "철원군",
+      "q": [
+        "산호그린빌아파트",
+        "철원 산호그린빌아파트"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "05:39 자막 #2 산호그린빌아파트(철원군 철원읍), 아파트 외관",
+      "comment": "초등학교와 대피소가 가깝지만 상권이 다소 떨어져 있음",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.214070796217385,
+      "lng": 127.21006531208378,
+      "placeName": "산호그린빌아파트",
+      "address": "강원특별자치도 철원군 철원읍 금학로317번길 17",
+      "placeUrl": "http://place.map.kakao.com/17135513"
+    },
+    {
+      "t": "06:37",
+      "sec": 397,
+      "name": "금강아미움아파트",
+      "area": "철원군",
+      "q": [
+        "금강아미움아파트",
+        "동송 금강아미움아파트"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "06:38 자막 #3 금강아미움아파트(철원군 동송읍), 아파트 외관",
+      "comment": "동송읍 최적의 입지로 편의점, 메가커피, 터미널 등이 가까움",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.205877973280565,
+      "lng": 127.21752808008077,
+      "placeName": "금강아미움아파트",
+      "address": "강원특별자치도 철원군 동송읍 금학로201번길 9",
+      "placeUrl": "http://place.map.kakao.com/12789489"
     },
     {
       "t": "11:04",
       "sec": 664,
       "name": "횃불전망대",
-      "area": "동송읍",
+      "area": "철원군",
       "q": [
-        "횃불전망대"
+        "횃불전망대",
+        "철원 횃불전망대"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "11:13 화면 속 횃불전망대 외관, 11:58 안내판 횃불전망대",
+      "recommended": true,
+      "comment": "전경이 매우 예쁘고 드라이브 코스로 뛰어난 랜드마크",
       "precision": "place",
       "status": "auto",
       "lat": 38.2011435344334,
       "lng": 127.280122297538,
-      "address": "강원특별자치도 철원군 갈말읍 상사리 70-13",
       "placeName": "한탄강 횃불전망대",
-      "placeUrl": "http://place.map.kakao.com/1956129839",
+      "address": "강원특별자치도 철원군 갈말읍 상사리 70-13",
+      "placeUrl": "http://place.map.kakao.com/1956129839"
+    },
+    {
+      "t": "12:54",
+      "sec": 774,
+      "name": "한들아파트",
+      "area": "철원군",
+      "q": [
+        "한들아파트",
+        "갈말 한들아파트"
+      ],
+      "access": "open",
       "confidence": 1,
-      "note": "AI 검수: 영상에 등장하는 횃불 모양의 전망대는 강원특별자치도 철원군 갈말읍 상사리에 위치한 '한탄강 횃불전망대'입니다.",
-      "aiChecked": "2026-12-02T03:10:57.528Z"
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보 목록에 영상에 등장한 한들아파트와 정확히 일치하는 위치가 없으므로 -1을 선택했습니다",
+      "comment": "요새처럼 딴딴한 모습이지만 상가 시설이 부족함",
+      "precision": "area",
+      "status": "auto",
+      "lat": 38.1467919880831,
+      "lng": 127.313379851684,
+      "address": "강원특별자치도 철원군",
+      "aiChecked": "2026-12-11T10:10:53.470Z"
+    },
+    {
+      "t": "13:38",
+      "sec": 818,
+      "name": "리치먼드힐아파트",
+      "area": "철원군",
+      "q": [
+        "리치먼드힐",
+        "갈말 리치먼드힐"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "13:41 자막 #5 리치먼드힐(철원군 갈말읍), 13:57 RICHMOND HILL 문주",
+      "comment": "최신식 단지로 내부 구조와 공원 인프라가 뛰어나지만 가격이 비쌈",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.14440571119708,
+      "lng": 127.30264642567894,
+      "placeName": "리치먼드힐철원아파트",
+      "address": "강원특별자치도 철원군 갈말읍 명성로139번길 33-46",
+      "placeUrl": "http://place.map.kakao.com/476965121"
+    },
+    {
+      "t": "14:41",
+      "sec": 881,
+      "name": "용화천 수변공원",
+      "area": "철원군",
+      "q": [
+        "용화천 수변공원",
+        "용화천"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "14:43 수변 산책로 및 물놀이장, 17:37 화면 물맑은 용화천",
+      "recommended": true,
+      "comment": "물놀이 시설과 수변 산책로 조성이 훌륭하여 매우 시원함",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.1453492127746,
+      "lng": 127.316563307141,
+      "placeName": "용화천",
+      "address": "강원특별자치도 철원군 갈말읍 신철원리",
+      "placeUrl": "http://place.map.kakao.com/25728886"
+    },
+    {
+      "t": "16:28",
+      "sec": 988,
+      "name": "메가MGC커피 철원문혜리점",
+      "area": "철원군",
+      "q": [
+        "메가MGC커피 철원문혜리점",
+        "메가커피 철원문혜리점"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "16:31 화면 자막 문혜리 메가커피, 메가커피 매장 내부",
+      "comment": "임장 후 커피와 빵을 먹으며 고민을 정리한 매장",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.18545978561579,
+      "lng": 127.32063357548606,
+      "placeName": "메가MGC커피 철원문혜리점",
+      "address": "강원특별자치도 철원군 갈말읍 태봉로 1532",
+      "placeUrl": "http://place.map.kakao.com/189017884"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-11T10:10:53.470Z",
+  "geoVersion": 2,
+  "chapters": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "title": "수도권을 떠나 최전방 지역에서 살 수 있을까"
+    },
+    {
+      "t": "00:22",
+      "sec": 22,
+      "title": "첫 번째 임장지: 철원군 서면 (와수리) '북세권' 아파트"
+    },
+    {
+      "t": "01:34",
+      "sec": 94,
+      "title": "'와스베가스' 와수리 번화가"
+    },
+    {
+      "t": "02:33",
+      "sec": 153,
+      "title": "지역 로컬 명소(인공 폭포)"
+    },
+    {
+      "t": "03:32",
+      "sec": 212,
+      "title": "실거주 시 고려사항"
+    },
+    {
+      "t": "04:20",
+      "sec": 260,
+      "title": "철원의 단골 카페 방문과 이사를 고민하게 된 속사정"
+    },
+    {
+      "t": "05:29",
+      "sec": 329,
+      "title": "두 번째 임장지: 철원 동송읍 아파트 단지 비교"
+    },
+    {
+      "t": "06:33",
+      "sec": 393,
+      "title": "철원의 '강남', 동송읍 번화가와 인프라"
+    },
+    {
+      "t": "07:13",
+      "sec": 433,
+      "title": "로컬 주민과의 만남 및 지역 특징 인터뷰"
+    },
+    {
+      "t": "11:04",
+      "sec": 664,
+      "title": "철원의 랜드마크 '횃불 전망대'"
     },
     {
       "t": "12:51",
       "sec": 771,
-      "name": "철원 갈말읍",
-      "area": "철원군",
-      "q": [
-        "갈말읍"
-      ],
-      "access": "unknown",
-      "precision": "place",
-      "status": "auto",
-      "lat": 38.17449924620733,
-      "lng": 127.29991318328862,
-      "placeName": "철원한탄강 주상절리길",
-      "address": "강원특별자치도 철원군 갈말읍 군탄리 산 78-2",
-      "placeUrl": "http://place.map.kakao.com/1117877754"
+      "title": "세 번째 임장지: 갈말읍 아파트 단지 및 신축 아파트 시세 확인"
+    },
+    {
+      "t": "14:40",
+      "sec": 880,
+      "title": "갈말읍의 반전 매력"
+    },
+    {
+      "t": "15:19",
+      "sec": 919,
+      "title": "나이와 미래에 대한 솔직한 고민과 단상"
+    },
+    {
+      "t": "16:30",
+      "sec": 990,
+      "title": "밤 풍경 확인 및 최종 선택"
     }
   ],
-  "source": "curated",
-  "updatedAt": "2026-12-02T03:10:57.528Z",
-  "geoVersion": 2
+  "enrichedAt": "2026-12-11T10:05:25.127Z",
+  "enrichVersion": 2
 }

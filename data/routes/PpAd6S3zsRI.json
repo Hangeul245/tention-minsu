@@ -10,15 +10,39 @@
   "thumbnail": "https://i.ytimg.com/vi/PpAd6S3zsRI/hqdefault.jpg",
   "stops": [
     {
+      "t": "00:52",
+      "sec": 52,
+      "name": "문리버 펜션",
+      "area": "하성면",
+      "q": [
+        "문리버펜션"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "05:32 화면 속 '문리버펜션' 간판 및 05:34 주소 표지판 '하성로1117번길 266'",
+      "comment": "김포 최전방에 위치한 고즈넉한 독채 펜션",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7702197769572,
+      "lng": 126.637463787327,
+      "placeName": "문리버펜션",
+      "address": "경기 김포시 하성면 하성로1117번길 40",
+      "placeUrl": "http://place.map.kakao.com/55342000"
+    },
+    {
       "t": "03:21",
       "sec": 201,
       "name": "애기봉 평화생태공원",
       "area": "하성면",
       "q": [
         "애기봉평화생태공원",
-        "애기봉"
+        "애기봉평화생태공원전망대"
       ],
-      "access": "unknown",
+      "access": "tour",
+      "confidence": 1,
+      "note": "03:49 건물 외벽 '애기봉전망대', '애기봉 평화생태공원'",
+      "recommended": true,
+      "comment": "날씨가 좋아 북한 풍경이 매우 잘 보이는 전망대",
       "precision": "place",
       "status": "auto",
       "lat": 37.7445152745348,
@@ -28,14 +52,60 @@
       "placeUrl": "http://place.map.kakao.com/902998021"
     },
     {
+      "t": "05:52",
+      "sec": 352,
+      "name": "카페 하루 (현주농원)",
+      "area": "하성면",
+      "q": [
+        "현주농원",
+        "카페하루"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "05:52 입간판 '카페 하루', 05:55 간판 '현주농원'",
+      "comment": "민통선 안에 위치한 예쁘고 아기자기한 카페",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7694107789101,
+      "lng": 126.639835307154,
+      "placeName": "하루",
+      "address": "경기 김포시 하성면 하성로1141번길 11-12",
+      "placeUrl": "http://place.map.kakao.com/1914453274"
+    },
+    {
+      "t": "08:14",
+      "sec": 494,
+      "name": "고려천도공원 (승천포)",
+      "area": "송해면",
+      "q": [
+        "고려천도공원",
+        "승천포"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "08:17 현판 '승천포', 08:20 안내판 '강화군 송해면 당산리 397번지'",
+      "recommended": true,
+      "comment": "일반 전망대보다 북한이 더 가깝고 잘 보이는 공원",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.8039473208058,
+      "lng": 126.462708121364,
+      "placeName": "고려천도공원",
+      "address": "인천 강화군 송해면 당산리 388-1",
+      "placeUrl": "http://place.map.kakao.com/1149198308"
+    },
+    {
       "t": "09:12",
       "sec": 552,
       "name": "강화 평화전망대",
-      "area": "강화군",
+      "area": "양사면",
       "q": [
         "강화평화전망대"
       ],
-      "access": "unknown",
+      "access": "tour",
+      "confidence": 1,
+      "note": "09:32 건물 외벽 '강화제적평화전망대'",
+      "comment": "통창 및 지형도와 자석 좌석이 갖춰진 안보 전망대",
       "precision": "place",
       "status": "auto",
       "lat": 37.8265155381068,
@@ -45,14 +115,57 @@
       "placeUrl": "http://place.map.kakao.com/15539898"
     },
     {
+      "t": "09:55",
+      "sec": 595,
+      "name": "못틀리 (mottley)",
+      "area": "강화읍",
+      "q": [
+        "못틀리"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 카카오맵에 해당 영상의 '못틀리(mottley)' 표지와 정확히 일치하는 후보가 없으며, 제공된 후보 리스트가 비어 있음",
+      "comment": "어머니와 함께 방문한 파스타 및 피자 맛집",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.748347928795,
+      "lng": 126.483733815019,
+      "address": "인천 강화군 강화읍",
+      "aiChecked": "2026-12-11T10:07:05.826Z"
+    },
+    {
+      "t": "10:42",
+      "sec": 642,
+      "name": "오날 펜션 (강화 월곶리 숙소)",
+      "area": "강화읍",
+      "q": [
+        "오날펜션"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보에 영상 속 '오날 펜션(강화 월곶리 숙소)'과 정확히 일치하는 위치가 없으므로 선택할 후보가 없음",
+      "recommended": true,
+      "comment": "자쿠지와 감성적인 분위기를 갖춘 독채 숙소",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.748347928795,
+      "lng": 126.483733815019,
+      "address": "인천 강화군 강화읍",
+      "aiChecked": "2026-12-11T10:07:07.818Z"
+    },
+    {
       "t": "11:56",
       "sec": 716,
       "name": "강화 스페인마을",
-      "area": "강화군",
+      "area": "화도면",
       "q": [
-        "스페인마을 강화"
+        "강화스페인마을",
+        "스페인마을"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "11:58 자막 및 화면 속 스페인마을, 12:17 간판 'El Bosque'",
+      "comment": "이국적인 건축물과 바다 전망이 멋진 카페 테마 마을",
       "precision": "place",
       "status": "auto",
       "lat": 37.6361834718292,
@@ -62,32 +175,57 @@
       "placeUrl": "http://place.map.kakao.com/30496793"
     },
     {
+      "t": "12:58",
+      "sec": 778,
+      "name": "서울횟집",
+      "area": "화도면",
+      "q": [
+        "서울횟집"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제시된 후보 목록 중 영상 속 '서울횟집'과 일치하는 장소가 없습니다.",
+      "comment": "후포항 근처 바다 경치가 훌륭한 횟집",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.631674841393,
+      "lng": 126.419836724037,
+      "address": "인천 강화군 화도면",
+      "aiChecked": "2026-12-11T10:08:14.949Z"
+    },
+    {
       "t": "19:45",
       "sec": 1185,
-      "name": "화개산 모노레일",
+      "name": "강화 화개산 모노레일",
       "area": "교동면",
       "q": [
-        "화개정원",
-        "화개산"
+        "화개산모노레일",
+        "화개정원"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "19:45 건물 간판 '강화 화개산 모노레일'",
+      "comment": "편하게 모노레일을 타고 정상 스카이워크로 이동 가능",
       "precision": "place",
       "status": "auto",
-      "lat": 37.783728185066124,
-      "lng": 126.28920135052374,
-      "placeName": "화개정원",
-      "address": "인천 강화군 교동면 고구리 산 236-6",
-      "placeUrl": "http://place.map.kakao.com/498303415"
+      "lat": 37.7836666604696,
+      "lng": 126.29020430598516,
+      "placeName": "강화 화개산모노레일",
+      "address": "인천 강화군 교동면 교동동로471번길 6-60",
+      "placeUrl": "http://place.map.kakao.com/2061219651"
     },
     {
       "t": "21:12",
       "sec": 1272,
-      "name": "대룡시장",
+      "name": "교동도 대룡시장",
       "area": "교동면",
       "q": [
         "대룡시장"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "21:13 도로 표지판 '대룡시장', 21:15 입구 '어서오시겨 대룡시장'",
+      "comment": "교동도의 레트로 감성이 가득한 대표 시가지 시장",
       "precision": "place",
       "status": "auto",
       "lat": 37.78215438797638,
@@ -95,9 +233,143 @@
       "placeName": "교동대룡시장",
       "address": "인천 강화군 교동면 대룡리 460-2",
       "placeUrl": "http://place.map.kakao.com/1554511104"
+    },
+    {
+      "t": "21:42",
+      "sec": 1302,
+      "name": "난정 해바라기 정원",
+      "area": "교동면",
+      "q": [
+        "난정해바라기정원"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "21:42 자막 '난정 해바라기 정원 축제'",
+      "comment": "풍차와 넓은 해바라기 밭이 펼쳐진 포토스팟",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7764354827175,
+      "lng": 126.230468877807,
+      "placeName": "난정해바라기정원",
+      "address": "인천 강화군 교동면 난정리 741-3",
+      "placeUrl": "http://place.map.kakao.com/526751390"
+    },
+    {
+      "t": "22:01",
+      "sec": 1321,
+      "name": "강화 교동도 숙소",
+      "area": "교동면",
+      "q": [
+        "교동도 펜션"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "22:01 자막 '#3 강화 교동도 숙소'",
+      "comment": "숙소 입구 바로 앞에서 북한 땅이 내려다보이는 곳",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7682560031766,
+      "lng": 126.298938646456,
+      "placeName": "엔젤펜션",
+      "address": "인천 강화군 교동면 교동남로212번길 53-10",
+      "placeUrl": "http://place.map.kakao.com/25080923"
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-02T02:07:54.779Z",
-  "geoVersion": 2
+  "updatedAt": "2026-12-11T10:08:14.949Z",
+  "geoVersion": 2,
+  "chapters": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "title": "인트로 및 최전방 숙소 탐방 시작"
+    },
+    {
+      "t": "00:52",
+      "sec": 52,
+      "title": "첫 번째 숙소"
+    },
+    {
+      "t": "02:22",
+      "sec": 142,
+      "title": "김포 숙소 주변 산책"
+    },
+    {
+      "t": "03:21",
+      "sec": 201,
+      "title": "애기봉 평화생태공원 전망대 & 스타벅스"
+    },
+    {
+      "t": "04:49",
+      "sec": 289,
+      "title": "김포 숙소 가격 공개"
+    },
+    {
+      "t": "07:11",
+      "sec": 431,
+      "title": "2일 차 아침"
+    },
+    {
+      "t": "08:07",
+      "sec": 487,
+      "title": "강화도로 이동"
+    },
+    {
+      "t": "09:12",
+      "sec": 552,
+      "title": "강화 평화전망대"
+    },
+    {
+      "t": "10:10",
+      "sec": 610,
+      "title": "두 번째 숙소"
+    },
+    {
+      "t": "11:56",
+      "sec": 716,
+      "title": "강화도 해안 드라이브 & 스페인마을"
+    },
+    {
+      "t": "13:05",
+      "sec": 785,
+      "title": "도로의 끝과 남북의 야경 대조"
+    },
+    {
+      "t": "18:31",
+      "sec": 1111,
+      "title": "3일 차 아침"
+    },
+    {
+      "t": "19:27",
+      "sec": 1167,
+      "title": "세 번째 목적지 교동도로 이동"
+    },
+    {
+      "t": "19:45",
+      "sec": 1185,
+      "title": "화개산 모노레일"
+    },
+    {
+      "t": "21:12",
+      "sec": 1272,
+      "title": "대룡시장"
+    },
+    {
+      "t": "21:53",
+      "sec": 1313,
+      "title": "세 번째 숙소"
+    },
+    {
+      "t": "23:00",
+      "sec": 1380,
+      "title": "교동도의 노을"
+    },
+    {
+      "t": "24:04",
+      "sec": 1444,
+      "title": "4일 차 마무리 아침 산책"
+    }
+  ],
+  "enrichedAt": "2026-12-11T10:03:58.664Z",
+  "enrichVersion": 2
 }

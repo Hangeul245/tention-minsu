@@ -1,0 +1,161 @@
+{
+  "id": "RN5CQNiMLo0",
+  "title": "라떼는 천 원으로 떡볶이도 사먹고 그랬어.",
+  "date": "2025-08-20",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/RN5CQNiMLo0/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "01:54",
+      "sec": 114,
+      "name": "미사한강공원",
+      "area": "하남시",
+      "q": [
+        "미사한강공원",
+        "미사한강공원 주차장"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 지도 표기 '미사한강공원 5호' 및 자막 '미사 한강공원 주차장'",
+      "comment": "2시간 무료 주차 가능하며 산책과 드론 날리기 좋은 공원",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.57966742546073,
+      "lng": 127.18884552727171,
+      "placeName": "미사한강공원 4호",
+      "address": "경기 하남시 선동 421-1",
+      "placeUrl": "http://place.map.kakao.com/193501083"
+    },
+    {
+      "t": "03:27",
+      "sec": 207,
+      "name": "하남 유니온타워",
+      "area": "하남시",
+      "q": [
+        "하남유니온타워",
+        "유니온타워"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "입구 표지판 '하남 유니온 타워' 및 화면 정보 '유니온타워'",
+      "recommended": true,
+      "comment": "무료 입장에 105m 높이에서 한강 전경을 감상 가능",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5472291917696,
+      "lng": 127.220392092258,
+      "placeName": "하남유니온타워",
+      "address": "경기 하남시 미사대로 710",
+      "placeUrl": "http://place.map.kakao.com/24268429"
+    },
+    {
+      "t": "06:25",
+      "sec": 385,
+      "name": "가야밀냉면 해물칼국수",
+      "area": "서울 은평구",
+      "q": [
+        "가야밀냉면해물칼국수"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "식당 간판 '원조 전통 가야밀냉면 해물칼국수'",
+      "comment": "친구 추천으로 방문한 호국보훈 우대 밀면 맛집",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.65578000657644,
+      "lng": 126.94770483062747,
+      "placeName": "가야밀냉면해물칼국수 본점",
+      "address": "서울 은평구 대서문길 36",
+      "placeUrl": "http://place.map.kakao.com/17785239"
+    },
+    {
+      "t": "09:36",
+      "sec": 576,
+      "name": "전곡선사박물관",
+      "area": "연천군",
+      "q": [
+        "전곡선사박물관"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "내비 화면 및 건물 외벽 간판 '전곡선사박물관'",
+      "recommended": true,
+      "comment": "무료 관람에 실감 나는 동물 모형이 잘 조성됨",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.01158659992812,
+      "lng": 127.0638987317187,
+      "placeName": "전곡선사박물관",
+      "address": "경기 연천군 전곡읍 평화로443번길 2",
+      "placeUrl": "http://place.map.kakao.com/1596322017"
+    },
+    {
+      "t": "11:09",
+      "sec": 669,
+      "name": "연천 동막계곡",
+      "area": "연천군",
+      "q": [
+        "동막계곡",
+        "연천 동막계곡"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 및 화면 표기 '동막계곡'",
+      "comment": "시원한 계곡물이 좋으나 밤에는 어둡고 벌레가 많음",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.0949613877348,
+      "lng": 127.108259213451,
+      "placeName": "동막계곡",
+      "address": "경기 연천군 연천읍 동막리",
+      "placeUrl": "http://place.map.kakao.com/12435473"
+    },
+    {
+      "t": "13:10",
+      "sec": 790,
+      "name": "연천역",
+      "area": "연천군",
+      "q": [
+        "연천역"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "역사 건물 간판 '연천역'",
+      "comment": "24시간 무료 주차 및 밤 산책과 차박하기 좋은 장소",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.1006071628556,
+      "lng": 127.073673786091,
+      "placeName": "연천역 1호선",
+      "address": "경기 연천군 연천읍 연천로 275",
+      "placeUrl": "http://place.map.kakao.com/2057356921"
+    },
+    {
+      "t": "16:35",
+      "sec": 995,
+      "name": "연천 그리팅맨",
+      "area": "연천군",
+      "q": [
+        "연천 그리팅맨",
+        "그리팅맨"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 및 화면 표기 '그리팅맨'",
+      "recommended": true,
+      "comment": "거대한 조각상과 산 아래 펼쳐지는 안개 경치가 훌륭함",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.122235098515,
+      "lng": 127.035439901881,
+      "placeName": "그리팅맨 옥녀봉",
+      "address": "경기 연천군 군남면 옥계리 832",
+      "placeUrl": "http://place.map.kakao.com/2028077578"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-11T10:02:37.010Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

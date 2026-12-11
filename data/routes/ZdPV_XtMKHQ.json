@@ -1,0 +1,215 @@
+{
+  "id": "ZdPV_XtMKHQ",
+  "title": "인터넷이 없는 세상, 이정표만 보고 서울에서 경주까지 갈 수 있을까?",
+  "date": "2025-10-16",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/ZdPV_XtMKHQ/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "03:20",
+      "sec": 200,
+      "name": "하남 미사한강공원",
+      "area": "하남시",
+      "q": [
+        "미사한강공원"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "자막 '하남시 12:50', 화면 속 미사한강공원 주차장",
+      "comment": "내비 없이 무작정 국도로 오며 잠시 휴식 및 정비를 진행함",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.57966742546073,
+      "lng": 127.18884552727171,
+      "placeName": "미사한강공원 4호",
+      "address": "경기 하남시 선동 421-1",
+      "placeUrl": "http://place.map.kakao.com/193501083"
+    },
+    {
+      "t": "07:18",
+      "sec": 438,
+      "name": "쌈재짬뽕",
+      "area": "여주시",
+      "q": [
+        "쌈재짬뽕"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 영상 속 식당은 간판에 '쌈재짬뽕'이라고 적혀 있으나 카카오맵 후보에 해당 매장이 포함되어 있지 않습니다.",
+      "comment": "국도변 식당에서 먹은 짜장면이 아주 만족스러움",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.2984233734533,
+      "lng": 127.637058787484,
+      "address": "경기 여주시",
+      "aiChecked": "2026-12-11T10:08:35.566Z"
+    },
+    {
+      "t": "07:38",
+      "sec": 458,
+      "name": "국도 38호선 문촌졸음쉼터",
+      "area": "음성군",
+      "q": [
+        "문촌졸음쉼터"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "표지판 '문촌졸음쉼터 국도 38호선 상행 충북 음성군 감곡면 문촌리'",
+      "comment": "운전 중 쏟아지는 졸음을 참지 못하고 잠시 쉬어감",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.115372617281636,
+      "lng": 127.68893067996252,
+      "placeName": "문촌졸음쉼터 전기차충전소",
+      "address": "충북 음성군 감곡면 문촌리 849-3",
+      "placeUrl": "http://place.map.kakao.com/124801369"
+    },
+    {
+      "t": "11:44",
+      "sec": 704,
+      "name": "문경 B&B 모텔",
+      "area": "문경시",
+      "q": [
+        "B&B모텔",
+        "비앤비모텔"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "건물 간판 'B&B motel', 508호 객실 입실 장면",
+      "comment": "사장님이 할인도 해주시고 기대보다 시설이 깔끔해서 우수함",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.5969650853663,
+      "lng": 128.202639441072,
+      "placeName": "B&B모텔",
+      "address": "경북 문경시 중앙7길 30",
+      "placeUrl": "http://place.map.kakao.com/1923558746"
+    },
+    {
+      "t": "15:42",
+      "sec": 942,
+      "name": "맥도날드 안동DT점",
+      "area": "안동시",
+      "q": [
+        "맥도날드 안동DT점"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "15:23 자막 '안동시', 맥도날드 매장 및 키오스크 주문 장면",
+      "comment": "배고픔을 달래기 위해 맥모닝 세트를 주문해 먹음",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.560070246563406,
+      "lng": 128.70344355463243,
+      "placeName": "맥도날드 안동DT점",
+      "address": "경북 안동시 경북대로 335",
+      "placeUrl": "http://place.map.kakao.com/189595420"
+    },
+    {
+      "t": "16:35",
+      "sec": 995,
+      "name": "안동 낙동강변 시민공원",
+      "area": "안동시",
+      "q": [
+        "안동 핑크뮬리 공원",
+        "낙동강변시민공원"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 후보인 안동금계국테마단지는 이름과 위치가 안동 낙동강변 시민공원과 다르므로 일치하지 않는다",
+      "comment": "산책로와 핑크뮬리 정원이 잘 어우러진 우연히 발견한 공원",
+      "precision": "area",
+      "status": "auto",
+      "lat": 36.568460763249,
+      "lng": 128.729587379397,
+      "address": "경북 안동시",
+      "aiChecked": "2026-12-11T10:09:17.106Z"
+    },
+    {
+      "t": "17:33",
+      "sec": 1053,
+      "name": "카페 뒤뜰",
+      "area": "안동시",
+      "q": [
+        "카페 뒤뜰",
+        "안동 카페 뒤뜰"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "카페 건물 외관 및 로고, '카페 이름이 뒤뜰인데 진짜 넓네요' 멘트",
+      "comment": "야외 정원이 아주 넓어서 여유를 즐기기 좋음",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.5430386318634,
+      "lng": 128.876756458687,
+      "placeName": "카페뒤뜰",
+      "address": "경북 안동시 임동면 경동로 2214",
+      "placeUrl": "http://place.map.kakao.com/1090628879"
+    },
+    {
+      "t": "18:27",
+      "sec": 1107,
+      "name": "현비암 강수욕장",
+      "area": "청송군",
+      "q": [
+        "현비암 강수욕장",
+        "현비암"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면에 보이는 거대한 인공폭포, 네이버 지도 화면 '현비암 강수욕장'",
+      "comment": "도심 풍경과 인공폭포가 절묘하게 어우러진 이색적인 장소",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.432310182653964,
+      "lng": 129.05170540011324,
+      "placeName": "현비암",
+      "address": "경북 청송군 청송읍 덕리 산 35-1",
+      "placeUrl": "http://place.map.kakao.com/10987664"
+    },
+    {
+      "t": "19:28",
+      "sec": 1168,
+      "name": "청송 사과 직매장",
+      "area": "청송군",
+      "q": [
+        "청송 사과 직매장"
+      ],
+      "access": "open",
+      "confidence": 0.8,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보 목록에 청송 사과 직매장과 정확히 일치하는 위치가 없으며, 이름이 비슷한 다른 장소도 확인되지 않음",
+      "comment": "도로변 직매장에서 시식 후 맛있는 청송 사과를 구매함",
+      "precision": "area",
+      "status": "auto",
+      "lat": 36.4362299589939,
+      "lng": 129.057070558406,
+      "address": "경북 청송군",
+      "aiChecked": "2026-12-11T10:09:19.820Z"
+    },
+    {
+      "t": "21:32",
+      "sec": 1292,
+      "name": "워시존 경주강변점",
+      "area": "경주시",
+      "q": [
+        "워시존 경주강변점"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "네비게이션 목록 '워시존 경주시 강변로 642', 건물 간판 'WASHZONE'",
+      "comment": "경주 도착 후 비와 먼지로 더러워진 차를 깨끗이 세차함",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.8778112357524,
+      "lng": 129.216192054918,
+      "placeName": "워시존 경주스타강변점",
+      "address": "경북 경주시 강변로 642",
+      "placeUrl": "http://place.map.kakao.com/2061208273"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-11T10:09:19.820Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

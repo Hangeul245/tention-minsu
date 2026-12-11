@@ -11,33 +11,70 @@
     {
       "t": "00:27",
       "sec": 27,
-      "name": "인천국제공항",
-      "area": "중구 인천",
+      "name": "인천국제공항 제1여객터미널",
+      "area": "인천광역시",
       "q": [
-        "인천국제공항 제1여객터미널",
-        "인천국제공항"
+        "인천국제공항 제1여객터미널"
       ],
-      "access": "unknown",
-      "precision": "place",
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보 목록에 인천국제공항 제1여객터미널과 정확히 일치하는 항목이 없으므로 선택할 후보가 없음",
+      "precision": "area",
       "status": "auto",
-      "lat": 37.449691917253595,
-      "lng": 126.45240378314084,
-      "address": "인천 영종구 공항로 272",
-      "placeName": "인천국제공항 제1여객터미널",
-      "placeUrl": "http://place.map.kakao.com/1731865578",
-      "confidence": 0.85,
-      "note": "AI 검수: 영상에 보이는 인천국제공항은 터미널 건물이며 후보 0이 가장 일반적인 터미널 명칭이므로 일치한다",
-      "aiChecked": "2026-12-02T03:08:45.938Z"
+      "lat": 37.4560044656442,
+      "lng": 126.705258070068,
+      "address": "인천",
+      "aiChecked": "2026-12-11T10:08:18.868Z"
     },
     {
-      "t": "02:00",
-      "sec": 120,
-      "name": "파주 문산역",
-      "area": "문산읍",
+      "t": "01:59",
+      "sec": 119,
+      "name": "고촌역",
+      "area": "김포시",
+      "q": [
+        "고촌역"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '고촌역', 김포골드라인 안내 화면",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.601213413053,
+      "lng": 126.770325947061,
+      "placeName": "고촌역 김포골드라인",
+      "address": "경기 김포시 고촌읍 김포대로 지하 350",
+      "placeUrl": "http://place.map.kakao.com/1339411490"
+    },
+    {
+      "t": "02:57",
+      "sec": 177,
+      "name": "풍산역",
+      "area": "고양시",
+      "q": [
+        "풍산역"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "경의중앙선 풍산역 건물 외관 간판",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.672668497783,
+      "lng": 126.78608384011483,
+      "placeName": "풍산역 경의중앙선",
+      "address": "경기 고양시 일산동구 경의로 486",
+      "placeUrl": "http://place.map.kakao.com/26352413"
+    },
+    {
+      "t": "03:35",
+      "sec": 215,
+      "name": "문산역",
+      "area": "파주시",
       "q": [
         "문산역"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '문산역', 전철역 역명판",
       "precision": "place",
       "status": "auto",
       "lat": 37.854626895054,
@@ -47,14 +84,35 @@
       "placeUrl": "http://place.map.kakao.com/26352372"
     },
     {
-      "t": "03:35",
-      "sec": 215,
-      "name": "연천 전곡",
-      "area": "전곡읍",
+      "t": "05:03",
+      "sec": 303,
+      "name": "더벤티 문산역점",
+      "area": "파주시",
+      "q": [
+        "더벤티 문산역점"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 속 상호 간판 'THE VENTI 문산역점'",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.854694503608634,
+      "lng": 126.78642024718532,
+      "placeName": "더벤티 문산점",
+      "address": "경기 파주시 문산읍 문향로 30",
+      "placeUrl": "http://place.map.kakao.com/1464947234"
+    },
+    {
+      "t": "07:15",
+      "sec": 435,
+      "name": "전곡역",
+      "area": "연천군",
       "q": [
         "전곡역"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '전곡역(주변)', 전곡로 도로명 표지판",
       "precision": "place",
       "status": "auto",
       "lat": 38.0245988904079,
@@ -64,14 +122,16 @@
       "placeUrl": "http://place.map.kakao.com/8060578"
     },
     {
-      "t": "09:05",
-      "sec": 545,
-      "name": "연천 신탄리역",
+      "t": "09:32",
+      "sec": 572,
+      "name": "신탄리역",
       "area": "연천군",
       "q": [
         "신탄리역"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '신탄리역', 역 건물 간판",
       "precision": "place",
       "status": "auto",
       "lat": 38.2128538558394,
@@ -81,15 +141,38 @@
       "placeUrl": "http://place.map.kakao.com/1797854745"
     },
     {
-      "t": "12:24",
-      "sec": 744,
-      "name": "철원 동송읍",
+      "t": "10:42",
+      "sec": 642,
+      "name": "테리하우스",
+      "area": "연천군",
+      "q": [
+        "테리하우스"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "카페 건물 간판 '테리하우스 Cafe & Bakery'",
+      "recommended": true,
+      "comment": "오아시스를 만난 것 같은 예쁜 카페",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2139198852074,
+      "lng": 127.138075496162,
+      "placeName": "테리하우스",
+      "address": "경기 연천군 신서면 연신로1615번길 15",
+      "placeUrl": "http://place.map.kakao.com/647968938"
+    },
+    {
+      "t": "11:48",
+      "sec": 708,
+      "name": "동송시외버스공용터미널",
       "area": "철원군",
       "q": [
-        "동송터미널",
-        "동송읍"
+        "동송시외버스공용터미널",
+        "동송시외버스터미널"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "터미널 입구 간판 '동송시외버스공용터미널'",
       "precision": "place",
       "status": "auto",
       "lat": 38.2077608069598,
@@ -99,15 +182,53 @@
       "placeUrl": "http://place.map.kakao.com/18166654"
     },
     {
-      "t": "18:15",
-      "sec": 1095,
-      "name": "화천 사내면 터미널",
+      "t": "12:29",
+      "sec": 749,
+      "name": "스테어 철원",
+      "area": "철원군",
+      "q": [
+        "스테어 철원"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보가 없으며, 영상에 언급된 '스테어 철원'은 특정 건물로 후보와 일치하는 위치가 확인되지 않는다.",
+      "precision": "area",
+      "status": "auto",
+      "lat": 38.1467919880831,
+      "lng": 127.313379851684,
+      "address": "강원특별자치도 철원군",
+      "aiChecked": "2026-12-11T10:08:22.137Z"
+    },
+    {
+      "t": "15:03",
+      "sec": 903,
+      "name": "교촌치킨 동송점",
+      "area": "철원군",
+      "q": [
+        "교촌치킨 동송점"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "매장 간판 'KYOCHON 1991 동송점'",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.208472226529715,
+      "lng": 127.2177047825759,
+      "placeName": "교촌치킨 동송점",
+      "address": "강원특별자치도 철원군 동송읍 금학로 223",
+      "placeUrl": "http://place.map.kakao.com/2137395920"
+    },
+    {
+      "t": "18:17",
+      "sec": 1097,
+      "name": "사창리버스터미널",
       "area": "화천군",
       "q": [
-        "사내버스터미널",
-        "사내면"
+        "사창리버스터미널"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '사창리터미널', 정류장 건물 간판",
       "precision": "place",
       "status": "auto",
       "lat": 38.07153703945568,
@@ -117,14 +238,16 @@
       "placeUrl": "http://place.map.kakao.com/25504635"
     },
     {
-      "t": "19:42",
-      "sec": 1182,
-      "name": "춘천",
+      "t": "19:20",
+      "sec": 1160,
+      "name": "춘천시외버스터미널",
       "area": "춘천시",
       "q": [
         "춘천시외버스터미널"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '춘천버스터미널', 건물 외관",
       "precision": "place",
       "status": "auto",
       "lat": 37.86318494625545,
@@ -134,15 +257,37 @@
       "placeUrl": "http://place.map.kakao.com/8117404"
     },
     {
-      "t": "21:00",
-      "sec": 1260,
-      "name": "양구",
+      "t": "19:42",
+      "sec": 1182,
+      "name": "신의주찹쌀순대 춘천점",
+      "area": "춘천시",
+      "q": [
+        "신의주찹쌀순대 춘천점"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "식당 간판 '신의주 찹쌀순대'",
+      "recommended": true,
+      "comment": "오랜만의 순대국밥이 극락 같았음",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.86379118467898,
+      "lng": 127.72055825320153,
+      "placeName": "신의주찹쌀순대 본사직영춘천점",
+      "address": "강원특별자치도 춘천시 영서로2279번길 16",
+      "placeUrl": "http://place.map.kakao.com/884493566"
+    },
+    {
+      "t": "20:50",
+      "sec": 1250,
+      "name": "양구시외버스터미널",
       "area": "양구군",
       "q": [
-        "양구시외버스터미널",
-        "양구터미널"
+        "양구시외버스터미널"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '양구시외버스터미널', 건물 간판",
       "precision": "place",
       "status": "auto",
       "lat": 38.1077068360634,
@@ -152,33 +297,55 @@
       "placeUrl": "http://place.map.kakao.com/18166606"
     },
     {
-      "t": "22:31",
-      "sec": 1351,
-      "name": "인제",
+      "t": "23:09",
+      "sec": 1389,
+      "name": "신남정류장",
       "area": "인제군",
       "q": [
-        "인제시외버스터미널",
-        "인제터미널"
+        "신남정류장",
+        "신남시외버스터미널"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '신남정류장', 편의점 건물 '신남터미널' 표지",
       "precision": "place",
       "status": "auto",
-      "lat": 38.065825416090846,
-      "lng": 128.17484188999794,
-      "placeName": "인제터미널",
-      "address": "강원특별자치도 인제군 인제읍 비봉로 43",
-      "placeUrl": "http://place.map.kakao.com/22643195"
+      "lat": 37.9659887767525,
+      "lng": 128.077266267694,
+      "placeName": "신남버스터미널",
+      "address": "강원특별자치도 인제군 남면 신남로 23",
+      "placeUrl": "http://place.map.kakao.com/18166586"
     },
     {
-      "t": "25:55",
-      "sec": 1555,
-      "name": "간성",
-      "area": "간성읍",
+      "t": "24:36",
+      "sec": 1476,
+      "name": "원통버스터미널",
+      "area": "인제군",
       "q": [
-        "간성시외버스터미널",
-        "간성터미널"
+        "원통버스터미널"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '원통버스터미널', 터미널 간판",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.12331813940031,
+      "lng": 128.20295404924912,
+      "placeName": "원통버스터미널",
+      "address": "강원특별자치도 인제군 북면 원통로147번길 31",
+      "placeUrl": "http://place.map.kakao.com/18166612"
+    },
+    {
+      "t": "25:56",
+      "sec": 1556,
+      "name": "간성시외버스터미널",
+      "area": "고성군",
+      "q": [
+        "간성시외버스터미널"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '간성터미널', 건물 간판",
       "precision": "place",
       "status": "auto",
       "lat": 38.3791372267131,
@@ -191,13 +358,13 @@
       "t": "26:19",
       "sec": 1579,
       "name": "대진시외버스터미널",
-      "area": "현내면",
+      "area": "고성군",
       "q": [
-        "대진시외버스터미널",
-        "대진터미널",
-        "대진항"
+        "대진시외버스터미널"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '대진리', 터미널 건물 간판 '대진시외버스터미널'",
       "precision": "place",
       "status": "auto",
       "lat": 38.4924716453072,
@@ -205,9 +372,142 @@
       "placeName": "대진시외버스종합터미널",
       "address": "강원특별자치도 고성군 현내면 금강산로 196",
       "placeUrl": "http://place.map.kakao.com/25504491"
+    },
+    {
+      "t": "28:04",
+      "sec": 1684,
+      "name": "동서울종합터미널",
+      "area": "광진구",
+      "q": [
+        "동서울종합터미널"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "건물 외벽 간판 '동서울종합터미널'",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.53460761349826,
+      "lng": 127.09418832407403,
+      "placeName": "동서울종합터미널",
+      "address": "서울 광진구 강변역로 50",
+      "placeUrl": "http://place.map.kakao.com/18166545"
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-02T03:08:45.938Z",
-  "geoVersion": 2
+  "updatedAt": "2026-12-11T10:08:22.137Z",
+  "geoVersion": 2,
+  "chapters": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "title": "동서평화고속도로의 필요성에 대한 의문, 여정의 시작"
+    },
+    {
+      "t": "00:27",
+      "sec": 27,
+      "title": "인천국제공항"
+    },
+    {
+      "t": "01:14",
+      "sec": 74,
+      "title": "김포로 이동"
+    },
+    {
+      "t": "02:00",
+      "sec": 120,
+      "title": "파주 문산역 도착"
+    },
+    {
+      "t": "03:35",
+      "sec": 215,
+      "title": "연천 전곡으로 향하여"
+    },
+    {
+      "t": "06:29",
+      "sec": 389,
+      "title": "연천행 버스 탑승"
+    },
+    {
+      "t": "07:13",
+      "sec": 433,
+      "title": "연천에서 우연히 만난 주민들과 인사"
+    },
+    {
+      "t": "09:05",
+      "sec": 545,
+      "title": "연천 신탄리역 도착"
+    },
+    {
+      "t": "11:32",
+      "sec": 692,
+      "title": "농어촌 버스를 타고 철원으로 이동"
+    },
+    {
+      "t": "12:24",
+      "sec": 744,
+      "title": "철원 동송읍 도착 및 주민과의 대화"
+    },
+    {
+      "t": "15:13",
+      "sec": 913,
+      "title": "마무리"
+    },
+    {
+      "t": "17:36",
+      "sec": 1056,
+      "title": "철원에서 화천으로"
+    },
+    {
+      "t": "18:15",
+      "sec": 1095,
+      "title": "화천 사내면 터미널 도착"
+    },
+    {
+      "t": "19:03",
+      "sec": 1143,
+      "title": "화천에서 춘천을 경유"
+    },
+    {
+      "t": "19:42",
+      "sec": 1182,
+      "title": "춘천에서 아침 식사"
+    },
+    {
+      "t": "20:33",
+      "sec": 1233,
+      "title": "춘천에서 양구로"
+    },
+    {
+      "t": "21:00",
+      "sec": 1260,
+      "title": "서부전선 양구 도착"
+    },
+    {
+      "t": "22:31",
+      "sec": 1351,
+      "title": "양구에서 인제로"
+    },
+    {
+      "t": "23:08",
+      "sec": 1388,
+      "title": "고성으로 향하는 마지막 고비"
+    },
+    {
+      "t": "25:55",
+      "sec": 1555,
+      "title": "간성에서 대진으로 향하는 마지막 버스 탑승"
+    },
+    {
+      "t": "26:19",
+      "sec": 1579,
+      "title": "대한민국 최북단 대진시외버스터미널"
+    },
+    {
+      "t": "27:42",
+      "sec": 1662,
+      "title": "서울로 돌아가는 길"
+    }
+  ],
+  "enrichedAt": "2026-12-11T10:04:48.295Z",
+  "enrichVersion": 2
 }
