@@ -11,55 +11,138 @@
     {
       "t": "00:37",
       "sec": 37,
-      "name": "목포항",
+      "name": "목포연안여객선터미널",
       "area": "목포시",
       "q": [
-        "목포항여객선터미널",
         "목포연안여객선터미널",
         "목포항"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "터미널 매표소 전경 및 '목포연안여객선터미널' 표기",
+      "category": "drive",
       "precision": "place",
       "status": "auto",
       "lat": 34.782017851535656,
       "lng": 126.3842787613771,
       "placeName": "목포연안여객선터미널",
       "address": "전남광주통합특별시 목포시 해안로 182",
-      "placeUrl": "http://place.map.kakao.com/18377073"
+      "placeUrl": "http://place.map.kakao.com/18377073",
+      "kakaoCategory": "교통,수송 > 교통시설 > 여객선터미널"
     },
     {
       "t": "02:52",
       "sec": 172,
-      "name": "신의도",
+      "name": "신의동리항여객선터미널",
       "area": "신의면",
       "q": [
-        "신의도"
+        "신의동리항여객선터미널",
+        "동리항"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "도착 후 '신의동리항여객선터미널' 건물 간판 및 신의면 표지석",
+      "comment": "생각보다 평범하고 무서운 분위기 전혀 없음",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
-      "lat": 34.58326398628795,
-      "lng": 126.09108402228172,
-      "placeName": "신의도",
-      "address": "전남광주통합특별시 신안군 신의면 상태동리 829",
-      "placeUrl": "http://place.map.kakao.com/18376823"
+      "lat": 34.58918675683923,
+      "lng": 126.11060945646932,
+      "placeName": "신의동리항여객선터미널",
+      "address": "전남광주통합특별시 신안군 신의면 동리선착장길 19",
+      "placeUrl": "http://place.map.kakao.com/2125857431",
+      "kakaoCategory": "교통,수송 > 교통시설 > 여객선터미널"
     },
     {
-      "t": "07:49",
-      "sec": 469,
-      "name": "하의도",
+      "t": "04:40",
+      "sec": 280,
+      "name": "삼도대교",
       "area": "하의면",
       "q": [
-        "하의도"
+        "삼도대교"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "신의도와 하의도를 잇는 다리 진입 및 '삼도대교' 자막",
+      "category": "drive",
       "precision": "place",
       "status": "auto",
-      "lat": 34.5977990281976,
-      "lng": 126.034165622253,
-      "placeName": "하의도",
-      "address": "전남광주통합특별시 신안군 하의면 어은리 73-4",
-      "placeUrl": "http://place.map.kakao.com/18376899"
+      "lat": 34.566595723974,
+      "lng": 126.051812973078,
+      "placeName": "삼도대교",
+      "address": "전남광주통합특별시 신안군 하의면 오림리 산 192",
+      "placeUrl": "http://place.map.kakao.com/1274912916",
+      "kakaoCategory": "교통,수송 > 도로시설 > 교량,다리 > 대교"
+    },
+    {
+      "t": "05:12",
+      "sec": 312,
+      "name": "인동초의 집",
+      "area": "하의면",
+      "q": [
+        "인동초의집한옥펜션",
+        "인동초의집"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "'인동초의 집' 이정표 및 바다가 보이는 한옥 숙소 건물",
+      "comment": "전망 좋고 깔끔하나 당일 현장 예약은 불가함",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.59919037890393,
+      "lng": 126.02234387261856,
+      "placeName": "인동초의집",
+      "address": "전남광주통합특별시 신안군 하의면 오류동길 175",
+      "placeUrl": "http://place.map.kakao.com/20351267",
+      "kakaoCategory": "여행 > 숙박 > 한옥숙소"
+    },
+    {
+      "t": "06:14",
+      "sec": 374,
+      "name": "연꽃섬식당 민박",
+      "area": "하의면",
+      "q": [
+        "연꽃섬",
+        "연꽃섬식당",
+        "하의면 웅곡길"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "'연꽃섬식당', '연꽃섬 민박' 간판 및 삼겹살 식사 후 숙박",
+      "comment": "열쇠 없이 편안하게 머문 섬마을 숙소",
+      "category": "stay",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.6070505547388,
+      "lng": 126.037307268812,
+      "placeName": "연꽃섬민박식당",
+      "address": "전남광주통합특별시 신안군 하의면 곰실길 11-15",
+      "placeUrl": "http://place.map.kakao.com/16724631",
+      "kakaoCategory": "음식점 > 한식"
+    },
+    {
+      "t": "11:57",
+      "sec": 717,
+      "name": "1004카페 하의점",
+      "area": "하의면",
+      "q": [
+        "1004카페 하의점",
+        "하의여객선터미널"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "하의여객선터미널 2층 '1004 Cafe 하의점' 간판 및 통창 오션뷰",
+      "comment": "바다를 보며 세상과 단절된 여유를 즐기기 좋음",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.6085178742327,
+      "lng": 126.038545163495,
+      "placeName": "1004카페 하의점",
+      "address": "전남광주통합특별시 신안군 하의면 곰실길 3-23",
+      "placeUrl": "http://place.map.kakao.com/259043601",
+      "kakaoCategory": "음식점 > 카페"
     },
     {
       "t": "13:03",
@@ -67,17 +150,22 @@
       "name": "김대중 대통령 생가",
       "area": "하의면",
       "q": [
-        "김대중 대통령 생가",
-        "김대중생가"
+        "김대중대통령생가",
+        "하의3도농민운동기념관"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "'김대중대통령 생가' 표지목, 동상 및 '하의3도농민운동기념관' 현판",
+      "comment": "역사의 현장에 온 듯 경건해지는 장소",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 34.6318791646106,
       "lng": 126.029648626135,
       "placeName": "김대중대통령생가",
       "address": "전남광주통합특별시 신안군 하의면 후광길 255",
-      "placeUrl": "http://place.map.kakao.com/10216197"
+      "placeUrl": "http://place.map.kakao.com/10216197",
+      "kakaoCategory": "여행 > 관광,명소 > 문화유적 > 생가,고택"
     },
     {
       "t": "15:51",
@@ -85,39 +173,180 @@
       "name": "하의도 큰바위얼굴",
       "area": "하의면",
       "q": [
-        "큰바위얼굴 하의도",
-        "큰바위얼굴"
+        "하의도 큰바위얼굴",
+        "모래구미해변"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "험한 해안도로 지나 전망 정자 및 사람 옆모습 섬 전경",
+      "recommended": true,
+      "comment": "하의도에 온다면 꼭 한 번 와볼 만한 명소",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 34.5687307933493,
       "lng": 126.019703900916,
       "placeName": "큰바위얼굴조망터",
       "address": "전남광주통합특별시 신안군 하의면 어은리 산 318-1",
-      "placeUrl": "http://place.map.kakao.com/1075031608"
+      "placeUrl": "http://place.map.kakao.com/1075031608",
+      "kakaoCategory": "여행 > 관광,명소 > 전망대"
+    },
+    {
+      "t": "16:24",
+      "sec": 984,
+      "name": "청원식당",
+      "area": "신의면",
+      "q": [
+        "청원식당",
+        "신의면사무소"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "'청원식당·민박' 간판 및 뼈다귀 해장국 식사",
+      "comment": "오랜만에 맛있게 먹은 뼈해장국",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.58483918296992,
+      "lng": 126.08836390310492,
+      "placeName": "신의면사무소",
+      "address": "전남광주통합특별시 신안군 신의면 신의로 661",
+      "placeUrl": "http://place.map.kakao.com/7977573",
+      "kakaoCategory": "사회,공공기관 > 지방행정기관 > 행정복지센터 > 면행정복지센터"
+    },
+    {
+      "t": "17:35",
+      "sec": 1055,
+      "name": "황성금리해변",
+      "area": "신의면",
+      "q": [
+        "황성금리해수욕장",
+        "황성금리해변"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "'황성금리해변' 자막 및 모래사장 파라솔 풍경",
+      "comment": "파라솔과 캠핑 시설이 갖춰진 신의도 유일 해변",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.5337620935395,
+      "lng": 126.056594604225,
+      "placeName": "황성금리해수욕장",
+      "address": "전남광주통합특별시 신안군 신의면 하태서리",
+      "placeUrl": "http://place.map.kakao.com/13122514",
+      "kakaoCategory": "여행 > 관광,명소 > 해수욕장,해변"
     },
     {
       "t": "19:17",
       "sec": 1157,
-      "name": "퍼플섬",
+      "name": "신안 퍼플섬",
       "area": "안좌면",
       "q": [
         "퍼플섬",
-        "반월도",
-        "박지도"
+        "박지도",
+        "반월도"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "퍼플섬 일대 보라색 다리, 보라색 버들마편초 및 퍼플 아이스크림 구매",
+      "comment": "보라색 꽃과 조형물이 예쁜 신안 대표 관광지",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 34.7072833831892,
       "lng": 126.129091687213,
       "placeName": "박지도",
       "address": "전남광주통합특별시 신안군 안좌면 박지리",
-      "placeUrl": "http://place.map.kakao.com/10406409"
+      "placeUrl": "http://place.map.kakao.com/10406409",
+      "kakaoCategory": "여행 > 관광,명소 > 섬"
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-02T02:08:01.989Z",
-  "geoVersion": 2
+  "updatedAt": "2026-12-12T10:20:30.090Z",
+  "geoVersion": 2,
+  "chapters": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "title": "악명 높은 섬, 신의도"
+    },
+    {
+      "t": "00:37",
+      "sec": 37,
+      "title": "목포항 도착 및 차량 선적"
+    },
+    {
+      "t": "01:49",
+      "sec": 109,
+      "title": "신의도행 배 탑승"
+    },
+    {
+      "t": "02:52",
+      "sec": 172,
+      "title": "드디어 도착, 신의도의 첫인상"
+    },
+    {
+      "t": "03:41",
+      "sec": 221,
+      "title": "편견 없이 바라본 섬 마을 드라이브"
+    },
+    {
+      "t": "05:11",
+      "sec": 311,
+      "title": "숙소 구하기"
+    },
+    {
+      "t": "06:40",
+      "sec": 400,
+      "title": "현지 식사와 예기치 못한 숙소 상황"
+    },
+    {
+      "t": "07:49",
+      "sec": 469,
+      "title": "하의도 돌아보기"
+    },
+    {
+      "t": "11:55",
+      "sec": 715,
+      "title": "세상과 단절된 기분, 하의도 카페에서의 아침"
+    },
+    {
+      "t": "13:03",
+      "sec": 783,
+      "title": "김대중 대통령 생가 방문"
+    },
+    {
+      "t": "14:15",
+      "sec": 855,
+      "title": "야생 해안도로 탐험"
+    },
+    {
+      "t": "15:51",
+      "sec": 951,
+      "title": "하의도의 절경, '큰바위얼굴'"
+    },
+    {
+      "t": "16:16",
+      "sec": 976,
+      "title": "신의도 탐방과 마을 풍경"
+    },
+    {
+      "t": "17:35",
+      "sec": 1055,
+      "title": "신의도 여행을 마치며 느낀 솔직한 후기"
+    },
+    {
+      "t": "18:20",
+      "sec": 1100,
+      "title": "안좌도로 나가는 빠른 경로"
+    },
+    {
+      "t": "19:17",
+      "sec": 1157,
+      "title": "신안의 보라색 성지, 퍼플섬 방문"
+    }
+  ],
+  "enrichedAt": "2026-12-12T10:20:30.090Z",
+  "enrichVersion": 2
 }

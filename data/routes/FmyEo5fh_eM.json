@@ -1,0 +1,145 @@
+{
+  "id": "FmyEo5fh_eM",
+  "title": "세상에서 제일 어이없는 시내버스 챌린지.",
+  "date": "2025-08-11",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/FmyEo5fh_eM/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "00:46",
+      "sec": 46,
+      "name": "영락고교·영락의료과학고 버스정류소",
+      "area": "관악구",
+      "q": [
+        "영락고교 영락의료과학고 정류소",
+        "영락고등학교"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "정류소 ID 21-183 영락고교, 영락의료과학고 표지판 화면에 등장",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.4764226104745,
+      "lng": 126.944323126951,
+      "placeName": "영락고등학교",
+      "address": "서울 관악구 청룡16길 25",
+      "placeUrl": "http://place.map.kakao.com/8007165",
+      "kakaoCategory": "교육,학문 > 학교 > 고등학교"
+    },
+    {
+      "t": "02:49",
+      "sec": 169,
+      "name": "서울대학교 건설환경종합연구소앞 정류소",
+      "area": "관악구",
+      "q": [
+        "건설환경종합연구소앞 정류소",
+        "서울대학교 건설환경종합연구소"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "정류소 ID 21-341 건설환경종합연구소앞 정류소 표지판 확인",
+      "comment": "정거장은 많은데 노선이 적어 빠져나가기 힘들었음",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.4473946897868,
+      "lng": 126.950338716517,
+      "placeName": "서울대학교 관악캠퍼스 건설환경종합연구소",
+      "address": "서울 관악구 관악로 1",
+      "placeUrl": "http://place.map.kakao.com/10180915",
+      "kakaoCategory": "교육,학문 > 학교부속시설"
+    },
+    {
+      "t": "05:26",
+      "sec": 326,
+      "name": "버거킹 발산역점",
+      "area": "강서구",
+      "q": [
+        "버거킹 발산역점"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "강서구 등촌동/발산역 부근, 그레이스힐 및 이마트에브리데이 옆 버거킹 매장 방문",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.56006704843297,
+      "lng": 126.8338275445054,
+      "placeName": "버거킹 마곡점",
+      "address": "서울 강서구 마곡동로 56",
+      "placeUrl": "http://place.map.kakao.com/2147364653",
+      "kakaoCategory": "음식점 > 패스트푸드 > 버거킹"
+    },
+    {
+      "t": "08:46",
+      "sec": 526,
+      "name": "청계산 원터골 버스정류소",
+      "area": "서초구",
+      "q": [
+        "청계산.원터골 버스정류장",
+        "청계산 원터골"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "정류소 ID 22-318 청계산.원터골 정류소 표지판",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.4438567659382,
+      "lng": 127.054956622046,
+      "placeName": "청계산원터골",
+      "address": "서울 서초구 원지동",
+      "placeUrl": "http://place.map.kakao.com/13099696",
+      "kakaoCategory": "부동산 > 지명"
+    },
+    {
+      "t": "10:54",
+      "sec": 654,
+      "name": "스타벅스 국군재정관리단 인근",
+      "area": "용산구",
+      "q": [
+        "스타벅스 용산이태원점",
+        "국군재정관리단"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "정류소 ID 03-152 국군재정관리단 정류소에서 하차 후 바로 보이는 스타벅스 매장 입장",
+      "comment": "폭염 속에서 휴식 취하며 쪽지 뽑기 진행한 곳",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.534268442542476,
+      "lng": 126.99482944044337,
+      "placeName": "스타벅스 이태원역점",
+      "address": "서울 용산구 이태원로 188",
+      "placeUrl": "http://place.map.kakao.com/105554166",
+      "kakaoCategory": "음식점 > 카페 > 커피전문점 > 스타벅스"
+    },
+    {
+      "t": "14:01",
+      "sec": 841,
+      "name": "월드컵파크7단지 버스정류소",
+      "area": "마포구",
+      "q": [
+        "월드컵파크7단지 정류소"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보에 월드컵파크7단지 버스정류소와 정확히 일치하는 항목이 없으므로",
+      "comment": "밤 늦은 시간 인적이 드물어 막막했던 곳",
+      "category": "spot",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.5662141900952,
+      "lng": 126.901955141101,
+      "address": "서울 마포구",
+      "aiChecked": "2026-12-12T10:22:17.811Z"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-12T10:22:17.811Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

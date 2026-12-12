@@ -1,0 +1,173 @@
+{
+  "id": "BheVTx2IwAg",
+  "title": "피자인가? 예술인가?",
+  "date": "2025-06-13",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/BheVTx2IwAg/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "00:46",
+      "sec": 46,
+      "name": "서울숲 포도피자",
+      "area": "성동구",
+      "q": [
+        "포도피자 서울숲본점",
+        "서울숲 포도피자"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 영상 속 매장은 성수동 서울숲 인근의 '서울숲 포도피자(SEOUL FOREST Podo Pizza)'이나 카카오맵 후보에 해당 매장이 없습니다.",
+      "comment": "자극적이지 않고 깔끔하며 감자채 식감이 좋음",
+      "category": "food",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.5634272053368,
+      "lng": 127.036930141185,
+      "address": "서울 성동구",
+      "aiChecked": "2026-12-12T10:22:12.834Z"
+    },
+    {
+      "t": "03:43",
+      "sec": 223,
+      "name": "피빙 팔당점",
+      "area": "남양주시",
+      "q": [
+        "피빙 팔당점",
+        "피빙 팔당"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 자막 '피빙 팔당점 (남양주)', 팔당역 근처 도로변 건물 간판 및 주소 '팔당로 159'",
+      "comment": "도우와 치즈가 훌륭하며 고수 향이 매우 강함",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5443467160975,
+      "lng": 127.248186116658,
+      "placeName": "피빙 팔당점",
+      "address": "경기 남양주시 와부읍 팔당로 159",
+      "placeUrl": "http://place.map.kakao.com/218449701",
+      "kakaoCategory": "음식점 > 양식 > 피자"
+    },
+    {
+      "t": "08:13",
+      "sec": 493,
+      "name": "노아이디어피자",
+      "area": "동작구",
+      "q": [
+        "노아이디어피자"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 자막 '노아이디어피자 (서울 동작구)', 이수역 근처 본점 간판 'NO IDEA PIZZA'",
+      "comment": "화려한 비주얼과 달리 바질 맛이 담백하게 맛있음",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.48972508188872,
+      "lng": 126.98164580741323,
+      "placeName": "노아이디어피자",
+      "address": "서울 동작구 동작대로33가길 5",
+      "placeUrl": "http://place.map.kakao.com/781307229",
+      "kakaoCategory": "음식점 > 양식 > 피자"
+    },
+    {
+      "t": "10:20",
+      "sec": 620,
+      "name": "샌마르",
+      "area": "강릉시",
+      "q": [
+        "샌마르",
+        "강릉 샌마르"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 자막 '샌마르 (강원 강릉시)', 건물 간판 'SANMAR' 및 시그니처 꼬막피자",
+      "comment": "치즈 양이 엄청나고 부드러우나 꼬막과 피자는 따로 놂",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.754790842314556,
+      "lng": 128.89487420312105,
+      "placeName": "샌마르",
+      "address": "강원특별자치도 강릉시 문화의길 8",
+      "placeUrl": "http://place.map.kakao.com/338604909",
+      "kakaoCategory": "음식점 > 양식"
+    },
+    {
+      "t": "12:47",
+      "sec": 767,
+      "name": "무쉬",
+      "area": "용산구",
+      "q": [
+        "무쉬",
+        "musch"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 자막 '무쉬 (서울 용산구)', 삼각지역 인근 간판 'musch kitchen & bar'",
+      "comment": "대파 피자는 피자라기보다 독특한 요리 안주 같음",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5320534191196,
+      "lng": 126.972597976443,
+      "placeName": "무쉬",
+      "address": "서울 용산구 한강대로52길 25-5",
+      "placeUrl": "http://place.map.kakao.com/1713878676",
+      "kakaoCategory": "음식점 > 양식"
+    },
+    {
+      "t": "15:01",
+      "sec": 901,
+      "name": "리보스코화덕피자",
+      "area": "제주시",
+      "q": [
+        "리보스코화덕피자",
+        "리보스코화덕피자 연동점"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 카카오맵에 영상에 나온 간판·메뉴판·주소와 일치하는 후보가 없으므로 선택할 수 없음",
+      "comment": "톳 도우와 풍성한 치즈, 칠리새우 조화가 이색적임",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.4694461465851,
+      "lng": 126.487859074442,
+      "placeName": "리보스코화덕피자",
+      "address": "제주특별자치도 제주시 수목원길 27",
+      "placeUrl": "http://place.map.kakao.com/1923949718",
+      "kakaoCategory": "음식점 > 양식 > 피자",
+      "aiChecked": "2026-12-12T10:22:15.815Z"
+    },
+    {
+      "t": "17:50",
+      "sec": 1070,
+      "name": "카페 진정성 종점",
+      "area": "제주시",
+      "q": [
+        "카페 진정성 종점",
+        "카페진정성 종점"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "17:53 건물 외벽 명판 '위드지스', '진정성 종점'",
+      "comment": "비행기 시간 전 구독자와 함께 휴식을 즐긴 카페",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.5024107553698,
+      "lng": 126.462874200495,
+      "placeName": "카페진정성 종점",
+      "address": "제주특별자치도 제주시 서해안로 124",
+      "placeUrl": "http://place.map.kakao.com/1338637391",
+      "kakaoCategory": "음식점 > 카페"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-12T10:22:15.815Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

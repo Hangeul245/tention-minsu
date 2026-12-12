@@ -1,0 +1,36 @@
+{
+  "id": "qsv7j8Ij43Y",
+  "title": "잠시만 쉬고 싶습니다.",
+  "date": "2025-07-25",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/qsv7j8Ij43Y/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "00:51",
+      "sec": 51,
+      "name": "화천조경철천문대",
+      "area": "화천군",
+      "q": [
+        "화천조경철천문대",
+        "조경철천문대"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "표지석 '화천조경철천문대' 및 내부 기념실, 천문대 건물 확인",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.11858113193772,
+      "lng": 127.43400555647004,
+      "placeName": "조경철천문대",
+      "address": "강원특별자치도 화천군 사내면 천문대길 431",
+      "placeUrl": "http://place.map.kakao.com/25478174",
+      "kakaoCategory": "문화,예술 > 문화시설 > 전시관"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-12T10:14:18.781Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

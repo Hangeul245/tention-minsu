@@ -9,104 +9,180 @@
   "thumbnail": "https://i.ytimg.com/vi/sXKBvZUnlZY/hqdefault.jpg",
   "stops": [
     {
+      "t": "00:16",
+      "sec": 16,
+      "name": "철원 노동당사",
+      "area": "철원군",
+      "q": [
+        "철원 노동당사",
+        "철원역사문화공원"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면에 '노동당사' 표지목 및 건물 등장, 철원역사문화공원 앞에서 출발 소개",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2551980729538,
+      "lng": 127.20199421834894,
+      "placeName": "노동당사",
+      "address": "강원특별자치도 철원군 철원읍 금강산로 265",
+      "placeUrl": "http://place.map.kakao.com/8230318",
+      "kakaoCategory": "여행 > 관광,명소 > 문화유적"
+    },
+    {
+      "t": "02:13",
+      "sec": 133,
+      "name": "컴포즈커피 연천역점",
+      "area": "연천군",
+      "q": [
+        "컴포즈커피 연천역점"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면에 '첫 번째 컴포즈', 'COMPOSE COFFEE' 매장 방문 및 아이스 아메리카노 구매",
+      "comment": "스탬프 모으는 커피 체인점에서 야간 일탈 음료 구매",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.1033358872023,
+      "lng": 127.078080858733,
+      "placeName": "컴포즈커피 연천차탄리점",
+      "address": "경기 연천군 연천읍 문화로 109",
+      "placeUrl": "http://place.map.kakao.com/699935534",
+      "kakaoCategory": "음식점 > 카페 > 커피전문점 > 컴포즈커피"
+    },
+    {
       "t": "02:30",
       "sec": 150,
       "name": "연천역",
       "area": "연천군",
       "q": [
-        "연천역"
+        "연천역 1호선"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면에 '연천역' 역사 건물 및 1호선 전철역 앞 광장 분수대 촬영",
+      "comment": "최북단 지하철역이자 인프라가 잘 갖춰진 생활권 중심",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 38.1006071628556,
       "lng": 127.073673786091,
       "placeName": "연천역 1호선",
       "address": "경기 연천군 연천읍 연천로 275",
-      "placeUrl": "http://place.map.kakao.com/2057356921"
+      "placeUrl": "http://place.map.kakao.com/2057356921",
+      "kakaoCategory": "교통,수송 > 지하철,전철 > 수도권1호선"
     },
     {
-      "t": "03:46",
-      "sec": 226,
-      "name": "전곡읍",
-      "area": "전곡읍",
+      "t": "04:18",
+      "sec": 258,
+      "name": "올리브영 연천전곡점",
+      "area": "연천군",
       "q": [
-        "전곡역"
+        "올리브영 연천전곡점"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면에 '첫 번째 올리브영' 자막 및 전곡 로데오거리 매장 내부 방문",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
-      "lat": 38.0245988904079,
-      "lng": 127.071368762676,
-      "placeName": "전곡역 (폐역)",
-      "address": "경기 연천군 전곡읍 전곡역로 75",
-      "placeUrl": "http://place.map.kakao.com/8060578"
+      "lat": 38.02567464173755,
+      "lng": 127.06825597642874,
+      "placeName": "올리브영 연천전곡점",
+      "address": "경기 연천군 전곡읍 전곡로 151",
+      "placeUrl": "http://place.map.kakao.com/389440482",
+      "kakaoCategory": "가정,생활 > 드럭스토어 > 올리브영"
     },
     {
-      "t": "05:44",
-      "sec": 344,
-      "name": "동두천",
+      "t": "05:02",
+      "sec": 302,
+      "name": "스타벅스 연천전곡DT점",
+      "area": "연천군",
+      "q": [
+        "스타벅스 연천전곡DT점"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면에 '첫 번째 스타벅스', 38선 부근 DT 매장 외관 및 주차장 촬영",
+      "comment": "늦은 시간에도 손님이 많고 규모가 큰 최북단 스타벅스",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.01180908578563,
+      "lng": 127.06876692579203,
+      "placeName": "스타벅스 연천전곡DT점",
+      "address": "경기 연천군 전곡읍 평화로 452",
+      "placeUrl": "http://place.map.kakao.com/1108173014",
+      "kakaoCategory": "음식점 > 카페 > 커피전문점 > 스타벅스"
+    },
+    {
+      "t": "06:04",
+      "sec": 364,
+      "name": "맥도날드 동두천지행DT점",
       "area": "동두천시",
       "q": [
-        "동두천역"
+        "맥도날드 동두천지행DT점"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.95,
+      "note": "내비게이션 화면에 '맥도날드 동두천지행DT점' 상호 및 매장 내 햄버거 시식",
+      "comment": "남하 후 처음 만난 맥도날드에서 신메뉴 버거 시식",
+      "category": "food",
       "precision": "place",
       "status": "auto",
-      "lat": 37.9276132662293,
-      "lng": 127.05492800053,
-      "placeName": "동두천역 1호선",
-      "address": "경기 동두천시 평화로 2687",
-      "placeUrl": "http://place.map.kakao.com/21160609"
+      "lat": 37.89219244103823,
+      "lng": 127.05732547735019,
+      "placeName": "맥도날드 동두천지행DT점",
+      "address": "경기 동두천시 평화로 2290",
+      "placeUrl": "http://place.map.kakao.com/26337919",
+      "kakaoCategory": "음식점 > 패스트푸드 > 맥도날드"
     },
     {
-      "t": "07:59",
-      "sec": 479,
-      "name": "양주",
-      "area": "양주시",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
-      "status": "auto",
-      "lat": 37.7853136973153,
-      "lng": 127.045786084702,
-      "address": "경기 양주시",
-      "areaLevel": true
-    },
-    {
-      "t": "08:32",
-      "sec": 512,
-      "name": "의정부",
-      "area": "의정부시",
+      "t": "10:08",
+      "sec": 608,
+      "name": "덕성여자고등학교 앞 돌담길",
+      "area": "종로구",
       "q": [
-        "의정부역"
+        "덕성여자고등학교",
+        "감고당길"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.9,
+      "note": "화면에 '덕성여자고등학교' 명패 및 한옥과 어우러진 돌담 골목길 촬영",
+      "comment": "길을 잘못 들었지만 아기자기하고 너무 예쁜 밤 골목길",
+      "category": "drive",
       "precision": "place",
       "status": "auto",
-      "lat": 37.7378795089645,
-      "lng": 127.046119896907,
-      "placeName": "의정부역",
-      "address": "경기 의정부시 평화로 525",
-      "placeUrl": "http://place.map.kakao.com/1292619299"
+      "lat": 37.5781432376026,
+      "lng": 126.983204505521,
+      "placeName": "덕성여자고등학교",
+      "address": "서울 종로구 율곡로3길 50",
+      "placeUrl": "http://place.map.kakao.com/7837386",
+      "kakaoCategory": "교육,학문 > 학교 > 고등학교"
     },
     {
       "t": "10:43",
       "sec": 643,
-      "name": "서울시청",
-      "area": "중구 서울",
+      "name": "서울특별시청",
+      "area": "중구",
       "q": [
-        "서울특별시청",
-        "서울시청"
+        "서울특별시청"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면에 '남하 95km 지점 서울특별시청' 자막 및 서울도서관, 시청 신청사 야경",
+      "comment": "최종 목표지 도착, 옛 상경 시절을 회상하게 하는 곳",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 37.56682420267543,
       "lng": 126.978652258823,
       "placeName": "서울특별시청",
       "address": "서울 중구 세종대로 110",
-      "placeUrl": "http://place.map.kakao.com/8430129"
+      "placeUrl": "http://place.map.kakao.com/8430129",
+      "kakaoCategory": "사회,공공기관 > 지방행정기관 > 시청 > 특별시청"
     },
     {
       "t": "11:24",
@@ -114,20 +190,93 @@
       "name": "북악팔각정",
       "area": "종로구",
       "q": [
-        "북악팔각정",
-        "팔각정 북악"
+        "북악팔각정"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면 자막 '북악 팔각정' 및 북악스카이웨이 팔각정 주차장 진입, 서울 야경 조망",
+      "comment": "날씨가 쾌청해 서울 도심 야경이 한눈에 보이는 명소",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 37.601590273158,
       "lng": 126.980658058024,
       "placeName": "북악팔각정",
       "address": "서울 종로구 북악산로 267",
-      "placeUrl": "http://place.map.kakao.com/8572077"
+      "placeUrl": "http://place.map.kakao.com/8572077",
+      "kakaoCategory": "여행 > 공원 > 도시근린공원"
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-02T02:07:58.879Z",
-  "geoVersion": 2
+  "updatedAt": "2026-12-12T10:19:34.405Z",
+  "geoVersion": 2,
+  "chapters": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "title": "최근 북한의 전술 도로 건설 소식"
+    },
+    {
+      "t": "00:46",
+      "sec": 46,
+      "title": "민통선 라인에서 출발"
+    },
+    {
+      "t": "01:13",
+      "sec": 73,
+      "title": "수도권 최북단 관문, 연천군 진입"
+    },
+    {
+      "t": "02:30",
+      "sec": 150,
+      "title": "최북단 지하철역 연천역 도착"
+    },
+    {
+      "t": "03:46",
+      "sec": 226,
+      "title": "연천군 전곡읍의 화려한 밤거리"
+    },
+    {
+      "t": "05:16",
+      "sec": 316,
+      "title": "과거 탱크 집결지였을 38선 부근 통과"
+    },
+    {
+      "t": "05:44",
+      "sec": 344,
+      "title": "동두천시 진입"
+    },
+    {
+      "t": "07:09",
+      "sec": 429,
+      "title": "동두천의 상권 풍경"
+    },
+    {
+      "t": "07:59",
+      "sec": 479,
+      "title": "양주시 통과"
+    },
+    {
+      "t": "08:32",
+      "sec": 512,
+      "title": "군사 요충지 의정부시 진입"
+    },
+    {
+      "t": "09:20",
+      "sec": 560,
+      "title": "최종 목적지 서울 진입"
+    },
+    {
+      "t": "10:43",
+      "sec": 643,
+      "title": "서울 중심부 시청 도착 및 상경 시절 회상"
+    },
+    {
+      "t": "11:24",
+      "sec": 684,
+      "title": "북악 팔각정"
+    }
+  ],
+  "enrichedAt": "2026-12-12T10:19:34.405Z",
+  "enrichVersion": 2
 }

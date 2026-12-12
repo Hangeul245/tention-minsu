@@ -9,143 +9,420 @@
   "thumbnail": "https://i.ytimg.com/vi/_hDUHSQdE6s/hqdefault.jpg",
   "stops": [
     {
-      "t": "02:05",
-      "sec": 125,
-      "name": "삼척 고포마을",
+      "t": "00:26",
+      "sec": 26,
+      "name": "울진 통일안보 해안생태탐방로",
+      "area": "울진군",
+      "q": [
+        "통일안보 해안생태탐방로",
+        "경상북도 울진군 북면 나곡리 산169"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 속 표지판 '통일안보 해안생태탐방로', 주소 자막 '경상북도 울진군 북면 나곡리 산169'",
+      "comment": "데크로드가 길고 힘들지만 나곡리 해안이 한눈에 보임",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.1282189505802,
+      "lng": 129.36764455859,
+      "placeName": "통일안보해안생태탐방로",
+      "address": "경북 울진군 북면 나곡리 산 3-7",
+      "placeUrl": "http://place.map.kakao.com/587418966",
+      "kakaoCategory": "여행 > 관광,명소 > 도보여행"
+    },
+    {
+      "t": "01:44",
+      "sec": 104,
+      "name": "카페시안",
+      "area": "울진군",
+      "q": [
+        "카페시안",
+        "울진 카페시안"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면 속 건물 간판 'CAFE CYAN', '울진군 카페'",
+      "comment": "깔끔하지만 생각보다 바다 시야가 탁 트이지 않아 아쉬움",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.10726934740659,
+      "lng": 129.37454585112033,
+      "placeName": "카페시안",
+      "address": "경북 울진군 북면 울진북로 2138-27",
+      "placeUrl": "http://place.map.kakao.com/1347739237",
+      "kakaoCategory": "음식점 > 카페"
+    },
+    {
+      "t": "02:12",
+      "sec": 132,
+      "name": "삼척 고포마을 해안",
       "area": "원덕읍",
       "q": [
         "고포마을",
-        "고포해변"
+        "삼척시 원덕읍 월천리"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.95,
+      "note": "자막 '삼척시 원덕읍', 멘트 '울진이랑 삼척 딱 경계에 있는 고포마을', '울진 삼척 침투사건 소개 표지판'",
+      "comment": "철조망이 쳐져 무장공비 침투 당시의 엄중함이 실감남",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 37.1451695361772,
       "lng": 129.361362616137,
       "placeName": "고포마을",
       "address": "강원특별자치도 삼척시 원덕읍 월천리",
-      "placeUrl": "http://place.map.kakao.com/12652241"
+      "placeUrl": "http://place.map.kakao.com/12652241",
+      "kakaoCategory": "부동산 > 지명"
     },
     {
-      "t": "03:01",
-      "sec": 181,
-      "name": "새천년해안도로 스카이워크",
+      "t": "03:12",
+      "sec": 192,
+      "name": "삼척 소망의탑 스카이워크",
       "area": "삼척시",
       "q": [
-        "삼척해상케이블카",
-        "새천년해안유원지",
-        "새천년도로"
+        "삼척 소망의탑",
+        "삼척 스카이워크",
+        "새천년해안도로 스카이워크"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 바닥 글씨 '삼척 소망의탑 스카이워크 가는길', 간판 '해상스카이워크', 탑3 중 3위 선정",
+      "recommended": true,
+      "comment": "에메랄드빛 바다색이 환상적이지만 높아서 아찔함",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
-      "lat": 37.28911646950862,
-      "lng": 129.3082554090972,
-      "placeName": "삼척해상케이블카 용화역",
-      "address": "강원특별자치도 삼척시 근덕면 삼척로 2154-31",
-      "placeUrl": "http://place.map.kakao.com/1832162456"
+      "lat": 37.4502075599117,
+      "lng": 129.189156519301,
+      "placeName": "소망의탑",
+      "address": "강원특별자치도 삼척시 교동 81-2",
+      "placeUrl": "http://place.map.kakao.com/25037605",
+      "kakaoCategory": "여행 > 관광,명소 > 문화유적 > 탑,비석"
     },
     {
-      "t": "05:09",
-      "sec": 309,
-      "name": "동해 어달항",
+      "t": "04:09",
+      "sec": 249,
+      "name": "고선생 화덕구이 (삼척해수욕장)",
+      "area": "삼척시",
+      "q": [
+        "일미담",
+        "삼척해수욕장 돈까스",
+        "삼척해수욕장 식당"
+      ],
+      "access": "open",
+      "confidence": 0.85,
+      "note": "삼척해수욕장 앞 상가 건물 엘리베이터(바다담다, 고선생 등 입점), 멘트 '전망도 좋고 돈까스도 맛있었음'",
+      "comment": "바다 전망도 좋고 기대 이상으로 돈가스가 매우 맛있음",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.4672177527546,
+      "lng": 129.169304775443,
+      "placeName": "일미담",
+      "address": "강원특별자치도 삼척시 테마타운길 49",
+      "placeUrl": "http://place.map.kakao.com/744001572",
+      "kakaoCategory": "음식점 > 한식"
+    },
+    {
+      "t": "05:30",
+      "sec": 330,
+      "name": "어달해수욕장",
       "area": "동해시",
       "q": [
-        "어달항"
+        "어달해수욕장",
+        "어달항",
+        "동해시 어달동"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '동해시 어달동', 방파제 조형물 '어달', 1998년 무장간첩 시체 발견 장소",
+      "comment": "알록달록 평화로워 보이지만 과거 간첩 시체가 발견된 곳",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
-      "lat": 37.5614896322872,
-      "lng": 129.120466313082,
-      "placeName": "어달항",
-      "address": "강원특별자치도 동해시 어달동",
-      "placeUrl": "http://place.map.kakao.com/8461217"
+      "lat": 37.5687670493557,
+      "lng": 129.117531000801,
+      "placeName": "어달해변",
+      "address": "강원특별자치도 동해시 어달동 52-4",
+      "placeUrl": "http://place.map.kakao.com/7993387",
+      "kakaoCategory": "여행 > 관광,명소 > 해수욕장,해변"
     },
     {
-      "t": "06:17",
-      "sec": 377,
-      "name": "강릉 안인진 (통일공원)",
+      "t": "06:44",
+      "sec": 404,
+      "name": "스에르떼 (정동진)",
+      "area": "강동면",
+      "q": [
+        "카페 스에르떼",
+        "스에르떼 정동진",
+        "정동진 해안"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "건물 외관 간판 'SUERTE', 게스트하우스 건물, 정동진 해변 앞",
+      "comment": "평화로운 정동진 바다 전망을 내려다볼 수 있는 곳",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.67805226045088,
+      "lng": 129.05144567728053,
+      "placeName": "강릉정동진 해안단구",
+      "address": "강원특별자치도 강릉시 강동면 심곡리 1-11",
+      "placeUrl": "http://place.map.kakao.com/26801552",
+      "kakaoCategory": "여행 > 관광,명소"
+    },
+    {
+      "t": "07:22",
+      "sec": 442,
+      "name": "최초의 6.25 남침 현장 (남침사적탑)",
+      "area": "강동면",
+      "q": [
+        "6.25남침사적탑",
+        "강릉 6.25남침사적탑"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "도로 표지판 '여기는 6.25 남침 사적탑이 있는곳 입니다', 비석 '최초의 6.25 남침 현장'",
+      "comment": "6.25 남침 현장과 민간인 희생자 위령탑이 보존된 곳",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7060430833707,
+      "lng": 129.013237497196,
+      "placeName": "6.25 남침사적탑",
+      "address": "강원특별자치도 강릉시 강동면 정동진리 524-14",
+      "placeUrl": "http://place.map.kakao.com/10845389",
+      "kakaoCategory": "여행 > 관광,명소 > 문화유적 > 탑,비석"
+    },
+    {
+      "t": "08:08",
+      "sec": 488,
+      "name": "강릉통일공원",
       "area": "강동면",
       "q": [
         "강릉통일공원",
-        "통일공원 강릉",
-        "안인진"
+        "강릉 무장공비 침투전투 희생자 위령탑"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "비석 '강릉 무장공비 침투 희생자 위령탑', 전시 비행기, 1996년 잠수함 침투 사건 현장 인근",
+      "comment": "강릉 무장공비 침투전투 희생자 위령탑이 세워져 있음",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 37.7200300033938,
       "lng": 128.997426331926,
       "placeName": "강릉통일공원",
       "address": "강원특별자치도 강릉시 강동면 율곡로 1715-38",
-      "placeUrl": "http://place.map.kakao.com/12464380"
+      "placeUrl": "http://place.map.kakao.com/12464380",
+      "kakaoCategory": "여행 > 공원"
     },
     {
-      "t": "11:45",
-      "sec": 705,
+      "t": "09:08",
+      "sec": 548,
+      "name": "체스터톤스 속초",
+      "area": "속초시",
+      "q": [
+        "체스터톤스 속초",
+        "속초해변 숙소"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "도어락 문구 '모아이 속초', 속초아이 대관람차가 정면으로 보이는 레지던스/호텔",
+      "comment": "객실은 깔끔하고 좋으나 관람차 너머 바다는 조금 애매함",
+      "category": "stay",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.19417580578111,
+      "lng": 128.5805325301122,
+      "placeName": "체스터톤스속초",
+      "address": "강원특별자치도 속초시 엑스포로 109",
+      "placeUrl": "http://place.map.kakao.com/191082671",
+      "kakaoCategory": "부동산 > 주거시설 > 생활형숙박시설"
+    },
+    {
+      "t": "09:40",
+      "sec": 580,
+      "name": "속초해수욕장",
+      "area": "속초시",
+      "q": [
+        "속초해수욕장",
+        "속초아이대관람차"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "속초해수욕장 백사장, 속초해양경찰서장 안내표지판, 방파제 산책로",
+      "comment": "강원도 도시 중 가장 화려하고 번화한 밤바다 풍경",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.19005288814373,
+      "lng": 128.60409847805983,
+      "placeName": "속초해수욕장",
+      "address": "강원특별자치도 속초시 해오름로 186",
+      "placeUrl": "http://place.map.kakao.com/22099937",
+      "kakaoCategory": "여행 > 관광,명소 > 해수욕장,해변"
+    },
+    {
+      "t": "11:15",
+      "sec": 675,
+      "name": "영금정",
+      "area": "속초시",
+      "q": [
+        "영금정",
+        "영금정 해돋이정자"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '영금정', 야간 바위 언덕 정자 조명",
+      "comment": "야경도 멋지지만 밝을 때 와봤으면 더 좋았을 명소",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.21180584697197,
+      "lng": 128.60158579343542,
+      "placeName": "영금정",
+      "address": "강원특별자치도 속초시 동명동 1-185",
+      "placeUrl": "http://place.map.kakao.com/7999903",
+      "kakaoCategory": "여행 > 관광,명소 > 문화유적 > 유적지"
+    },
+    {
+      "t": "12:08",
+      "sec": 728,
       "name": "속초 엑스포타워",
       "area": "속초시",
       "q": [
-        "속초엑스포타워",
-        "엑스포타워"
+        "엑스포타워",
+        "속초 엑스포타워"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '해안경비#7 엑스포타워', 엘리베이터 15층 전망대, 내부 '엑스포전망대 CAFE'",
+      "recommended": true,
+      "comment": "청초호와 설악산, 속초 시내가 한눈에 들어오는 멋진 뷰",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 38.19156836895128,
       "lng": 128.58344153100978,
       "placeName": "피노디아 엑스포타워",
       "address": "강원특별자치도 속초시 조양동 1544-1",
-      "placeUrl": "http://place.map.kakao.com/12697671"
+      "placeUrl": "http://place.map.kakao.com/12697671",
+      "kakaoCategory": "여행 > 관광,명소 > 전망대"
     },
     {
-      "t": "11:45",
-      "sec": 705,
-      "name": "속초 등대전망대",
+      "t": "13:12",
+      "sec": 792,
+      "name": "속초등대전망대",
       "area": "속초시",
       "q": [
         "속초등대전망대",
-        "영금정"
+        "속초등대"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '해안경비#8 속초등대전망대', 안내판 'SOKCHO LIGHTHOUSE'",
+      "comment": "계단이 많아 힘들지만 1차 전망대까지만 가도 예쁨",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 38.213644730027674,
       "lng": 128.6003073880754,
       "placeName": "속초등대",
       "address": "강원특별자치도 속초시 영랑동 1-7",
-      "placeUrl": "http://place.map.kakao.com/7952590"
+      "placeUrl": "http://place.map.kakao.com/7952590",
+      "kakaoCategory": "여행 > 관광,명소 > 전망대"
     },
     {
-      "t": "14:04",
-      "sec": 844,
-      "name": "아야진 해변",
+      "t": "14:37",
+      "sec": 877,
+      "name": "아야트커피",
       "area": "토성면",
       "q": [
-        "아야진해수욕장",
-        "아야진항"
+        "아야트커피",
+        "아야진해변 아야트"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "아야진 해변 앞, 컵 홀더 로고 'Ayatt', 테라스 오션뷰",
+      "comment": "아야진 해변의 알록달록한 파라솔과 바다가 잘 내려다보임",
+      "category": "food",
       "precision": "place",
       "status": "auto",
-      "lat": 38.2768350126307,
-      "lng": 128.553373007462,
-      "placeName": "아야진해수욕장",
-      "address": "강원특별자치도 고성군 토성면 아야진리",
-      "placeUrl": "http://place.map.kakao.com/7990660"
+      "lat": 38.2748038762304,
+      "lng": 128.553562838336,
+      "placeName": "아야트커피",
+      "address": "강원특별자치도 고성군 토성면 아야진해변길 137",
+      "placeUrl": "http://place.map.kakao.com/310630997",
+      "kakaoCategory": "음식점 > 카페"
     },
     {
-      "t": "16:47",
-      "sec": 1007,
+      "t": "15:14",
+      "sec": 914,
+      "name": "카페 가도",
+      "area": "토성면",
+      "q": [
+        "카페가도",
+        "고성 카페가도",
+        "가도앤바다"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "간판 'GADO', 포토존 '가도 & 바다 Photo Zone', 고성군 토성면 해안",
+      "comment": "바다 앞 정원과 철조망이 어우러져 한적하고 이색적인 분위기",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2870444887373,
+      "lng": 128.547943548225,
+      "placeName": "카페가도",
+      "address": "강원특별자치도 고성군 토성면 교암길 18",
+      "placeUrl": "http://place.map.kakao.com/1332853004",
+      "kakaoCategory": "음식점 > 카페"
+    },
+    {
+      "t": "16:05",
+      "sec": 965,
+      "name": "모노섬 (삼포해변)",
+      "area": "죽왕면",
+      "q": [
+        "모노섬",
+        "고성 모노섬",
+        "삼포해수욕장 카페"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "건물 외벽 간판 'monosome', 자막 '고성군 죽왕면', 삼포해변 오션뷰 루프탑",
+      "comment": "편안한 소파 좌석과 루프탑에서 즐기는 삼포해변 절경",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.30742919421829,
+      "lng": 128.5421050890583,
+      "placeName": "모노섬",
+      "address": "강원특별자치도 고성군 죽왕면 자작도선사길 119",
+      "placeUrl": "http://place.map.kakao.com/2045161871",
+      "kakaoCategory": "여행 > 숙박 > 펜션"
+    },
+    {
+      "t": "17:04",
+      "sec": 1024,
       "name": "화진포의 성 (김일성 별장)",
       "area": "현내면",
       "q": [
         "화진포의성",
-        "화진포의 성",
-        "김일성별장"
+        "김일성별장",
+        "고성 화진포의성"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.99,
+      "note": "AI 검수: 영상 속에서 방문한 '화진포의 성 (김일성 별장)'의 석조 건물 및 전망대와 후보 0번의 장소가 정확히 일치합니다.",
+      "recommended": true,
+      "comment": "옥상에서 바라보는 화진포 앞바다 에메랄드 절경이 최고",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 38.474256642000995,
@@ -153,44 +430,55 @@
       "address": "강원특별자치도 고성군 거진읍 화포리 606-1",
       "placeName": "화진포의성 김일성별장",
       "placeUrl": "http://place.map.kakao.com/8013497",
-      "confidence": 0.97,
-      "note": "AI 검수: 후보 0은 이름이 정확히 '화진포의성 김일성별장'으로 영상 지점과 일치",
-      "aiChecked": "2026-12-02T03:08:49.671Z"
+      "kakaoCategory": "문화,예술 > 문화시설 > 전시관",
+      "aiChecked": "2026-12-12T10:22:53.007Z"
     },
     {
-      "t": "17:48",
-      "sec": 1068,
-      "name": "통일안보공원 (출입신고소)",
+      "t": "18:02",
+      "sec": 1082,
+      "name": "통일전망대 출입신고소",
       "area": "현내면",
       "q": [
+        "통일전망대출입신고소",
         "통일안보공원"
       ],
-      "access": "unknown",
+      "access": "tour",
+      "confidence": 1,
+      "note": "간판 '통일전망대 출입신고소', '안보교육관'",
+      "comment": "모바일 앱으로 방문자 등록과 안보교육을 받는 곳",
+      "category": "drive",
       "precision": "place",
       "status": "auto",
-      "lat": 38.5146206810916,
-      "lng": 128.417184617099,
-      "placeName": "통일안보공원",
+      "lat": 38.5148159213227,
+      "lng": 128.417426920247,
+      "placeName": "통일전망대 출입신고소",
       "address": "강원특별자치도 고성군 현내면 금강산로 481",
-      "placeUrl": "http://place.map.kakao.com/48416555"
+      "placeUrl": "http://place.map.kakao.com/27166466",
+      "kakaoCategory": "서비스,산업 > 관리,운영 > 매표소"
     },
     {
-      "t": "18:26",
-      "sec": 1106,
-      "name": "고성 통일전망대",
+      "t": "18:27",
+      "sec": 1107,
+      "name": "고성 통일전망타워",
       "area": "현내면",
       "q": [
-        "고성통일전망대",
-        "통일전망대 고성"
+        "고성통일전망타워",
+        "통일전망대"
       ],
-      "access": "unknown",
+      "access": "tour",
+      "confidence": 1,
+      "note": "건물 외벽 '고성통일전망타워', 군사분계선·금강산 관망, 탑3 중 1위 선정",
+      "recommended": true,
+      "comment": "북한 땅과 금강산 줄기가 아련하게 보이는 동해안 최고의 전망",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
-      "lat": 38.5141367534926,
-      "lng": 128.419358069379,
-      "placeName": "통일전망대주유소",
-      "address": "강원특별자치도 고성군 현내면 금강산로 474",
-      "placeUrl": "http://place.map.kakao.com/11413665"
+      "lat": 38.58668704824648,
+      "lng": 128.3748882244336,
+      "placeName": "고성통일전망타워",
+      "address": "강원특별자치도 고성군 현내면 통일전망대로 457",
+      "placeUrl": "http://place.map.kakao.com/1439312170",
+      "kakaoCategory": "여행 > 관광,명소 > 전망대"
     },
     {
       "t": "19:47",
@@ -198,19 +486,146 @@
       "name": "DMZ박물관",
       "area": "현내면",
       "q": [
-        "DMZ박물관"
+        "DMZ박물관",
+        "고성 DMZ박물관"
       ],
-      "access": "unknown",
+      "access": "tour",
+      "confidence": 1,
+      "note": "베를린 장벽 전시, 탈북 목선 전시, 비무장지대 축소 모형도 관람",
+      "comment": "베를린 장벽과 탈북 목선, 휴전선 모형도가 인상적인 곳",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 38.57625559782013,
       "lng": 128.38256802397572,
       "placeName": "DMZ박물관",
       "address": "강원특별자치도 고성군 현내면 통일전망대로 369",
-      "placeUrl": "http://place.map.kakao.com/23794385"
+      "placeUrl": "http://place.map.kakao.com/23794385",
+      "kakaoCategory": "문화,예술 > 문화시설 > 박물관"
+    },
+    {
+      "t": "20:31",
+      "sec": 1231,
+      "name": "봉포머구리집 (속초 본점)",
+      "area": "속초시",
+      "q": [
+        "봉포머구리집"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "건물 간판 '봉포머구리집', 바다 전망 통창에서 물회 식사",
+      "comment": "바다를 보며 시원하게 즐기는 물회로 여정을 마무리",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.218774816986084,
+      "lng": 128.59322626537445,
+      "placeName": "봉포머구리집",
+      "address": "강원특별자치도 속초시 영랑해안길 223",
+      "placeUrl": "http://place.map.kakao.com/25737281",
+      "kakaoCategory": "음식점 > 한식 > 해물,생선 > 회"
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-02T03:08:49.672Z",
-  "geoVersion": 2
+  "updatedAt": "2026-12-12T10:22:53.007Z",
+  "geoVersion": 2,
+  "chapters": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "title": "1968년 울진·삼척 무장공비 침투 사건"
+    },
+    {
+      "t": "01:13",
+      "sec": 73,
+      "title": "빨간 쏘나타와 북진 시작 (간첩 신고 포상금 20억?!)"
+    },
+    {
+      "t": "02:05",
+      "sec": 125,
+      "title": "삼척 고포마을: 무장 유격대 60명이 상륙했던 현장"
+    },
+    {
+      "t": "03:01",
+      "sec": 181,
+      "title": "삼척의 신상 명소: '세천년 해안도로' 스카이워크"
+    },
+    {
+      "t": "04:02",
+      "sec": 242,
+      "title": "전망 좋은 식당에서의 점심 식사"
+    },
+    {
+      "t": "05:09",
+      "sec": 309,
+      "title": "동해 어달항: 무장간첩 시체와 추진기가 발견되었던 장소"
+    },
+    {
+      "t": "05:37",
+      "sec": 337,
+      "title": "변화하는 간첩 침투 방식"
+    },
+    {
+      "t": "06:17",
+      "sec": 377,
+      "title": "강릉 안인진 앞바다: 1996년 북한 잠수함 좌초 사건의 현장"
+    },
+    {
+      "t": "07:22",
+      "sec": 442,
+      "title": "6.25 남침 사적탑 & 민간인 희생자 위령탑"
+    },
+    {
+      "t": "08:29",
+      "sec": 509,
+      "title": "속초 해상 잠수정 침투 사건(1998년)"
+    },
+    {
+      "t": "09:36",
+      "sec": 576,
+      "title": "속초 야간 순찰"
+    },
+    {
+      "t": "11:45",
+      "sec": 705,
+      "title": "속초 엑스포 타워 & 등대 전망대"
+    },
+    {
+      "t": "14:04",
+      "sec": 844,
+      "title": "최전방 고성군 진입: 아야진 해변 등 카페 투어와 해안 경비"
+    },
+    {
+      "t": "16:47",
+      "sec": 1007,
+      "title": "화진포의 성(김일성 별장) 방문"
+    },
+    {
+      "t": "17:48",
+      "sec": 1068,
+      "title": "민통선 출입 신고: 7번 국도 최북단 통일전망대 향해 전진"
+    },
+    {
+      "t": "18:26",
+      "sec": 1106,
+      "title": "통일전망대 도착: 북한 땅을 마주하며 느끼는 묘한 감정"
+    },
+    {
+      "t": "19:14",
+      "sec": 1154,
+      "title": "어린이 구독자와의 깜짝 만남"
+    },
+    {
+      "t": "19:47",
+      "sec": 1187,
+      "title": "DMZ 박물관 관람: 베를린 장벽과 탈북 목선이 주는 메시지"
+    },
+    {
+      "t": "20:29",
+      "sec": 1229,
+      "title": "여정의 마무리: 평화로운 바다를 지키는 안보의 소중함"
+    }
+  ],
+  "enrichedAt": "2026-12-12T10:21:24.202Z",
+  "enrichVersion": 2
 }
