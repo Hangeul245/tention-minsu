@@ -9,19 +9,110 @@
   "thumbnail": "https://i.ytimg.com/vi/3nClvwspDX4/hqdefault.jpg",
   "stops": [
     {
-      "t": "00:41",
-      "sec": 41,
-      "name": "철원 국도 3호선의 끝",
-      "area": "철원군",
-      "q": [],
-      "access": "unknown",
+      "t": "00:54",
+      "sec": 54,
+      "name": "국도 3호선 종점 (철원)",
+      "area": "철원읍",
+      "q": [
+        "사요리 414-1"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보가 없으며, 영상에 언급된 구체적인 표지판 위치와 일치하는 지도상의 지점을 찾을 수 없기 때문입니다",
+      "comment": "일반 차량이 갈 수 있는 국도 3호선의 실질적 종점",
+      "category": "drive",
       "precision": "area",
       "status": "auto",
-      "lat": 38.1467919880831,
-      "lng": 127.313379851684,
-      "address": "강원특별자치도 철원군",
-      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보가 없으며, 영상에서 언급된 정확한 지점과 일치하는 후보를 찾을 수 없기 때문",
-      "aiChecked": "2026-12-02T03:08:15.271Z"
+      "lat": 38.2159947520532,
+      "lng": 127.214250148342,
+      "address": "강원특별자치도 철원군 철원읍",
+      "aiChecked": "2026-12-13T08:11:28.842Z"
+    },
+    {
+      "t": "01:15",
+      "sec": 75,
+      "name": "철원역사문화공원",
+      "area": "철원읍",
+      "q": [
+        "철원역사문화공원"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "철원역사문화공원 주차장 및 태봉열차 탑승 안내판",
+      "comment": "민통선 안 역사공원으로 향하는 태봉열차를 타는 곳",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2549851895339,
+      "lng": 127.200050241972,
+      "placeName": "철원역사문화공원",
+      "address": "강원특별자치도 철원군 철원읍 사요리 366-1",
+      "placeUrl": "http://place.map.kakao.com/183546962",
+      "kakaoCategory": "여행 > 공원"
+    },
+    {
+      "t": "02:38",
+      "sec": 158,
+      "name": "태봉국 궁예왕 역사공원",
+      "area": "철원읍",
+      "q": [
+        "태봉국 궁예왕 역사공원",
+        "월정리역"
+      ],
+      "access": "tour",
+      "confidence": 0.95,
+      "note": "자막 '숨겨진 도로 #1 태봉국 궁예왕 역사공원', 월정리역 역사 건물",
+      "comment": "남방한계선 바로 앞 군사 통제 구역에 복원된 공원",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.307163037036,
+      "lng": 127.228906682457,
+      "placeName": "철원 태봉국 궁예왕 역사공원",
+      "address": "강원특별자치도 철원군 철원읍 두루미로 1877-1",
+      "placeUrl": "http://place.map.kakao.com/335829150",
+      "kakaoCategory": "여행 > 관광,명소"
+    },
+    {
+      "t": "03:25",
+      "sec": 205,
+      "name": "철원근대문화유적센터",
+      "area": "철원읍",
+      "q": [
+        "철원근대문화유적센터",
+        "구 철원농산물검사소"
+      ],
+      "access": "tour",
+      "confidence": 0.95,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 카카오맵에 후보가 없으므로 영상 속 지점과 정확히 일치하는 장소를 찾을 수 없음",
+      "comment": "일제강점기 농산물 수탈 현장인 검사소와 전시관",
+      "category": "spot",
+      "precision": "area",
+      "status": "auto",
+      "lat": 38.2159947520532,
+      "lng": 127.214250148342,
+      "address": "강원특별자치도 철원군 철원읍",
+      "aiChecked": "2026-12-13T08:11:31.010Z"
+    },
+    {
+      "t": "04:18",
+      "sec": 258,
+      "name": "DMZ 생태평화공원 방문자센터",
+      "area": "김화읍",
+      "q": [
+        "DMZ생태평화공원 방문자센터"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 카카오맵에 해당 이름의 후보가 없으며, 제공된 정보와 일치하는 장소가 검색되지 않는다.",
+      "comment": "국도 43호선 끝자락 DMZ 탐방 신청 및 출입 거점",
+      "category": "spot",
+      "precision": "area",
+      "status": "auto",
+      "lat": 38.2498053653871,
+      "lng": 127.421185539773,
+      "address": "강원특별자치도 철원군 김화읍",
+      "aiChecked": "2026-12-13T08:11:33.051Z"
     },
     {
       "t": "05:50",
@@ -29,51 +120,263 @@
       "name": "용양보 습지",
       "area": "김화읍",
       "q": [
-        "용양보"
+        "용양보",
+        "용양보습지"
       ],
-      "access": "unknown",
+      "access": "tour",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 카카오맵에 후보가 없으므로 영상 속 지점과 일치하는 후보를 선택할 수 없음",
+      "recommended": true,
+      "comment": "70년간 훼손 없이 보존되어 경이로운 자연 풍경",
+      "category": "spot",
       "precision": "area",
       "status": "auto",
       "lat": 38.2498053653871,
       "lng": 127.421185539773,
       "address": "강원특별자치도 철원군 김화읍",
-      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보가 없으며, 영상에 언급된 '용양보 습지'는 김화읍에 존재하지만 후보 리스트에 포함되지 않아 매칭 불가",
-      "aiChecked": "2026-12-02T03:08:17.496Z"
+      "aiChecked": "2026-12-13T08:11:35.274Z"
     },
     {
-      "t": "08:05",
-      "sec": 485,
-      "name": "양구 최북단 도로",
-      "area": "양구군",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
+      "t": "08:24",
+      "sec": 504,
+      "name": "양구통일관",
+      "area": "해안면",
+      "q": [
+        "양구통일관"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "양구통일관 건물 간판 및 매표소, 양구전쟁기념관 산책로",
+      "comment": "을지전망대 출입 접수 후 매점에서 라면 점심 해결",
+      "category": "food",
+      "precision": "place",
       "status": "auto",
-      "lat": 38.1100012808234,
-      "lng": 127.989950629015,
-      "address": "강원특별자치도 양구군",
-      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 후보 중 영상에 나온 양구 최북단 도로와 일치하는 위치가 없음",
-      "aiChecked": "2026-12-02T03:08:19.400Z"
+      "lat": 38.2899069650787,
+      "lng": 128.145638528059,
+      "placeName": "양구통일관",
+      "address": "강원특별자치도 양구군 해안면 해안서화로 35",
+      "placeUrl": "http://place.map.kakao.com/10588483",
+      "kakaoCategory": "문화,예술 > 문화시설 > 전시관"
     },
     {
-      "t": "11:32",
-      "sec": 692,
-      "name": "파주 통일대교",
+      "t": "10:13",
+      "sec": 613,
+      "name": "을지전망대",
+      "area": "해안면",
+      "q": [
+        "을지전망대"
+      ],
+      "access": "tour",
+      "confidence": 1,
+      "note": "자막 '숨겨진 도로 #3 을지전망대', 펀치볼 분지 조망 데크",
+      "recommended": true,
+      "comment": "펀치볼과 북방한계선까지 조망하는 최전방 고지대",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.329128850305,
+      "lng": 128.12674124576108,
+      "placeName": "을지전망대",
+      "address": "강원특별자치도 양구군 해안면 이현리",
+      "placeUrl": "http://place.map.kakao.com/10669533",
+      "kakaoCategory": "여행 > 관광,명소 > 전망대"
+    },
+    {
+      "t": "11:38",
+      "sec": 698,
+      "name": "통일공원",
       "area": "파주시",
+      "q": [
+        "통일공원"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "자막 '파주시의 통일공원이라는 곳입니다', 충혼탑 및 군인 동상",
+      "comment": "통일대교 진입 전 방문 허가를 확인하며 잠시 들른 곳",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.851303230252476,
+      "lng": 126.79343721568225,
+      "placeName": "통일공원",
+      "address": "경기 파주시 파주읍 봉서리 산 42-5",
+      "placeUrl": "http://place.map.kakao.com/10902763",
+      "kakaoCategory": "여행 > 공원 > 도시근린공원"
+    },
+    {
+      "t": "12:30",
+      "sec": 750,
+      "name": "통일대교",
+      "area": "문산읍",
       "q": [
         "통일대교"
       ],
-      "access": "unknown",
+      "access": "tour",
+      "confidence": 1,
+      "note": "통일대교 검문소 통과 및 임진강을 건너는 도로 주행 화면",
+      "comment": "식당 사전 예약 확인 후 직접 차를 몰고 건넌 다리",
+      "category": "drive",
       "precision": "place",
       "status": "auto",
       "lat": 37.902460481333854,
       "lng": 126.74377916215005,
       "placeName": "통일대교",
       "address": "경기 파주시 문산읍 마정리 1066-1",
-      "placeUrl": "http://place.map.kakao.com/8106684"
+      "placeUrl": "http://place.map.kakao.com/8106684",
+      "kakaoCategory": "교통,수송 > 도로시설 > 교량,다리 > 대교"
+    },
+    {
+      "t": "13:28",
+      "sec": 808,
+      "name": "통일촌장단콩마을식당",
+      "area": "군내면",
+      "q": [
+        "통일촌장단콩마을",
+        "통일촌장단콩마을식당"
+      ],
+      "access": "tour",
+      "confidence": 1,
+      "note": "간판 '통일촌 장단콩마을식당', 제육볶음 및 청국장 차림표",
+      "comment": "간이 세지 않고 반찬이 푸짐해 밥 두 그릇 비운 맛",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.910660738354,
+      "lng": 126.733583466092,
+      "placeName": "통일촌장단콩마을",
+      "address": "경기 파주시 군내면 통일촌길 64",
+      "placeUrl": "http://place.map.kakao.com/16076743",
+      "kakaoCategory": "음식점 > 한식"
+    },
+    {
+      "t": "15:55",
+      "sec": 955,
+      "name": "임진각 독개다리",
+      "area": "문산읍",
+      "q": [
+        "임진각 독개다리"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "안내판 '임진강 독개다리', 바닥 노란색 민간인통제선 표시",
+      "comment": "출입 허가 절차 없이 자유롭게 밟아보는 민통선 구역",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.89036179397338,
+      "lng": 126.73808347549934,
+      "placeName": "임진강 독개다리",
+      "address": "경기 파주시 문산읍 마정리 1400-5",
+      "placeUrl": "http://place.map.kakao.com/1764796383",
+      "kakaoCategory": "여행 > 관광,명소"
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-02T03:08:19.400Z",
-  "geoVersion": 2
+  "updatedAt": "2026-12-13T08:11:35.274Z",
+  "geoVersion": 2,
+  "chapters": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "title": "로드뷰가 모자이크 처리되는 '미스테리의 길'을 찾아서"
+    },
+    {
+      "t": "00:41",
+      "sec": 41,
+      "title": "국도 3호선의 끝",
+      "region": "철원"
+    },
+    {
+      "t": "01:30",
+      "sec": 90,
+      "title": "민통선 진입 준비",
+      "region": "철원"
+    },
+    {
+      "t": "02:02",
+      "sec": 122,
+      "title": "열차 타고 들어가는 민통선 내부의 낯선 풍경",
+      "region": "철원"
+    },
+    {
+      "t": "03:08",
+      "sec": 188,
+      "title": "난생처음 마주한 '남방한계선'",
+      "region": "철원"
+    },
+    {
+      "t": "03:59",
+      "sec": 239,
+      "title": "국도 43호선 타고 비무장지대(DMZ) 속으로",
+      "region": "철원"
+    },
+    {
+      "t": "05:05",
+      "sec": 305,
+      "title": "로드뷰가 끝나는 지점",
+      "region": "철원"
+    },
+    {
+      "t": "05:50",
+      "sec": 350,
+      "title": "70년간 인간의 발길이 닿지 않은 '용양보 습지'",
+      "region": "철원"
+    },
+    {
+      "t": "07:01",
+      "sec": 421,
+      "title": "대한민국 최고의 풍경",
+      "region": "철원"
+    },
+    {
+      "t": "07:32",
+      "sec": 452,
+      "title": "귀인과의 우연한 만남",
+      "region": "철원"
+    },
+    {
+      "t": "08:05",
+      "sec": 485,
+      "title": "지도에도 없는 최북단 도로의 끝은 어디일까?",
+      "region": "양구"
+    },
+    {
+      "t": "10:13",
+      "sec": 613,
+      "title": "험난한 고지대 투어",
+      "region": "양구"
+    },
+    {
+      "t": "11:32",
+      "sec": 692,
+      "title": "국도 1호선, 통일대교를 건너",
+      "region": "파주"
+    },
+    {
+      "t": "12:56",
+      "sec": 776,
+      "title": "내비게이션도 길을 잃는 미스테리 구역",
+      "region": "파주"
+    },
+    {
+      "t": "13:48",
+      "sec": 828,
+      "title": "민통선 안 식당에서 제육볶음 & 청국장 먹방",
+      "region": "파주"
+    },
+    {
+      "t": "15:10",
+      "sec": 910,
+      "title": "내비게이션 4종 비교 테스트 (민통선 도로 안내되는 내비)",
+      "region": "파주"
+    },
+    {
+      "t": "16:16",
+      "sec": 976,
+      "title": "북진 한 달을 마무리하며.. 우리가 누리는 자유의 소중함",
+      "region": "파주"
+    }
+  ],
+  "enrichedAt": "2026-12-13T08:08:32.325Z",
+  "enrichVersion": 2
 }

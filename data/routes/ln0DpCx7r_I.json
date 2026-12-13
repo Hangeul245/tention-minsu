@@ -9,14 +9,40 @@
   "thumbnail": "https://i.ytimg.com/vi/ln0DpCx7r_I/hqdefault.jpg",
   "stops": [
     {
-      "t": "00:00",
-      "sec": 0,
-      "name": "교동도 (교동대교)",
+      "t": "00:16",
+      "sec": 16,
+      "name": "교동도 대룡시장",
+      "area": "교동면",
+      "q": [
+        "교동도 대룡시장",
+        "대룡시장"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 속 대룡시장 아치 간판, 교동남로 표지판, 최전방 로드 당직일지에 '교동도 대룡시장' 기재",
+      "comment": "이른 시간에 문을 닫는 섬 특유의 묘한 분위기",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.78215438797638,
+      "lng": 126.27958459778283,
+      "placeName": "교동대룡시장",
+      "address": "인천 강화군 교동면 대룡리 460-2",
+      "placeUrl": "http://place.map.kakao.com/1554511104",
+      "kakaoCategory": "가정,생활 > 시장"
+    },
+    {
+      "t": "00:26",
+      "sec": 26,
+      "name": "교동대교",
       "area": "교동면",
       "q": [
         "교동대교"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.99,
+      "note": "AI 검수: 영상 초반(00:26) 자막과 함께 주행 중인 사장교는 강화도와 교동도를 잇는 교동대교가 맞습니다.",
+      "category": "drive",
       "precision": "place",
       "status": "auto",
       "lat": 37.7892474570816,
@@ -24,163 +50,543 @@
       "address": "인천 강화군 양사면 인화리 991-3",
       "placeName": "교동대교",
       "placeUrl": "http://place.map.kakao.com/1381462731",
-      "confidence": 0.95,
-      "note": "AI 검수: 영상에서 교동도로 들어가기 위해 건너는 교동대교 진입 장면과 교동대교 주행 화면이 명확히 일치합니다.",
-      "aiChecked": "2026-12-02T03:09:49.643Z"
+      "kakaoCategory": "교통,수송 > 도로시설 > 교량,다리 > 대교",
+      "aiChecked": "2026-12-13T08:13:07.527Z"
     },
     {
-      "t": "02:50",
-      "sec": 170,
-      "name": "김포 최전방 편의점",
-      "area": "하성면",
-      "q": [],
-      "access": "unknown",
+      "t": "02:06",
+      "sec": 126,
+      "name": "강화대교",
+      "area": "강화읍",
+      "q": [
+        "강화대교"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 속 강화대교 아치 이정표 '강화대교 Ganghwa-Br'",
+      "category": "drive",
       "precision": "place",
       "status": "auto",
-      "lat": 37.7182975837506,
-      "lng": 126.631193040337,
-      "address": "경기 김포시 하성면 태산로 16",
-      "placeName": "CU 김포하성점",
-      "placeUrl": "http://place.map.kakao.com/476328845",
-      "confidence": 0.78,
-      "note": "AI 검수: CU 김포하성점(태산로 16)은 기준점에서 0.2km 떨어져 교동대교와 임진각 사이에 위치해 영상 속 '김포 최전방 편의점'과 가장 일치한다",
-      "aiChecked": "2026-12-02T03:10:13.757Z"
+      "lat": 37.737564860308,
+      "lng": 126.513291812726,
+      "placeName": "강화대교교차로",
+      "address": "인천 강화군 강화읍 갑곳리",
+      "placeUrl": "http://place.map.kakao.com/8178496",
+      "kakaoCategory": "교통,수송 > 도로시설 > 교차로"
     },
     {
-      "t": "05:25",
-      "sec": 325,
-      "name": "임진각",
+      "t": "02:23",
+      "sec": 143,
+      "name": "컴포즈커피 김포월곶점",
+      "area": "월곶면",
+      "q": [
+        "컴포즈커피 김포월곶점",
+        "컴포즈커피 월곶"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "AI 검수: 영상 02:23에 등장하는 다세대주택 1층 코너 컴포즈커피 매장 및 주변 골목길 풍경은 마송공원 인근 주택가에 위치한 '컴포즈커피 김포마송공원점'과 일치합니다.",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.6866384357652,
+      "lng": 126.597328137275,
+      "address": "경기 김포시 통진읍 서암로6번길 19-20",
+      "placeName": "컴포즈커피 김포마송공원점",
+      "placeUrl": "http://place.map.kakao.com/1750877442",
+      "kakaoCategory": "음식점 > 카페 > 커피전문점 > 컴포즈커피",
+      "aiChecked": "2026-12-13T08:13:48.734Z"
+    },
+    {
+      "t": "03:08",
+      "sec": 188,
+      "name": "GS25 김포개곡점",
+      "area": "월곶면",
+      "q": [
+        "GS25 김포개곡점",
+        "GS25 김포 최전방"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보에 'GS25 김포개곡점'과 정확히 일치하는 위치가 없으므로 선택할 후보가 없습니다.",
+      "comment": "외국인 노동자들이 많은 뜻밖의 24시 최전방 쉼터",
+      "category": "spot",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.7150895643421,
+      "lng": 126.552911756013,
+      "address": "경기 김포시 월곶면",
+      "aiChecked": "2026-12-13T08:13:54.023Z"
+    },
+    {
+      "t": "05:01",
+      "sec": 301,
+      "name": "임진각 국민관광지",
       "area": "문산읍",
       "q": [
         "임진각",
-        "임진각관광지"
+        "임진각 국민관광지"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "임진각 주차장 차단기 화면, 파주 임진각 평화 곤돌라 광고판",
+      "comment": "야간에는 주차장 운영 종료 및 차단기로 진입 불가",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 37.89002487572572,
       "lng": 126.74054022766998,
       "placeName": "임진각관광지",
       "address": "경기 파주시 문산읍 마정리 1325-2",
-      "placeUrl": "http://place.map.kakao.com/8055098"
+      "placeUrl": "http://place.map.kakao.com/8055098",
+      "kakaoCategory": "여행 > 관광,명소 > 전망대"
     },
     {
-      "t": "07:42",
-      "sec": 462,
-      "name": "연천 도신리",
-      "area": "연천군",
+      "t": "05:25",
+      "sec": 325,
+      "name": "온더레일",
+      "area": "문산읍",
       "q": [
-        "도신리"
+        "온더레일",
+        "문산 온더레일"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "카페 외관 및 간판 'ON THE RAIL', 기찻길과 야외 모닥불이 있는 심야 카페",
+      "recommended": true,
+      "comment": "어둠 속 뜻밖의 낭만적인 핫플레이스 카페",
+      "category": "food",
       "precision": "place",
       "status": "auto",
-      "lat": 38.15761971756108,
-      "lng": 127.09350539025243,
-      "placeName": "평화누리길 12코스(통일이음길)",
-      "address": "경기 연천군 신서면 도신리 925-4",
-      "placeUrl": "http://place.map.kakao.com/26558703"
+      "lat": 37.887428078639,
+      "lng": 126.757307942132,
+      "placeName": "온더레일",
+      "address": "경기 파주시 문산읍 임진각로 25",
+      "placeUrl": "http://place.map.kakao.com/1430745207",
+      "kakaoCategory": "음식점 > 카페 > 테마카페 > 디저트카페"
     },
     {
-      "t": "11:23",
-      "sec": 683,
-      "name": "철원 와수리",
-      "area": "서면 철원",
+      "t": "06:45",
+      "sec": 405,
+      "name": "CU 적성중앙점",
+      "area": "적성면",
       "q": [
-        "와수리"
+        "CU 적성",
+        "CU 파주 적성면"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.9,
+      "note": "자막 '23시 25분 파주시 적성면', CU 편의점 방문 및 자정 종료 확인",
+      "comment": "외진 곳이라 심야엔 손실 방지로 24시 미영업",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
-      "lat": 38.2318312973081,
-      "lng": 127.43099553104,
-      "placeName": "와수천",
-      "address": "강원특별자치도 철원군 서면 와수리 1961",
-      "placeUrl": "http://place.map.kakao.com/504134404"
+      "lat": 37.9848783637861,
+      "lng": 126.917054542418,
+      "placeName": "CU 파주적성점",
+      "address": "경기 파주시 적성면 감악산로 1567-1",
+      "placeUrl": "http://place.map.kakao.com/1558904778",
+      "kakaoCategory": "가정,생활 > 편의점 > CU"
     },
     {
-      "t": "15:15",
-      "sec": 915,
-      "name": "화천 사창리",
+      "t": "07:44",
+      "sec": 464,
+      "name": "CU 신서대광점",
+      "area": "신서면",
+      "q": [
+        "CU 신서대광점",
+        "대광리역 CU"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "자막 '00시 02분 연천군 신서면', 바로 앞 경원선 대광리역 폐역 간판 등장",
+      "comment": "심야에도 24시간 불을 밝히는 낭만 있는 시골 마을",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.1852834939565,
+      "lng": 127.1074796218,
+      "placeName": "CU 대광리점",
+      "address": "경기 연천군 신서면 연신로 1157",
+      "placeUrl": "http://place.map.kakao.com/18251082",
+      "kakaoCategory": "가정,생활 > 편의점 > CU"
+    },
+    {
+      "t": "09:17",
+      "sec": 557,
+      "name": "철원 노동당사",
+      "area": "철원읍",
+      "q": [
+        "노동당사",
+        "철원 노동당사"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '00시 40분 철원군 철원읍', 노동당사 도로 지나며 조명 꺼진 모습 확인",
+      "comment": "심야에는 불이 꺼져 있어 주변이 완전히 캄캄함",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2551980729538,
+      "lng": 127.20199421834894,
+      "placeName": "노동당사",
+      "address": "강원특별자치도 철원군 철원읍 금강산로 265",
+      "placeUrl": "http://place.map.kakao.com/8230318",
+      "kakaoCategory": "여행 > 관광,명소 > 문화유적"
+    },
+    {
+      "t": "09:42",
+      "sec": 582,
+      "name": "김화읍 민통선 초소 (검문소)",
+      "area": "김화읍",
+      "q": [
+        "김화읍",
+        "학사리 검문소"
+      ],
+      "access": "restricted",
+      "confidence": 0.85,
+      "note": "내비 오안내로 부대 민통선 초소 앞 진입 및 막힌 도로 유턴",
+      "comment": "내비게이션 안내를 따르다 군 초소 앞으로 잘못 진입",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2453167769948,
+      "lng": 127.369121450398,
+      "placeName": "DMZ 평화의 길 17코스",
+      "address": "강원특별자치도 철원군 김화읍 청양리 1449-2",
+      "placeUrl": "http://place.map.kakao.com/907052640",
+      "kakaoCategory": "여행 > 관광,명소 > 도보여행 > DMZ평화의길"
+    },
+    {
+      "t": "10:48",
+      "sec": 648,
+      "name": "CU 철원문혜리점",
+      "area": "갈말읍",
+      "q": [
+        "CU 철원문혜리점",
+        "문혜리마을점 CU"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "자막 '1시 17분 철원군 갈말읍', 태봉로 도로 표지판, CU 및 이마트24가 켜진 문혜마을",
+      "comment": "사막의 오아시스처럼 불빛이 반가웠던 중심 마을",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.1850693119279,
+      "lng": 127.320774539152,
+      "placeName": "CU 문혜마을점",
+      "address": "강원특별자치도 철원군 갈말읍 두루미로 98-1",
+      "placeUrl": "http://place.map.kakao.com/422330671",
+      "kakaoCategory": "가정,생활 > 편의점 > CU"
+    },
+    {
+      "t": "11:25",
+      "sec": 685,
+      "name": "CU 철원와수점",
+      "area": "서면",
+      "q": [
+        "CU 철원와수점",
+        "와수시장",
+        "와수베가스"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "자막 '1시 43분 철원군 서면', 와수시장 아치 간판, 와수로 표지판, CU 편의점 방문 대화",
+      "comment": "새벽에도 불야성을 이루는 전방의 라스베가스",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.23935344165918,
+      "lng": 127.43932807060483,
+      "placeName": "와수시장",
+      "address": "강원특별자치도 철원군 서면 와수리 1172-25",
+      "placeUrl": "http://place.map.kakao.com/8015961",
+      "kakaoCategory": "가정,생활 > 시장"
+    },
+    {
+      "t": "14:02",
+      "sec": 842,
+      "name": "수피령",
+      "area": "서면",
+      "q": [
+        "수피령",
+        "수피령 고개"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "표지판 '여기는 수피령 정상입니다 해발 780m', 굽이진 도로 주행 및 고라니 출몰",
+      "comment": "칠흑 같은 어둠과 잦은 야생동물 출몰로 극도로 위험",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.1994254032637,
+      "lng": 127.519764057687,
+      "placeName": "수피령",
+      "address": "강원특별자치도 화천군 상서면 다목리",
+      "placeUrl": "http://place.map.kakao.com/10547010",
+      "kakaoCategory": "부동산 > 지명"
+    },
+    {
+      "t": "14:52",
+      "sec": 892,
+      "name": "GS25 화천사창점",
       "area": "사내면",
       "q": [
-        "사창리"
+        "GS25 화천사창",
+        "사창리 GS25"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.9,
+      "note": "자막 '2시 20분 화천군 상서면/사내면', 사창리 마을 통과 및 GS25 영업 마감 확인",
+      "comment": "극도로 피로한 상태로 도착했으나 문을 닫아 아쉬움",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
-      "lat": 38.0632096318202,
-      "lng": 127.526160116785,
-      "placeName": "사창천",
-      "address": "강원특별자치도 화천군 사내면 사창리",
-      "placeUrl": "http://place.map.kakao.com/18410548"
+      "lat": 38.0712317377363,
+      "lng": 127.521216911861,
+      "placeName": "GS25 사내제일점",
+      "address": "강원특별자치도 화천군 사내면 사내로 35",
+      "placeUrl": "http://place.map.kakao.com/12293560",
+      "kakaoCategory": "가정,생활 > 편의점 > GS25"
     },
     {
-      "t": "17:22",
-      "sec": 1042,
-      "name": "양구",
-      "area": "양구군",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
+      "t": "15:18",
+      "sec": 918,
+      "name": "산양리 (화천)",
+      "area": "상서면",
+      "q": [
+        "산양리",
+        "상서면 산양리"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "자막 '지난번에 방문했던 산양리라는 마을', PEACE 조형물 앞 휴식",
+      "comment": "예쁜 야간 조명 아래에서 차를 세우고 잠깐 휴식",
+      "category": "spot",
+      "precision": "place",
       "status": "auto",
-      "lat": 38.1100012808234,
-      "lng": 127.989950629015,
-      "address": "강원특별자치도 양구군",
-      "areaLevel": true
+      "lat": 38.210882212469016,
+      "lng": 127.66424709131425,
+      "placeName": "칠성전망대안내소",
+      "address": "강원특별자치도 화천군 상서면 주파령로 4",
+      "placeUrl": "http://place.map.kakao.com/1325033110",
+      "kakaoCategory": "여행 > 관광,명소 > 관광안내소"
     },
     {
-      "t": "18:28",
-      "sec": 1108,
-      "name": "인제",
-      "area": "인제군",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
+      "t": "16:56",
+      "sec": 1016,
+      "name": "화천읍 회전교차로",
+      "area": "화천읍",
+      "q": [
+        "화천군청",
+        "화천시외버스터미널"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화천 읍내 진입, CU 편의점 방문 후 탑 모양의 화려한 회전교차로 조형물 통과",
+      "category": "drive",
+      "precision": "place",
       "status": "auto",
-      "lat": 38.0697061389168,
-      "lng": 128.170351448366,
-      "address": "강원특별자치도 인제군",
-      "areaLevel": true
+      "lat": 38.1061819512278,
+      "lng": 127.708150578834,
+      "placeName": "화천군청",
+      "address": "강원특별자치도 화천군 화천읍 화천새싹길 45",
+      "placeUrl": "http://place.map.kakao.com/8173592",
+      "kakaoCategory": "사회,공공기관 > 지방행정기관 > 군청"
     },
     {
-      "t": "20:01",
-      "sec": 1201,
+      "t": "18:04",
+      "sec": 1084,
+      "name": "양구읍내",
+      "area": "양구읍",
+      "q": [
+        "양구읍",
+        "양구시외버스터미널"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "자막 '4시 25분 양구군 양구읍', 당직일지 '양구군 양구읍', 세븐일레븐 미영업 확인 및 차박 휴식",
+      "comment": "편의점 불은 꺼져 있었고 차에서 일출 전까지 쪽잠",
+      "category": "stay",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.13061249799105,
+      "lng": 127.982760869518,
+      "placeName": "한반도섬",
+      "address": "강원특별자치도 양구군 양구읍 한반도섬길 76",
+      "placeUrl": "http://place.map.kakao.com/8599511",
+      "kakaoCategory": "여행 > 관광,명소 > 섬 > 섬(내륙)"
+    },
+    {
+      "t": "18:43",
+      "sec": 1123,
+      "name": "인제 44번 국도",
+      "area": "북면",
+      "q": [
+        "원통교차로",
+        "북면 원통리"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "자막 '인제군 북면', 일출과 산안개가 겹치는 경이로운 국도 풍경",
+      "comment": "최전방 중 가장 웅장하고 아름다운 대자연의 풍경",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.1239149908793,
+      "lng": 128.20475311968283,
+      "placeName": "원통오거리회전교차로",
+      "address": "강원특별자치도 인제군 북면 원통리 669-4",
+      "placeUrl": "http://place.map.kakao.com/23642091",
+      "kakaoCategory": "교통,수송 > 도로시설 > 교차로"
+    },
+    {
+      "t": "19:54",
+      "sec": 1194,
       "name": "진부령",
       "area": "간성읍",
       "q": [
-        "진부령"
+        "진부령",
+        "진부령고개"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "내레이션 '진부령 고개를 넘고', 굽이진 진부령 산길 주행 장면",
+      "comment": "피곤에 지친 상태에서 고성 바다로 향하는 험난한 고갯길",
+      "category": "drive",
       "precision": "place",
       "status": "auto",
       "lat": 38.2953382189066,
       "lng": 128.364447416743,
       "placeName": "진부령유원지",
       "address": "강원특별자치도 고성군 간성읍 진부리",
-      "placeUrl": "http://place.map.kakao.com/11156530"
+      "placeUrl": "http://place.map.kakao.com/11156530",
+      "kakaoCategory": "여행 > 관광,명소 > 유원지"
+    },
+    {
+      "t": "20:13",
+      "sec": 1213,
+      "name": "GS25 고성대진항점",
+      "area": "현내면",
+      "q": [
+        "GS25 고성대진항점",
+        "현내면 GS25"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "자막 '6시 56분 고성군 현내면', 현내면 편의점 도착해 7시 전 당직 완수",
+      "comment": "새벽 일찍 문을 열어 당직 완주를 맞이해 준 종착점",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.50171016419532,
+      "lng": 128.4261959847523,
+      "placeName": "GS25 고성대진항점",
+      "address": "강원특별자치도 고성군 현내면 대진항길 131",
+      "placeUrl": "http://place.map.kakao.com/518593402",
+      "kakaoCategory": "가정,생활 > 편의점 > GS25"
+    },
+    {
+      "t": "20:47",
+      "sec": 1247,
+      "name": "CU 송지호비치점",
+      "area": "죽왕면",
+      "q": [
+        "CU 송지호비치점",
+        "송지호해수욕장"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "간판 '#송지호비치마켓 CU', 송지호해수욕장 바닷가 앞 테라스에서 컵라면 시식",
+      "recommended": true,
+      "comment": "10시간 밤샘 드라이브 끝에 바다를 보며 먹는 꿀맛 라면",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.32978406146,
+      "lng": 128.527061621296,
+      "placeName": "CU 송지호비치점",
+      "address": "강원특별자치도 고성군 죽왕면 심층수길 67",
+      "placeUrl": "http://place.map.kakao.com/1521832479",
+      "kakaoCategory": "가정,생활 > 편의점 > CU"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-13T08:13:54.023Z",
+  "geoVersion": 2,
+  "chapters": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "title": "당직 근무 시작: 민통선 구역인 교동도에서 신분증 검사 후 출발."
+    },
+    {
+      "t": "01:40",
+      "sec": 100,
+      "title": "김포시 진입: 아직은 도시의 불빛이 남아 있는 구간."
+    },
+    {
+      "t": "02:50",
+      "sec": 170,
+      "title": "김포 최전방 편의점: 북한과 4km 떨어진 마을에서 뜻밖의 24시간 무인 편의점 발견."
+    },
+    {
+      "t": "04:27",
+      "sec": 267,
+      "title": "파주시 진입: 급격히 어두워지는 도로."
+    },
+    {
+      "t": "05:25",
+      "sec": 325,
+      "title": "임진각 인근 '핫플' 카페: 어둠 속에서 새벽 2시까지 영업하는 낭만적인 카페 발견."
+    },
+    {
+      "t": "07:42",
+      "sec": 462,
+      "title": "연천군 도신리: 적막을 뚫고 도착한 마을에서 24시간 영업 중인 편의점 확인."
+    },
+    {
+      "t": "09:16",
+      "sec": 556,
+      "title": "강원도 철원 진입: 실수로 부대 앞까지 가는 아찔한 상황 발생."
+    },
+    {
+      "t": "11:23",
+      "sec": 683,
+      "title": "와수리(와수베가스): 새벽 2시에도 불이 환하게 켜진 전방의 라스베가스 도착."
+    },
+    {
+      "t": "13:08",
+      "sec": 788,
+      "title": "마의 화천 구간: 고라니의 습격. 이번 여정 최대의 위기."
+    },
+    {
+      "t": "15:15",
+      "sec": 915,
+      "title": "사창리 마을: 텅 빈 거리와 적막한 새벽 공기."
+    },
+    {
+      "t": "17:22",
+      "sec": 1042,
+      "title": "양구군 경유: 험한 길을 피해 남쪽으로 우회."
+    },
+    {
+      "t": "18:28",
+      "sec": 1108,
+      "title": "인제군 일출: 날이 밝아오며 펼쳐지는 인제의 경이로운 산계와 대자연 감상."
+    },
+    {
+      "t": "20:01",
+      "sec": 1201,
+      "title": "최종 목적지 고성: 진부령 고개를 넘어 드디어 고성 바다 도착."
     },
     {
       "t": "20:50",
       "sec": 1250,
-      "name": "송지호 해수욕장",
-      "area": "죽왕면",
-      "q": [
-        "송지호해수욕장",
-        "송지호해변",
-        "송지호"
-      ],
-      "access": "unknown",
-      "precision": "place",
-      "status": "auto",
-      "lat": 38.330684523846,
-      "lng": 128.52791763044,
-      "placeName": "송지호해수욕장",
-      "address": "강원특별자치도 고성군 죽왕면 오호리 8",
-      "placeUrl": "http://place.map.kakao.com/7954247"
+      "title": "당직 종료: 송지호 해수욕장에서 아침 바다를 보며."
     }
   ],
-  "source": "curated",
-  "updatedAt": "2026-12-02T03:10:13.758Z",
-  "geoVersion": 2
+  "enrichedAt": "2026-12-13T08:10:09.469Z",
+  "enrichVersion": 2
 }

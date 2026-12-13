@@ -1,0 +1,171 @@
+{
+  "id": "QydGCcOcf9s",
+  "title": "누워서 가는 버스 vs 응가 가능한 기차",
+  "date": "2025-04-14",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/QydGCcOcf9s/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "01:21",
+      "sec": 81,
+      "name": "서울고속버스터미널 경부영동선",
+      "area": "서초구",
+      "q": [
+        "서울고속버스터미널 경부영동선",
+        "서울고속버스터미널"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면에 '고속버스터미널' 표지판 및 서울고속터미널 매표소, 승차홈 안내판 노출",
+      "comment": "리모델링되어 깔끔하고 잘 꾸며져 있음",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.506074154087,
+      "lng": 127.007118437426,
+      "placeName": "이마트24 고속터미널영동선1호점",
+      "address": "서울 서초구 신반포로 194",
+      "placeUrl": "http://place.map.kakao.com/237108985",
+      "kakaoCategory": "가정,생활 > 편의점 > 이마트24"
+    },
+    {
+      "t": "01:42",
+      "sec": 102,
+      "name": "스타벅스 서울고속터미널점",
+      "area": "서초구",
+      "q": [
+        "스타벅스 서울고속터미널점",
+        "스타벅스 서울고속버스터미널"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "터미널 내 스타벅스 매장에서 모닝 세트(더블 치킨 브레스트 체다 & 에그 샌드위치) 식사",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.50450195623793,
+      "lng": 127.00611059912345,
+      "placeName": "스타벅스 서울고속터미널점",
+      "address": "서울 서초구 신반포로 194",
+      "placeUrl": "http://place.map.kakao.com/1896551518",
+      "kakaoCategory": "음식점 > 카페 > 커피전문점 > 스타벅스"
+    },
+    {
+      "t": "06:12",
+      "sec": 372,
+      "name": "낙동강의성휴게소 영천방향",
+      "area": "의성군",
+      "q": [
+        "낙동강의성휴게소 영천방향",
+        "낙동강의성휴게소"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "휴게소 건물 간판 '낙동강의성휴게소' 및 호두과자, 핫도그 봉투에 상호 기재",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.3456894742881,
+      "lng": 128.295819400089,
+      "placeName": "엔제리너스 낙동강의성휴게소점",
+      "address": "경북 의성군 단밀면 도안로 757-67",
+      "placeUrl": "http://place.map.kakao.com/2013884741",
+      "kakaoCategory": "음식점 > 카페 > 커피전문점 > 엔제리너스"
+    },
+    {
+      "t": "07:33",
+      "sec": 453,
+      "name": "경주고속버스터미널",
+      "area": "경주시",
+      "q": [
+        "경주고속버스터미널"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면에 건물 간판 '경주고속버스터미널' 및 도착 자막",
+      "recommended": true,
+      "comment": "황리단길 도보 10분 거리로 접근성이 매우 좋음",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.83980000855561,
+      "lng": 129.2024687469408,
+      "placeName": "경주시외버스터미널",
+      "address": "경북 경주시 강변로 184",
+      "placeUrl": "http://place.map.kakao.com/18166701",
+      "kakaoCategory": "교통,수송 > 교통시설 > 고속,시외버스터미널"
+    },
+    {
+      "t": "08:30",
+      "sec": 510,
+      "name": "칠보락파리 (짐보관소)",
+      "area": "경주시",
+      "q": [
+        "경주 짐보관소 칠보락파리",
+        "경주고속버스터미널 짐보관소"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "경주고속터미널 인근 '짐보관소 칠보락파리 서비스요금' 간판 및 방문 장면 노출",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.8380834818015,
+      "lng": 129.209878490466,
+      "placeName": "황리단길 물품보관함",
+      "address": "경북 경주시 포석로 1088",
+      "placeUrl": "http://place.map.kakao.com/1396811208",
+      "kakaoCategory": "서비스,산업 > 보관,저장 > 물품보관소 > 무인보관함"
+    },
+    {
+      "t": "09:21",
+      "sec": 561,
+      "name": "경주역",
+      "area": "경주시",
+      "q": [
+        "경주역 KTX",
+        "경주역"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "경주역 역명판 및 역사 외관 노출, KTX 특실 탑승",
+      "comment": "외진 곳에 위치하여 시내와 거리가 다소 있음",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.798377252282435,
+      "lng": 129.1389994195668,
+      "placeName": "경주역",
+      "address": "경북 경주시 건천읍 경주역로 80",
+      "placeUrl": "http://place.map.kakao.com/12650630",
+      "kakaoCategory": "교통,수송 > 기차,철도 > 기차역 > KTX정차역"
+    },
+    {
+      "t": "12:17",
+      "sec": 737,
+      "name": "서울역",
+      "area": "용산구",
+      "q": [
+        "서울역"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보에 '서울역'과 정확히 일치하는 항목이 없으므로 선택할 수 없음",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.55332892758497,
+      "lng": 126.96974961781686,
+      "placeName": "서울역 공항철도",
+      "address": "서울 용산구 청파로 378",
+      "placeUrl": "http://place.map.kakao.com/21161051",
+      "kakaoCategory": "교통,수송 > 지하철,전철 > 공항철도",
+      "aiChecked": "2026-12-13T08:11:40.740Z"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-13T08:11:40.740Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

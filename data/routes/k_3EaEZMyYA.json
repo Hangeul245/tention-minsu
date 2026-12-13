@@ -1,0 +1,189 @@
+{
+  "id": "k_3EaEZMyYA",
+  "title": "100시간 동안 집 없이 살아보면 생기는 일.",
+  "date": "2025-05-03",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/k_3EaEZMyYA/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "01:11",
+      "sec": 71,
+      "name": "아마꾸루 안뜰",
+      "area": "가평군",
+      "q": [
+        "아마꾸루 안뜰",
+        "아마꾸루"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보가 없으며, 해당 이름과 정확히 일치하는 장소를 확인할 수 없어 후보를 선택할 수 없습니다.",
+      "comment": "고소한 들기름 막국수가 별미였던 애견동반 식당",
+      "category": "food",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.8314413100686,
+      "lng": 127.509570182184,
+      "address": "경기 가평군",
+      "aiChecked": "2026-12-13T08:11:44.791Z"
+    },
+    {
+      "t": "02:04",
+      "sec": 124,
+      "name": "모모커피 앞 강변",
+      "area": "가평군",
+      "q": [
+        "모모커피",
+        "모모카페"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "자막 '가평군 청평면에 있는 강가', '모모커피 옆 유원지', 텐트 치고 1박 숙박",
+      "comment": "강변 풍경은 좋으나 텐트 캠핑은 체력 소모가 큼",
+      "category": "stay",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7491150832409,
+      "lng": 127.42123635476,
+      "placeName": "모모커피 청평점",
+      "address": "경기 가평군 청평면 청군로 69",
+      "placeUrl": "http://place.map.kakao.com/27584092",
+      "kakaoCategory": "음식점 > 카페"
+    },
+    {
+      "t": "08:48",
+      "sec": 528,
+      "name": "카페 아우팅",
+      "area": "가평군",
+      "q": [
+        "카페 아우팅",
+        "아우팅"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 영상에 등장하는 장소는 'cafe out!ng(카페 아우팅)'이지만 제시된 후보 목록에는 해당 카페가 없습니다.",
+      "comment": "편안한 소파와 잔디마당이 있는 애견동반 카페",
+      "category": "food",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.8314413100686,
+      "lng": 127.509570182184,
+      "address": "경기 가평군",
+      "aiChecked": "2026-12-13T08:11:58.795Z"
+    },
+    {
+      "t": "14:28",
+      "sec": 868,
+      "name": "백암천사우나",
+      "area": "가평군",
+      "q": [
+        "백암천사우나",
+        "백암천"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면에 붉은 외벽의 '백암천 24시 남/여 사우나' 간판 등장",
+      "comment": "우천 철수 후 급하게 들러 씻고 나온 목욕탕",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7313169072708,
+      "lng": 127.408593612669,
+      "placeName": "백암천",
+      "address": "경기 가평군 청평면 경춘로 699",
+      "placeUrl": "http://place.map.kakao.com/8106167",
+      "kakaoCategory": "가정,생활 > 목욕탕,사우나 > 찜질방"
+    },
+    {
+      "t": "14:55",
+      "sec": 895,
+      "name": "주루아스커피",
+      "area": "가평군",
+      "q": [
+        "주루아스커피",
+        "주루아스"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보가 없으며, 영상 속 '주루아스커피'와 정확히 일치하는 후보를 찾을 수 없습니다.",
+      "comment": "강아지 전용 포토존이 잘 꾸며진 대형 카페",
+      "category": "food",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.8314413100686,
+      "lng": 127.509570182184,
+      "address": "경기 가평군",
+      "aiChecked": "2026-12-13T08:12:02.299Z"
+    },
+    {
+      "t": "15:18",
+      "sec": 918,
+      "name": "양화한강공원",
+      "area": "영등포구",
+      "q": [
+        "양화한강공원",
+        "양화한강공원 주차장"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '서울의 양화 한강공원에서 특별한 숙박', 전기차 차박 1박",
+      "comment": "전기차 전력 덕분에 편안하게 보낸 한강 차박",
+      "category": "stay",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5378083426973,
+      "lng": 126.90293825104,
+      "placeName": "양화한강공원",
+      "address": "서울 영등포구 노들로 221",
+      "placeUrl": "http://place.map.kakao.com/8143124",
+      "kakaoCategory": "여행 > 공원"
+    },
+    {
+      "t": "18:18",
+      "sec": 1098,
+      "name": "여의도한강공원",
+      "area": "영등포구",
+      "q": [
+        "여의도한강공원"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '여의도 한강공원으로 향했습니다', 유모차 반려견 산책",
+      "comment": "차량 반납 전 반려견과 함께한 여유로운 한강 산책",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.52638860108943,
+      "lng": 126.93512931714196,
+      "placeName": "여의도한강공원",
+      "address": "서울 영등포구 여의도동 85",
+      "placeUrl": "http://place.map.kakao.com/10952963",
+      "kakaoCategory": "여행 > 공원 > 도시근린공원"
+    },
+    {
+      "t": "20:06",
+      "sec": 1206,
+      "name": "실미유원지",
+      "area": "중구",
+      "q": [
+        "실미유원지",
+        "실미도유원지"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보에 실미유원지와 정확히 일치하는 위치가 없으므로 -1을 선택함",
+      "comment": "바다 바로 앞에서 편의시설을 갖춘 유료 차박지",
+      "category": "stay",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.5638077703599,
+      "lng": 126.997555182292,
+      "address": "서울 중구",
+      "aiChecked": "2026-12-13T08:12:04.523Z"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-13T08:12:04.523Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

@@ -9,161 +9,465 @@
   "thumbnail": "https://i.ytimg.com/vi/y_l3wjdYa7o/hqdefault.jpg",
   "stops": [
     {
-      "t": "00:44",
-      "sec": 44,
-      "name": "연천 최전방 치킨집",
+      "t": "00:53",
+      "sec": 53,
+      "name": "치킨마루 신탄리역점",
       "area": "연천군",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
+      "q": [
+        "치킨마루 신탄리역점"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면에 '치킨마루 신탄리역점' 간판과 정보가 노출됨",
+      "category": "drive",
+      "precision": "place",
       "status": "auto",
-      "lat": 38.0965222523366,
-      "lng": 127.075355784687,
-      "address": "경기 연천군",
-      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보가 없으며, 정확히 일치하는 위치를 확인할 수 없어 -1을 선택했습니다.",
-      "aiChecked": "2026-12-02T03:10:49.428Z"
+      "lat": 38.2134904676645,
+      "lng": 127.138577098199,
+      "placeName": "치킨마루 신탄리역점",
+      "address": "경기 연천군 신서면 연신로 1609",
+      "placeUrl": "http://place.map.kakao.com/1015118257",
+      "kakaoCategory": "음식점 > 치킨 > 치킨마루"
     },
     {
-      "t": "01:53",
-      "sec": 113,
-      "name": "철원 대마리",
+      "t": "01:27",
+      "sec": 87,
+      "name": "신탄리역",
+      "area": "신서면",
+      "q": [
+        "신탄리역"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "신탄리역 건물 외부 및 내부를 직접 둘러보는 장면",
+      "comment": "관리가 잘 안 되고 관광지 역할도 못 하는 느낌",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2128538558394,
+      "lng": 127.139066881642,
+      "placeName": "신탄리역",
+      "address": "경기 연천군 신서면 고대산길 4",
+      "placeUrl": "http://place.map.kakao.com/1797854745",
+      "kakaoCategory": "교통,수송 > 기차,철도 > 기차역"
+    },
+    {
+      "t": "01:55",
+      "sec": 115,
+      "name": "대마리",
       "area": "철원읍",
       "q": [
-        "대마리"
+        "대마리",
+        "묘장초등학교"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.95,
+      "note": "자막과 지도에 '대마리' 및 '묘장초등학교' 통과 장면",
+      "category": "drive",
       "precision": "place",
       "status": "auto",
       "lat": 38.2574304452421,
       "lng": 127.166430987934,
       "placeName": "백마고지역",
       "address": "강원특별자치도 철원군 철원읍 평화로 3591",
-      "placeUrl": "http://place.map.kakao.com/18502294"
+      "placeUrl": "http://place.map.kakao.com/18502294",
+      "kakaoCategory": "교통,수송 > 기차,철도 > 기차역"
+    },
+    {
+      "t": "02:35",
+      "sec": 155,
+      "name": "철원 노동당사 및 철원역사문화공원",
+      "area": "철원읍",
+      "q": [
+        "철원 노동당사",
+        "철원역사문화공원"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면에 노동당사와 철원역사문화공원 표지판이 등장",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2551980729538,
+      "lng": 127.20199421834894,
+      "placeName": "노동당사",
+      "address": "강원특별자치도 철원군 철원읍 금강산로 265",
+      "placeUrl": "http://place.map.kakao.com/8230318",
+      "kakaoCategory": "여행 > 관광,명소 > 문화유적"
     },
     {
       "t": "03:07",
       "sec": 187,
-      "name": "철원 고석정",
+      "name": "카페 보이드 (CAFE VOID)",
       "area": "동송읍",
       "q": [
-        "고석정"
+        "카페보이드",
+        "철원 카페보이드",
+        "CAFE VOID"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "화면에 건물 간판 'CAFE VOID', 고석정 꽃밭 인근 대형 카페",
+      "recommended": true,
+      "comment": "산림뷰와 내부 정원 느낌이 멋지고 신상인 예쁜 카페",
+      "category": "food",
       "precision": "place",
       "status": "auto",
-      "lat": 38.185262491597896,
-      "lng": 127.28795429038924,
-      "placeName": "고석정",
-      "address": "강원특별자치도 철원군 동송읍 장흥리 725-13",
-      "placeUrl": "http://place.map.kakao.com/8176583"
+      "lat": 38.1894174237665,
+      "lng": 127.296643536492,
+      "placeName": "카페보이드",
+      "address": "강원특별자치도 철원군 동송읍 태봉로 1772",
+      "placeUrl": "http://place.map.kakao.com/1925209682",
+      "kakaoCategory": "음식점 > 카페 > 커피전문점"
     },
     {
-      "t": "04:14",
-      "sec": 254,
-      "name": "철원 김화읍",
-      "area": "철원군",
+      "t": "05:15",
+      "sec": 315,
+      "name": "처갓집양념치킨 김화점",
+      "area": "김화읍",
       "q": [
-        "김화읍"
+        "처갓집양념치킨 김화점"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "화면에 '처갓집양념치킨 김화점' 간판 노출",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
-      "lat": 38.2453167769948,
-      "lng": 127.369121450398,
-      "placeName": "DMZ 평화의 길 17코스",
-      "address": "강원특별자치도 철원군 김화읍 청양리 1449-2",
-      "placeUrl": "http://place.map.kakao.com/907052640"
+      "lat": 38.2476478204596,
+      "lng": 127.419907335851,
+      "placeName": "처갓집양념치킨 김화점",
+      "address": "강원특별자치도 철원군 김화읍 김화로 626",
+      "placeUrl": "http://place.map.kakao.com/1256940084",
+      "kakaoCategory": "음식점 > 치킨 > 처갓집양념치킨"
     },
     {
-      "t": "07:33",
-      "sec": 453,
-      "name": "철원 와수리",
-      "area": "서면 철원",
+      "t": "06:40",
+      "sec": 400,
+      "name": "철원 DMZ평화생태공원 방문자센터",
+      "area": "김화읍",
       "q": [
-        "와수리"
+        "DMZ평화생태공원",
+        "철원DMZ평화생태공원 방문자센터"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "방문자센터 건물 진입 및 안내원과 코스 상담",
+      "comment": "탐방 코스를 안내받고 나중에 다시 오기로 함",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.281017343209406,
+      "lng": 127.45123546323975,
+      "placeName": "철원DMZ생태평화공원",
+      "address": "강원특별자치도 철원군 김화읍 생창길 479",
+      "placeUrl": "http://place.map.kakao.com/1389012423",
+      "kakaoCategory": "여행 > 공원"
+    },
+    {
+      "t": "07:19",
+      "sec": 439,
+      "name": "와수리",
+      "area": "서면",
+      "q": [
+        "와수리",
+        "와수시외버스터미널"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "와수리 거리 통과, '와수베가스' 언급",
+      "comment": "군인들이 많고 대형 프랜차이즈가 즐비한 번화한 거리",
+      "category": "drive",
       "precision": "place",
       "status": "auto",
       "lat": 38.2318312973081,
       "lng": 127.43099553104,
       "placeName": "와수천",
       "address": "강원특별자치도 철원군 서면 와수리 1961",
-      "placeUrl": "http://place.map.kakao.com/504134404"
+      "placeUrl": "http://place.map.kakao.com/504134404",
+      "kakaoCategory": "여행 > 관광,명소 > 하천"
     },
     {
-      "t": "09:22",
-      "sec": 562,
-      "name": "화천 상서면",
-      "area": "화천군",
+      "t": "08:09",
+      "sec": 489,
+      "name": "마현검문소",
+      "area": "근남면",
       "q": [
-        "상서면",
-        "산양리"
+        "마현검문소"
       ],
-      "access": "unknown",
+      "access": "restricted",
+      "confidence": 0.9,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보에 마현검문소와 정확히 일치하는 위치가 없으므로 선택할 수 없습니다.",
+      "comment": "신분증 확인 후 통과 가능한 삼엄한 민통선 검문소",
+      "category": "drive",
+      "precision": "area",
+      "status": "auto",
+      "lat": 38.2370898929596,
+      "lng": 127.471054178082,
+      "address": "강원특별자치도 철원군 근남면",
+      "aiChecked": "2026-12-13T08:13:57.104Z"
+    },
+    {
+      "t": "09:45",
+      "sec": 585,
+      "name": "상서면 산양리",
+      "area": "상서면",
+      "q": [
+        "산양리",
+        "상서면사무소"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "상서면 산양리 거리 풍경, 베리원치킨 임실치즈피자 산양점 확인",
+      "comment": "가로수와 정비된 거리가 그림처럼 예쁜 최전방 마을",
+      "category": "drive",
       "precision": "place",
       "status": "auto",
-      "lat": 38.1334503159608,
-      "lng": 127.676181165252,
-      "placeName": "DMZ 평화의 길 21코스",
-      "address": "강원특별자치도 화천군 상서면 신대리 840",
-      "placeUrl": "http://place.map.kakao.com/1113227895"
+      "lat": 38.210882212469016,
+      "lng": 127.66424709131425,
+      "placeName": "칠성전망대안내소",
+      "address": "강원특별자치도 화천군 상서면 주파령로 4",
+      "placeUrl": "http://place.map.kakao.com/1325033110",
+      "kakaoCategory": "여행 > 관광,명소 > 관광안내소"
+    },
+    {
+      "t": "11:07",
+      "sec": 667,
+      "name": "풍산리마을회관 (풍산1리 경로당)",
+      "area": "화천읍",
+      "q": [
+        "풍산1리마을회관",
+        "화천 풍산리 경로당"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "경로당 정자에서 피자 배달 수령 및 시식",
+      "comment": "치킨·피자 배달을 직접 받아 정자에서 맛있게 시식",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.1255073616348,
+      "lng": 127.752867447725,
+      "placeName": "풍산1리홈사리경로당",
+      "address": "강원특별자치도 화천군 화천읍 풍산리 1216-1",
+      "placeUrl": "http://place.map.kakao.com/1602820761",
+      "kakaoCategory": "가정,생활 > 친목 > 노인정,노인회"
+    },
+    {
+      "t": "13:58",
+      "sec": 838,
+      "name": "안동철교",
+      "area": "화천읍",
+      "q": [
+        "안동철교"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막에 '안동철교 : 평화의댐 건설을 위해 만들어진 군사용 철교' 명시 및 통과",
+      "comment": "민통선 북상으로 일반인도 통행 가능해진 군사용 철교",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2440713050887,
+      "lng": 127.81508310453,
+      "placeName": "안동철교",
+      "address": "강원특별자치도 화천군 화천읍 풍산리 1874",
+      "placeUrl": "http://place.map.kakao.com/1318387716",
+      "kakaoCategory": "교통,수송 > 도로시설 > 교량,다리"
     },
     {
       "t": "14:41",
       "sec": 881,
       "name": "평화의 댐",
-      "area": "화천군",
+      "area": "화천읍",
       "q": [
-        "평화의댐",
-        "평화의 댐"
+        "평화의댐"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "'평화의 댐' 표지석 및 댐 조망대 방문",
+      "recommended": true,
+      "comment": "대자연의 웅장함을 느끼기 좋은 북쪽 탐험 1순위 추천지",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 38.206523102919384,
       "lng": 127.85011321957376,
       "placeName": "평화의댐 오토캠핑장",
       "address": "강원특별자치도 화천군 화천읍 비수구미길 145-145",
-      "placeUrl": "http://place.map.kakao.com/12611296"
+      "placeUrl": "http://place.map.kakao.com/12611296",
+      "kakaoCategory": "여행 > 숙박 > 야영,캠핑장 > 오토캠핑장"
+    },
+    {
+      "t": "16:58",
+      "sec": 1018,
+      "name": "또래오래 해안점",
+      "area": "해안면",
+      "q": [
+        "또래오래 해안점"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면에 '또래오래 해안점' 간판 노출 및 치킨 포장 주문",
+      "comment": "북한과 약 5km 떨어진 대한민국 최전방 치킨집",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2887659147091,
+      "lng": 128.139872569855,
+      "placeName": "또래오래 해안점",
+      "address": "강원특별자치도 양구군 해안면 펀치볼로 1351",
+      "placeUrl": "http://place.map.kakao.com/1690283894",
+      "kakaoCategory": "음식점 > 치킨 > 또래오래"
+    },
+    {
+      "t": "17:56",
+      "sec": 1076,
+      "name": "오유리 쉼터 정자",
+      "area": "해안면",
+      "q": [
+        "해안면 오유리"
+      ],
+      "access": "open",
+      "confidence": 0.85,
+      "note": "배달 불가 확인했던 오유리 쉼터 정자에서 포장 치킨 시식",
+      "comment": "최전방에서 낭만을 즐기며 먹는 양 많은 후라이드 치킨",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.269930988284,
+      "lng": 128.121652856691,
+      "placeName": "해안야생화공원",
+      "address": "강원특별자치도 양구군 해안면 펀치볼로 1085",
+      "placeUrl": "http://place.map.kakao.com/92514913",
+      "kakaoCategory": "여행 > 관광,명소 > 테마파크"
+    },
+    {
+      "t": "18:46",
+      "sec": 1126,
+      "name": "양구통일관 (양구전쟁기념관)",
+      "area": "해안면",
+      "q": [
+        "양구통일관",
+        "양구전쟁기념관"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "양구통일관, 을지전망대·제4땅굴 매표소, 양구전쟁기념관 조형물 노출",
+      "comment": "을지전망대 매표소가 있는 곳으로 마음이 편안해짐",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.2899069650787,
+      "lng": 128.145638528059,
+      "placeName": "양구통일관",
+      "address": "강원특별자치도 양구군 해안면 해안서화로 35",
+      "placeUrl": "http://place.map.kakao.com/10588483",
+      "kakaoCategory": "문화,예술 > 문화시설 > 전시관"
+    },
+    {
+      "t": "19:25",
+      "sec": 1165,
+      "name": "양구읍 상가거리",
+      "area": "양구읍",
+      "q": [
+        "양구시외버스터미널"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "양구읍내 파리바게뜨, 컴포즈커피, 현대자동차 대리점 등 번화가 산책",
+      "comment": "군인들과 활기찬 상권이 살아있는 생기 도는 번화가",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.1077068360634,
+      "lng": 127.9894043092,
+      "placeName": "양구시외버스터미널",
+      "address": "강원특별자치도 양구군 양구읍 중심로 196",
+      "placeUrl": "http://place.map.kakao.com/18166606",
+      "kakaoCategory": "교통,수송 > 교통시설 > 고속,시외버스터미널"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-13T08:13:57.104Z",
+  "geoVersion": 2,
+  "chapters": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "title": "최전방 치킨트립 시작"
+    },
+    {
+      "t": "00:44",
+      "sec": 44,
+      "title": "연천군 최전방 치킨집(치킨마루) 발견 및 배달 가능 여부 확인"
+    },
+    {
+      "t": "01:53",
+      "sec": 113,
+      "title": "강원도 철원군 대마리 통과 (최북단 마을)"
+    },
+    {
+      "t": "03:07",
+      "sec": 187,
+      "title": "철원 고석정 인근 신상 카페 방문"
+    },
+    {
+      "t": "04:14",
+      "sec": 254,
+      "title": "철원군 김화읍 도착 및 최전방 치킨집 확인"
+    },
+    {
+      "t": "07:33",
+      "sec": 453,
+      "title": "철원 와수리(와수베가스) 풍경"
+    },
+    {
+      "t": "08:09",
+      "sec": 489,
+      "title": "화천군 진입 및 민통선 검문소 통과"
+    },
+    {
+      "t": "09:22",
+      "sec": 562,
+      "title": "화천군 상서면(최전방 라스베가스) 도착"
+    },
+    {
+      "t": "11:05",
+      "sec": 665,
+      "title": "화천 경로당 앞에서 피자 배달 시켜보기 (직접 수령)"
+    },
+    {
+      "t": "12:24",
+      "sec": 744,
+      "title": "화천읍에서 양구군으로 이어지는 드라이브 코스"
+    },
+    {
+      "t": "12:56",
+      "sec": 776,
+      "title": "평화의 댐 가는 길 및 업데이트된 신규 도로 안내"
+    },
+    {
+      "t": "14:41",
+      "sec": 881,
+      "title": "평화의 댐"
     },
     {
       "t": "16:17",
       "sec": 977,
-      "name": "양구 해안면 (펀치볼)",
-      "area": "양구군",
-      "q": [
-        "해안면",
-        "펀치볼"
-      ],
-      "access": "unknown",
-      "precision": "place",
-      "status": "auto",
-      "lat": 38.2882746790787,
-      "lng": 128.143418369818,
-      "placeName": "펀치볼",
-      "address": "강원특별자치도 양구군 해안면 후리",
-      "placeUrl": "http://place.map.kakao.com/8113079"
+      "title": "양구군 해안면(펀치볼) 도착"
+    },
+    {
+      "t": "18:10",
+      "sec": 1090,
+      "title": "양구 최전방 치킨 시식 및 소감"
     },
     {
       "t": "19:21",
       "sec": 1161,
-      "name": "양구읍",
-      "area": "양구군",
-      "q": [
-        "양구읍"
-      ],
-      "access": "unknown",
-      "precision": "place",
-      "status": "auto",
-      "lat": 38.13061249799105,
-      "lng": 127.982760869518,
-      "placeName": "한반도섬",
-      "address": "강원특별자치도 양구군 양구읍 한반도섬길 76",
-      "placeUrl": "http://place.map.kakao.com/8599511"
+      "title": "양구읍내 풍경 및 여정 마무리"
     }
   ],
-  "source": "curated",
-  "updatedAt": "2026-12-02T03:10:49.428Z",
-  "geoVersion": 2
+  "enrichedAt": "2026-12-13T08:11:18.736Z",
+  "enrichVersion": 2
 }
