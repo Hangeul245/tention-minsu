@@ -9,238 +9,878 @@
   "thumbnail": "https://i.ytimg.com/vi/lqGR7uF6eqk/hqdefault.jpg",
   "stops": [
     {
-      "t": "00:36",
-      "sec": 36,
-      "name": "원주",
+      "t": "01:31",
+      "sec": 91,
+      "name": "행구수변공원",
       "area": "원주시",
-      "q": [],
-      "access": "unknown",
+      "q": [
+        "행구수변공원"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 지도 행구수변공원 주차장 및 행구동 1061-11 위치 공유",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.3430066940277,
+      "lng": 127.995704490971,
+      "placeName": "행구수변공원",
+      "address": "강원특별자치도 원주시 행구동 1026",
+      "placeUrl": "http://place.map.kakao.com/25626005",
+      "kakaoCategory": "여행 > 공원"
+    },
+    {
+      "t": "02:10",
+      "sec": 130,
+      "name": "추삼본가",
+      "area": "원주시",
+      "q": [
+        "추삼본가"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 간판 '추삼본가 추어탕&삼계탕'",
+      "comment": "먹고 싶던 추어탕으로 식사",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.342120257868,
+      "lng": 127.974699673797,
+      "placeName": "추삼본가",
+      "address": "강원특별자치도 원주시 동부순환로 297",
+      "placeUrl": "http://place.map.kakao.com/119548584",
+      "kakaoCategory": "음식점 > 한식 > 육류,고기"
+    },
+    {
+      "t": "03:22",
+      "sec": 202,
+      "name": "원주 수암리 교각 하부 (첫 번째 검거)",
+      "area": "원주시",
+      "q": [
+        "소초면 수암리 1632"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보가 없으며 영상에 표시된 '원주 수암리 교각 하부'와 일치하는 후보를 찾을 수 없습니다.",
+      "category": "spot",
       "precision": "area",
       "status": "auto",
       "lat": 37.3420475880601,
       "lng": 127.92009712318,
       "address": "강원특별자치도 원주시",
-      "areaLevel": true
+      "aiChecked": "2026-12-14T09:06:25.433Z"
+    },
+    {
+      "t": "05:03",
+      "sec": 303,
+      "name": "평창휴게소 강릉방향",
+      "area": "평창군",
+      "q": [
+        "평창휴게소 강릉방향"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 진입 이정표 '평창휴게소'",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.60536696557463,
+      "lng": 128.45294721682745,
+      "placeName": "평창휴게소 강릉방향",
+      "address": "강원특별자치도 평창군 용평면 경강로 2159-58",
+      "placeUrl": "http://place.map.kakao.com/24633842",
+      "kakaoCategory": "교통,수송 > 휴게소 > 고속도로휴게소"
     },
     {
       "t": "06:02",
       "sec": 362,
-      "name": "강릉 정동진",
-      "area": "강동면",
+      "name": "정동진 모래시계공원",
+      "area": "강릉시",
       "q": [
-        "정동진역",
-        "정동진"
+        "정동진 모래시계공원",
+        "정동진역"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 표지판 '모래시계공원', '정동진역 해변'",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
-      "lat": 37.691430132528666,
-      "lng": 129.03268957371495,
-      "placeName": "정동진역",
-      "address": "강원특별자치도 강릉시 강동면 정동역길 17",
-      "placeUrl": "http://place.map.kakao.com/1995540275"
+      "lat": 37.68710578138854,
+      "lng": 129.0379796598077,
+      "placeName": "모래시계공원",
+      "address": "강원특별자치도 강릉시 강동면 정동진리 7-1",
+      "placeUrl": "http://place.map.kakao.com/8061267",
+      "kakaoCategory": "여행 > 공원 > 도시근린공원"
     },
     {
-      "t": "08:14",
-      "sec": 494,
+      "t": "06:41",
+      "sec": 401,
+      "name": "금진해수욕장",
+      "area": "강릉시",
+      "q": [
+        "금진해수욕장"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '금진해수욕장입니다'",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.6389483501796,
+      "lng": 129.044258467783,
+      "placeName": "금진해변",
+      "address": "강원특별자치도 강릉시 옥계면 금진리",
+      "placeUrl": "http://place.map.kakao.com/8690787",
+      "kakaoCategory": "여행 > 관광,명소 > 해수욕장,해변"
+    },
+    {
+      "t": "07:30",
+      "sec": 450,
+      "name": "망상해수욕장",
+      "area": "동해시",
+      "q": [
+        "망상해수욕장"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "도로 표지판 '망상', 지도 '망상동 393-35'",
+      "comment": "고요한 바닷가 산책",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5933739406532,
+      "lng": 129.090473530107,
+      "placeName": "망상해변",
+      "address": "강원특별자치도 동해시 동해대로 6270-10",
+      "placeUrl": "http://place.map.kakao.com/11081458",
+      "kakaoCategory": "여행 > 관광,명소 > 해수욕장,해변"
+    },
+    {
+      "t": "08:33",
+      "sec": 513,
       "name": "삼척해수욕장",
       "area": "삼척시",
       "q": [
-        "삼척해수욕장",
-        "삼척해변"
+        "삼척해수욕장"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "지도 '삼척시 갈천동 17-1', 삼척해수욕장 산책로 조명",
+      "comment": "모래사장에 조명이 세련되게 비침",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 37.4679249803602,
       "lng": 129.169840592389,
       "placeName": "삼척해변",
       "address": "강원특별자치도 삼척시 갈천동 14-22",
-      "placeUrl": "http://place.map.kakao.com/7935331"
+      "placeUrl": "http://place.map.kakao.com/7935331",
+      "kakaoCategory": "여행 > 관광,명소 > 해수욕장,해변"
     },
     {
-      "t": "10:52",
-      "sec": 652,
-      "name": "울진",
-      "area": "울진군",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
-      "status": "auto",
-      "lat": 36.9930349161337,
-      "lng": 129.400547024062,
-      "address": "경북 울진군",
-      "areaLevel": true
-    },
-    {
-      "t": "10:52",
-      "sec": 652,
-      "name": "영양",
-      "area": "영양군",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
-      "status": "auto",
-      "lat": 36.6667028574184,
-      "lng": 129.112510246081,
-      "address": "경북 영양군",
-      "areaLevel": true
-    },
-    {
-      "t": "10:52",
-      "sec": 652,
-      "name": "청송",
-      "area": "청송군",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
-      "status": "auto",
-      "lat": 36.4362299589939,
-      "lng": 129.057070558406,
-      "address": "경북 청송군",
-      "areaLevel": true
-    },
-    {
-      "t": "12:28",
-      "sec": 748,
-      "name": "대구",
-      "area": "대구광역시",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
-      "status": "auto",
-      "lat": 35.8713802646199,
-      "lng": 128.601805491072,
-      "address": "대구",
-      "areaLevel": true
-    },
-    {
-      "t": "15:06",
-      "sec": 906,
-      "name": "부산시민공원",
-      "area": "부산진구",
+      "t": "08:52",
+      "sec": 532,
+      "name": "임원항 인근 숙소",
+      "area": "삼척시",
       "q": [
-        "부산시민공원"
+        "임원항",
+        "코오드모텔"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.9,
+      "note": "자막 '여기는 임원입니다', 화면 모텔 외관 'Kood Motel'",
+      "category": "stay",
       "precision": "place",
       "status": "auto",
-      "lat": 35.1683562959139,
-      "lng": 129.057403818219,
-      "placeName": "부산시민공원",
-      "address": "부산 부산진구 시민공원로 73",
-      "placeUrl": "http://place.map.kakao.com/11585715"
+      "lat": 37.2293230016059,
+      "lng": 129.346320865434,
+      "placeName": "임원항",
+      "address": "강원특별자치도 삼척시 원덕읍 임원리",
+      "placeUrl": "http://place.map.kakao.com/8539926",
+      "kakaoCategory": "교통,수송 > 교통시설 > 항구,포구"
     },
     {
-      "t": "22:29",
-      "sec": 1349,
-      "name": "광주 전남대",
-      "area": "북구 광주",
+      "t": "10:28",
+      "sec": 628,
+      "name": "나곡해수욕장",
+      "area": "울진군",
       "q": [
-        "전남대학교"
+        "나곡해수욕장"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "지도 '경북 울진군 북면 나곡리 87-2'",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.1269032472886,
+      "lng": 129.371316241214,
+      "placeName": "나곡해수욕장",
+      "address": "경북 울진군 북면 나실길 24",
+      "placeUrl": "http://place.map.kakao.com/20335779",
+      "kakaoCategory": "여행 > 관광,명소 > 해수욕장,해변"
+    },
+    {
+      "t": "11:03",
+      "sec": 663,
+      "name": "금강송 스마트복합쉼터",
+      "area": "울진군",
+      "q": [
+        "금강송 스마트복합쉼터"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '금강송 쉼터', 지도 '울진군 금강송면 쌍전리 338-1'",
+      "comment": "소울푸드 제육볶음 식사",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.93215591951894,
+      "lng": 129.1739135490048,
+      "placeName": "금강송스마트복합쉼터",
+      "address": "경북 울진군 금강송면 금강송로 469",
+      "placeUrl": "http://place.map.kakao.com/1723691828",
+      "kakaoCategory": "교통,수송 > 휴게소"
+    },
+    {
+      "t": "11:38",
+      "sec": 698,
+      "name": "영양군청",
+      "area": "영양군",
+      "q": [
+        "영양군청"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 전경 '영양군청' 건물 및 화장실 방문",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.6667028574383,
+      "lng": 129.112510246094,
+      "placeName": "영양군청",
+      "address": "경북 영양군 영양읍 군청길 37",
+      "placeUrl": "http://place.map.kakao.com/8009382",
+      "kakaoCategory": "사회,공공기관 > 지방행정기관 > 군청"
+    },
+    {
+      "t": "12:02",
+      "sec": 722,
+      "name": "진보버스터미널 사거리",
+      "area": "청송군",
+      "q": [
+        "진보버스터미널"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "사과 조형물 교차로, 지도 '청송군 진보면 진안리 386-9'",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.52881857999297,
+      "lng": 129.0426977898421,
+      "placeName": "진보버스터미널",
+      "address": "경북 청송군 진보면 진보로 110-15",
+      "placeUrl": "http://place.map.kakao.com/15364424",
+      "kakaoCategory": "교통,수송 > 교통시설 > 고속,시외버스터미널"
+    },
+    {
+      "t": "12:54",
+      "sec": 774,
+      "name": "동대구역 복합환승센터",
+      "area": "대구광역시",
+      "q": [
+        "동대구역 복합환승센터"
+      ],
+      "access": "open",
+      "confidence": 0.85,
+      "note": "AI 검수: 후보 1은 이름이 정확히 '동대구역복합환승센터'와 일치하며, 해당 복합환승센터의 주차장으로 실제 위치와 가장 근접한다",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.8780915769547,
+      "lng": 128.629962986392,
+      "address": "대구 동구 동부로 149",
+      "placeName": "동대구역복합환승센터 주차장",
+      "placeUrl": "http://place.map.kakao.com/1553330656",
+      "kakaoCategory": "교통,수송 > 교통시설 > 주차장",
+      "aiChecked": "2026-12-14T09:06:28.824Z"
+    },
+    {
+      "t": "14:33",
+      "sec": 873,
+      "name": "이재모피자 서면점",
+      "area": "부산광역시",
+      "q": [
+        "이재모피자 서면"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "AI 검수: 후보 1은 ‘이재모피자 서면 중앙점(3호점)’으로 영상에 나온 서면점과 이름·지역이 일치한다",
+      "recommended": true,
+      "comment": "부산 오면 꼭 들르는 피자집 포장",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.15429348822007,
+      "lng": 129.05868668618552,
+      "address": "부산 부산진구 중앙대로691번길 5",
+      "placeName": "이재모피자 서면 중앙점(3호점)",
+      "placeUrl": "http://place.map.kakao.com/1927087976",
+      "kakaoCategory": "음식점 > 양식 > 피자",
+      "aiChecked": "2026-12-14T09:06:30.148Z"
+    },
+    {
+      "t": "15:38",
+      "sec": 938,
+      "name": "맥도생태공원",
+      "area": "부산광역시",
+      "q": [
+        "맥도생태공원"
+      ],
+      "access": "open",
+      "confidence": 0.92,
+      "note": "AI 검수: 영상에 표시된 이름과 정확히 일치하는 후보 0이 부산 강서구에 있는 맥도생태공원이다",
+      "comment": "구독자들과 만남과 휴전",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.152308462722125,
+      "lng": 128.9548991225167,
+      "address": "부산 강서구 공항로 500",
+      "placeName": "맥도생태공원",
+      "placeUrl": "http://place.map.kakao.com/25047466",
+      "kakaoCategory": "여행 > 공원 > 도시근린공원",
+      "aiChecked": "2026-12-14T09:06:31.389Z"
+    },
+    {
+      "t": "16:16",
+      "sec": 976,
+      "name": "호텔바다 드라이브인",
+      "area": "사천시",
+      "q": [
+        "호텔바다 사천"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면 간판 'Drive-in Hotel 바다', 자막 '사천시'",
+      "comment": "가성비 좋은 무인 드라이브인 숙소",
+      "category": "stay",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.94461857136292,
+      "lng": 128.0404484868524,
+      "placeName": "바다호텔",
+      "address": "경남 사천시 실안선창1길 52",
+      "placeUrl": "http://place.map.kakao.com/1342732912",
+      "kakaoCategory": "여행 > 숙박 > 호텔"
+    },
+    {
+      "t": "18:29",
+      "sec": 1109,
+      "name": "섬진강휴게소 순천방향",
+      "area": "광양시",
+      "q": [
+        "섬진강휴게소 순천방향"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 간판 '섬진강휴게소', 재첩국 식사",
+      "comment": "시원한 아침 재첩국 식사",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.985697346349916,
+      "lng": 127.76926236959136,
+      "placeName": "섬진강휴게소 순천방향",
+      "address": "전남광주통합특별시 광양시 진월면 신답길 24-14",
+      "placeUrl": "http://place.map.kakao.com/26973740",
+      "kakaoCategory": "교통,수송 > 휴게소 > 고속도로휴게소"
+    },
+    {
+      "t": "19:30",
+      "sec": 1170,
+      "name": "LF스퀘어 광양점",
+      "area": "광양시",
+      "q": [
+        "LF스퀘어 광양점"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "지도 '광양시 광양읍 덕례리 297-1 LF스퀘어광양점'",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.9631726636811,
+      "lng": 127.565873709773,
+      "placeName": "LF스퀘어 광양점",
+      "address": "전남광주통합특별시 광양시 광양읍 순광로 466",
+      "placeUrl": "http://place.map.kakao.com/1774059174",
+      "kakaoCategory": "가정,생활 > 상설할인매장"
+    },
+    {
+      "t": "21:06",
+      "sec": 1266,
+      "name": "주암휴게소 순천방향 (두 번째 검거)",
+      "area": "순천시",
+      "q": [
+        "주암휴게소 순천방향"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 간판 '주암휴게소', 화장실 앞 검거",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.0762098056011,
+      "lng": 127.264112495912,
+      "placeName": "주암휴게소 순천방향",
+      "address": "전남광주통합특별시 순천시 주암면 호남고속도로 23",
+      "placeUrl": "http://place.map.kakao.com/24063294",
+      "kakaoCategory": "교통,수송 > 휴게소 > 고속도로휴게소"
+    },
+    {
+      "t": "22:33",
+      "sec": 1353,
+      "name": "전남대학교 용봉캠퍼스",
+      "area": "광주광역시",
+      "q": [
+        "전남대학교 광주캠퍼스"
+      ],
+      "access": "open",
+      "confidence": 0.88,
+      "note": "AI 검수: 영상에 표시된 주소와 일치하는 전남대학교 광주캠퍼스(용봉캠퍼스)가 후보 0에 가장 정확히 매칭된다",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 35.17596181776418,
       "lng": 126.9085652963471,
-      "placeName": "전남대학교 광주캠퍼스",
       "address": "전남광주통합특별시 북구 용봉로 77",
-      "placeUrl": "http://place.map.kakao.com/9928123"
+      "placeName": "전남대학교 광주캠퍼스",
+      "placeUrl": "http://place.map.kakao.com/9928123",
+      "kakaoCategory": "교육,학문 > 학교 > 대학교",
+      "aiChecked": "2026-12-14T09:06:32.745Z"
     },
     {
-      "t": "22:29",
-      "sec": 1349,
-      "name": "장성",
+      "t": "23:10",
+      "sec": 1390,
+      "name": "광주드론공원",
+      "area": "광주광역시",
+      "q": [
+        "광주드론공원"
+      ],
+      "access": "open",
+      "confidence": 0.97,
+      "note": "AI 검수: 후보 0의 주소가 영상 자막과 지도에 제시된 '광주 북구 오룡동 1117'과 정확히 일치한다",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.2197530924327,
+      "lng": 126.858759776982,
+      "address": "전남광주통합특별시 북구 오룡동 1117",
+      "placeName": "드론공원",
+      "placeUrl": "http://place.map.kakao.com/1944169311",
+      "kakaoCategory": "여행 > 공원",
+      "aiChecked": "2026-12-14T09:06:33.923Z"
+    },
+    {
+      "t": "23:34",
+      "sec": 1414,
+      "name": "장성공영버스터미널",
       "area": "장성군",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
+      "q": [
+        "장성공영버스터미널"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 간판 '장성공영버스터미널', 20년 전 군생활 추억 장소",
+      "comment": "20여 년 만에 찾아온 군 생활 추억지",
+      "category": "spot",
+      "precision": "place",
       "status": "auto",
-      "lat": 35.3018576771346,
-      "lng": 126.784918877012,
-      "address": "전남광주통합특별시 장성군",
-      "areaLevel": true
+      "lat": 35.29680802275945,
+      "lng": 126.78069949295724,
+      "placeName": "장성공영버스터미널",
+      "address": "전남광주통합특별시 장성군 장성읍 영천로 125-7",
+      "placeUrl": "http://place.map.kakao.com/17682227",
+      "kakaoCategory": "교통,수송 > 교통시설 > 고속,시외버스터미널"
     },
     {
-      "t": "24:35",
-      "sec": 1475,
-      "name": "익산",
+      "t": "24:32",
+      "sec": 1472,
+      "name": "춘포역",
       "area": "익산시",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
+      "q": [
+        "춘포역"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "역명판 '춘포역 Chun Po', 옛 역사 전시관 관람",
+      "comment": "사진 찍으러 들러볼 만한 아기자기한 폐역",
+      "category": "spot",
+      "precision": "place",
       "status": "auto",
-      "lat": 35.9487207295638,
-      "lng": 126.95785508057,
-      "address": "전북특별자치도 익산시",
-      "areaLevel": true
+      "lat": 35.90379376469476,
+      "lng": 127.00481760494489,
+      "placeName": "춘포역 (폐역)",
+      "address": "전북특별자치도 익산시 춘포면 춘포1길 17-1",
+      "placeUrl": "http://place.map.kakao.com/8548894",
+      "kakaoCategory": "교통,수송 > 기차,철도 > 기차역 > 폐역"
     },
     {
-      "t": "27:31",
-      "sec": 1651,
-      "name": "군산",
-      "area": "군산시",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
+      "t": "25:01",
+      "sec": 1501,
+      "name": "왕궁저수지",
+      "area": "익산시",
+      "q": [
+        "왕궁저수지"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '왕궁지 저수지', 저수지 둘레 드라이브길",
+      "comment": "호숫가 드라이브 코스가 참 좋음",
+      "category": "drive",
+      "precision": "place",
       "status": "auto",
-      "lat": 35.9674665619211,
-      "lng": 126.736840487468,
-      "address": "전북특별자치도 군산시",
-      "areaLevel": true
+      "lat": 35.99927098577097,
+      "lng": 127.10123160147832,
+      "placeName": "왕궁저수지",
+      "address": "전북특별자치도 익산시 왕궁면 동용리 369",
+      "placeUrl": "http://place.map.kakao.com/8011690",
+      "kakaoCategory": "여행 > 관광,명소 > 저수지"
     },
     {
-      "t": "31:10",
-      "sec": 1870,
+      "t": "25:32",
+      "sec": 1532,
+      "name": "익산 왕궁리 유적",
+      "area": "익산시",
+      "q": [
+        "익산 왕궁리 유적"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "왕궁리 5층석탑 전경, 자막 '왕궁리 유적'",
+      "comment": "경주가 떠오르는 고즈넉한 석탑 정취",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.973845718866,
+      "lng": 127.054935250458,
+      "placeName": "왕궁리유적",
+      "address": "전북특별자치도 익산시 왕궁면 궁성로 666",
+      "placeUrl": "http://place.map.kakao.com/8468661",
+      "kakaoCategory": "여행 > 관광,명소 > 종교유적지"
+    },
+    {
+      "t": "26:18",
+      "sec": 1578,
+      "name": "전주월드컵경기장",
+      "area": "전주시",
+      "q": [
+        "전주월드컵경기장"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '2026.3.19 전주월드컵경기장' 구독자 단체사진",
+      "comment": "구독자들과 만남 진행",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.86814739484495,
+      "lng": 127.064497525143,
+      "placeName": "전주월드컵경기장",
+      "address": "전북특별자치도 전주시 덕진구 기린대로 1055",
+      "placeUrl": "http://place.map.kakao.com/8540309",
+      "kakaoCategory": "스포츠,레저 > 축구 > 축구장"
+    },
+    {
+      "t": "27:59",
+      "sec": 1679,
+      "name": "장항송림산림욕장 주차장",
+      "area": "서천군",
+      "q": [
+        "장항송림산림욕장"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "지도 '충남 서천군 장항읍 창선2리 332-9' 부근 대형 솔라패널 주차장",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.0184392994433,
+      "lng": 126.66556305887805,
+      "placeName": "장항 송림 자연휴양림",
+      "address": "충남 서천군 장항읍 장항산단로34번길 122-16",
+      "placeUrl": "http://place.map.kakao.com/14586050",
+      "kakaoCategory": "여행 > 관광,명소 > 자연휴양림"
+    },
+    {
+      "t": "28:57",
+      "sec": 1737,
+      "name": "부여종합운동장 입구 삼거리 (세 번째 검거)",
+      "area": "부여군",
+      "q": [
+        "부여종합운동장"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "지도 '충남 부여군 부여읍 가탑리 259', 부여 대왕교차로/종합운동장 진입로",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.2787926097415,
+      "lng": 126.864816513272,
+      "placeName": "부여종합운동장",
+      "address": "충남 부여군 규암면 호수로 82",
+      "placeUrl": "http://place.map.kakao.com/11586319",
+      "kakaoCategory": "스포츠,레저 > 스포츠시설 > 운동장 > 종합운동장"
+    },
+    {
+      "t": "31:17",
+      "sec": 1877,
       "name": "조치원역",
-      "area": "조치원읍",
+      "area": "세종특별자치시",
       "q": [
         "조치원역"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 전경 '조치원역', 자막 '조치원읍'",
+      "comment": "군 시절 환승하던 추억이 깃든 기차역",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 36.60107993189985,
       "lng": 127.29626722125276,
       "placeName": "조치원역",
       "address": "세종특별자치시 조치원읍 으뜸길 215",
-      "placeUrl": "http://place.map.kakao.com/8082473"
+      "placeUrl": "http://place.map.kakao.com/8082473",
+      "kakaoCategory": "교통,수송 > 기차,철도 > 기차역"
+    },
+    {
+      "t": "32:26",
+      "sec": 1946,
+      "name": "충주 중앙탑사적공원 (탄금호)",
+      "area": "충주시",
+      "q": [
+        "중앙탑사적공원",
+        "탄금호"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '탄금호입니다', 화면 중앙탑(탑평리 칠층석탑)",
+      "recommended": true,
+      "comment": "날씨 좋은 날 쉬어가기 최고였던 공원",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.01711679176299,
+      "lng": 127.86685914869933,
+      "placeName": "중앙탑사적공원",
+      "address": "충북 충주시 중앙탑면 탑정안길 6",
+      "placeUrl": "http://place.map.kakao.com/17697891",
+      "kakaoCategory": "여행 > 공원 > 도시근린공원"
+    },
+    {
+      "t": "34:06",
+      "sec": 2046,
+      "name": "대전 엑스포과학공원",
+      "area": "대전광역시",
+      "q": [
+        "엑스포과학공원"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "AI 검수: 후보 0은 이름이 정확히 '엑스포과학공원'으로 영상에 표시된 지점과 일치한다",
+      "comment": "충청권 구독자들과 만남",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.3771630932471,
+      "lng": 127.387083357596,
+      "address": "대전 유성구 대덕대로 480",
+      "placeName": "엑스포과학공원",
+      "placeUrl": "http://place.map.kakao.com/10660880",
+      "kakaoCategory": "여행 > 관광,명소 > 테마파크",
+      "aiChecked": "2026-12-14T09:06:35.344Z"
+    },
+    {
+      "t": "37:28",
+      "sec": 2248,
+      "name": "시청역 (네 번째 검거)",
+      "area": "서울특별시",
+      "q": [
+        "시청역 1호선"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "AI 검수: 후보 0은 영상에 언급된 지하철 1호선 시청역 개찰구 앞과 일치합니다",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.56534539636417,
+      "lng": 126.97719821079865,
+      "address": "서울 중구 세종대로 지하 101",
+      "placeName": "시청역 1호선",
+      "placeUrl": "http://place.map.kakao.com/21160570",
+      "kakaoCategory": "교통,수송 > 지하철,전철 > 수도권1호선",
+      "aiChecked": "2026-12-14T09:06:57.369Z"
+    },
+    {
+      "t": "38:48",
+      "sec": 2328,
+      "name": "여의도한강공원",
+      "area": "서울특별시",
+      "q": [
+        "여의도한강공원"
+      ],
+      "access": "open",
+      "confidence": 0.96,
+      "note": "AI 검수: 후보 0의 이름이 영상에 나온 '여의도한강공원'과 정확히 일치한다",
+      "comment": "100시간 전국일주 술래잡기 완주 마무리",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.52638860108943,
+      "lng": 126.93512931714196,
+      "address": "서울 영등포구 여의도동 85",
+      "placeName": "여의도한강공원",
+      "placeUrl": "http://place.map.kakao.com/10952963",
+      "kakaoCategory": "여행 > 공원 > 도시근린공원",
+      "aiChecked": "2026-12-14T09:06:59.129Z"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-14T09:06:59.130Z",
+  "geoVersion": 2,
+  "chapters": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "title": "현상금 100만 원! 100시간 도주 미션 및 세 가지 규칙 공개"
+    },
+    {
+      "t": "00:36",
+      "sec": 36,
+      "title": "첫째 날(강원도): 원주에서 버스 이동 전략으로 탐색전 시작"
+    },
+    {
+      "t": "01:31",
+      "sec": 91,
+      "title": "위치 공개 후 긴박한 실시간 추격전 전개"
+    },
+    {
+      "t": "02:22",
+      "sec": 142,
+      "title": "위기 발생! 식사 중 위치 파악 DM 도착 및 전국일주 종료 위기"
+    },
+    {
+      "t": "03:14",
+      "sec": 194,
+      "title": "첫 번째 검거"
+    },
+    {
+      "t": "04:02",
+      "sec": 242,
+      "title": "구독자 특별 미션: 본네트 광택 서비스 (불스원 크코플 활용)"
+    },
+    {
+      "t": "06:02",
+      "sec": 362,
+      "title": "강릉(정동진) 도착 및 아슬아슬한 구독자와의 조우"
+    },
+    {
+      "t": "08:14",
+      "sec": 494,
+      "title": "삼척 해수욕장에서의 야경 감상 및 첫날 일정 마무리"
+    },
+    {
+      "t": "09:41",
+      "sec": 581,
+      "title": "둘째 날(경상도): 숙소 위치 노출 에피소드 및 위치 공개 규칙 추가"
+    },
+    {
+      "t": "10:52",
+      "sec": 652,
+      "title": "경북의 오지, 울진-영양-청송을 지나는 대자연 드라이브"
+    },
+    {
+      "t": "12:28",
+      "sec": 748,
+      "title": "대구 진입: 지하철을 활용한 필사의 도주 작전"
+    },
+    {
+      "t": "13:59",
+      "sec": 839,
+      "title": "부산 도착 및 위치 공개: 인구 밀집 지역에서의 심리전"
+    },
+    {
+      "t": "15:06",
+      "sec": 906,
+      "title": "구독자와의 따뜻한 휴전 타임 (부산 시민공원)"
+    },
+    {
+      "t": "16:31",
+      "sec": 991,
+      "title": "셋째 날(전라도): 장거리 운전 피로를 날리는 자동차 광택 세차"
+    },
+    {
+      "t": "19:19",
+      "sec": 1159,
+      "title": "전라도 지역의 추적 데이터 분석 및 심리적 밸런스 조절"
+    },
+    {
+      "t": "21:03",
+      "sec": 1263,
+      "title": "두 번째 검거"
+    },
+    {
+      "t": "22:29",
+      "sec": 1349,
+      "title": "광주 전남대 방문 및 장성군(군 생활 추억의 장소) 탐방"
+    },
+    {
+      "t": "24:35",
+      "sec": 1475,
+      "title": "익산 폐역 전시관 및 공룡 테마 공원에서의 긴장감 넘치는 대기"
+    },
+    {
+      "t": "25:46",
+      "sec": 1546,
+      "title": "구독자 모임: 서울에서부터 내려온 추격대와의 만남"
+    },
+    {
+      "t": "27:31",
+      "sec": 1651,
+      "title": "넷째 날(충청도): 군산에서 충주-대전으로 이어지는 강행군"
+    },
+    {
+      "t": "28:55",
+      "sec": 1735,
+      "title": "세 번째 검거"
     },
     {
       "t": "31:10",
       "sec": 1870,
-      "name": "충주 탄금호",
-      "area": "충주시",
-      "q": [
-        "탄금호",
-        "탄금공원"
-      ],
-      "access": "unknown",
-      "precision": "place",
-      "status": "auto",
-      "lat": 37.0327488562243,
-      "lng": 127.855972051272,
-      "placeName": "충주탄금호펜션",
-      "address": "충북 충주시 중앙탑면 반천뒷길 11",
-      "placeUrl": "http://place.map.kakao.com/1896272109"
+      "title": "조치원역 탐방 및 충주 탄금호에서의 평화로운 휴식"
     },
     {
       "t": "34:08",
       "sec": 2048,
-      "name": "서울",
-      "area": "서울특별시",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
-      "status": "auto",
-      "lat": 37.5668260046608,
-      "lng": 126.978652258309,
-      "address": "서울",
-      "areaLevel": true
+      "title": "마지막 날(수도권): 서울 지하철 챕터 - '배틀그라운드' 방식의 최종 스테이지"
+    },
+    {
+      "t": "37:24",
+      "sec": 2244,
+      "title": "네 번째 검거"
+    },
+    {
+      "t": "38:50",
+      "sec": 2330,
+      "title": "100시간 대장정 마무리 및 새로운 기부 챌린지"
     }
   ],
-  "source": "curated",
-  "updatedAt": "2026-12-02T02:08:19.037Z",
-  "geoVersion": 2
+  "enrichedAt": "2026-12-14T09:02:05.857Z",
+  "enrichVersion": 2
 }

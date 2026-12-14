@@ -11,125 +11,326 @@
     {
       "t": "00:18",
       "sec": 18,
-      "name": "양재 하나로마트",
+      "name": "하나로마트 양재점",
       "area": "서초구",
       "q": [
-        "농협하나로마트 양재점",
-        "양재 하나로마트",
-        "하나로마트 양재"
+        "하나로마트 양재점"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "자막과 지도 화면에 '경부고속도로 입구 근처 하나로마트', 화면 지도에 하나로마트 양재점 표시",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 37.46359008942609,
       "lng": 127.04358620220383,
       "placeName": "하나로마트 양재점",
       "address": "서울 서초구 청계산로 10",
-      "placeUrl": "http://place.map.kakao.com/512338771"
+      "placeUrl": "http://place.map.kakao.com/512338771",
+      "kakaoCategory": "가정,생활 > 슈퍼마켓 > 대형슈퍼 > 하나로마트"
     },
     {
       "t": "01:48",
       "sec": 108,
-      "name": "분당",
-      "area": "분당구",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
+      "name": "분당내곡간도시고속화도로",
+      "area": "성남시",
+      "q": [
+        "분당내곡간도시고속화도로"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 좌상단 지도 자막 '분당내곡간도시고속화도로'",
+      "category": "drive",
+      "precision": "place",
       "status": "auto",
-      "lat": 37.3827459572284,
-      "lng": 127.11882993291,
-      "address": "경기 성남시 분당구",
-      "areaLevel": true
+      "lat": 37.43296138343795,
+      "lng": 127.08062419939911,
+      "placeName": "분당내곡간도시고속화도로",
+      "address": "경기 성남시 수정구 상적동 산 32-3",
+      "placeUrl": "http://place.map.kakao.com/19294192",
+      "kakaoCategory": "교통,수송 > 도로시설 > 도로명"
     },
     {
       "t": "07:40",
       "sec": 460,
-      "name": "시루봉 휴게소",
+      "name": "시루봉휴게소",
       "area": "괴산군",
       "q": [
         "시루봉휴게소"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 표지판 '시루봉휴게소' 및 식당에서 제육볶음 정식 주문",
+      "comment": "1인분 제육볶음 정식을 파는 든든하고 만족스러운 휴게소 식당",
+      "category": "food",
       "precision": "place",
       "status": "auto",
       "lat": 36.758324978595,
       "lng": 127.973343948983,
       "placeName": "시루봉휴게소",
       "address": "충북 괴산군 연풍면 중부로 6534",
-      "placeUrl": "http://place.map.kakao.com/26510738"
+      "placeUrl": "http://place.map.kakao.com/26510738",
+      "kakaoCategory": "교통,수송 > 휴게소"
     },
     {
       "t": "08:31",
       "sec": 511,
-      "name": "문경",
+      "name": "문경대로",
       "area": "문경시",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
+      "q": [
+        "문경대로"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 좌상단 지도 '문경대로 3번국도' 및 경상북도 문경시 이정표",
+      "comment": "구간단속 덕분에 천천히 풍경을 즐기며 달리기 좋은 아름다운 도로",
+      "category": "drive",
+      "precision": "place",
       "status": "auto",
-      "lat": 36.5865273680411,
-      "lng": 128.186771917242,
-      "address": "경북 문경시",
-      "areaLevel": true
+      "lat": 36.7197744016107,
+      "lng": 128.10643016509,
+      "placeName": "문경새재IC 주유소",
+      "address": "경북 문경시 문경읍 문경대로 2094",
+      "placeUrl": "http://place.map.kakao.com/10419768",
+      "kakaoCategory": "교통,수송 > 자동차 > 주유,가스 > 주유소 > GS칼텍스"
     },
     {
-      "t": "11:06",
-      "sec": 666,
-      "name": "대구",
-      "area": "대구광역시",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
+      "t": "09:38",
+      "sec": 578,
+      "name": "카페 공검",
+      "area": "상주시",
+      "q": [
+        "카페공검"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "지도에 '카페공검', 매장 앞 '공갈못' 역명판 포토존과 기차시간표",
+      "comment": "기찻길 옆에서 기차를 보며 커피를 즐길 수 있는 오아시스 같은 카페",
+      "category": "food",
+      "precision": "place",
       "status": "auto",
-      "lat": 35.8713802646199,
-      "lng": 128.601805491072,
-      "address": "대구",
-      "areaLevel": true
+      "lat": 36.5159207416917,
+      "lng": 128.163410561948,
+      "placeName": "카페곧감",
+      "address": "경북 상주시 공검면 경상대로 4207",
+      "placeUrl": "http://place.map.kakao.com/219551115",
+      "kakaoCategory": "음식점 > 카페"
+    },
+    {
+      "t": "12:34",
+      "sec": 754,
+      "name": "치산효령로",
+      "area": "군위군",
+      "q": [
+        "치산효령로"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "지도 및 자막에 '치산효령로 79번지방도', 상주영천고속도로 옆길 주행",
+      "comment": "신호와 카메라가 적고 고즈넉해 낭만 가득한 시골 드라이브 코스",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.092153006059625,
+      "lng": 128.6811606019127,
+      "placeName": "사유원",
+      "address": "대구 군위군 부계면 치산효령로 1176",
+      "placeUrl": "http://place.map.kakao.com/1901668504",
+      "kakaoCategory": "여행 > 관광,명소 > 수목원,식물원"
+    },
+    {
+      "t": "13:43",
+      "sec": 823,
+      "name": "창평지 친환경 생태공원",
+      "area": "군위군",
+      "q": [
+        "창평지 친환경 생태공원",
+        "창평저수지"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "공원 안내판 '창평지 친환경 생태공원', 길가 트럭에서 참외 시식 및 구매",
+      "comment": "둘레길 산책로가 조성되어 드라이브 중 잠시 쉬어가기 좋은 생태공원",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.0921465045105,
+      "lng": 128.677896358138,
+      "placeName": "창평지친환경생태공원",
+      "address": "대구 군위군 부계면 창평리 1547",
+      "placeUrl": "http://place.map.kakao.com/1687662100",
+      "kakaoCategory": "여행 > 공원"
     },
     {
       "t": "15:12",
       "sec": 912,
-      "name": "경주",
+      "name": "경주 내정로",
       "area": "경주시",
-      "q": [],
-      "access": "unknown",
+      "q": [
+        "내정로"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보에 '경주 내정로'와 정확히 일치하는 항목이 없으므로 선택할 후보가 없습니다.",
+      "category": "drive",
       "precision": "area",
       "status": "auto",
       "lat": 35.8562184605104,
       "lng": 129.224781713089,
       "address": "경북 경주시",
-      "areaLevel": true
+      "aiChecked": "2026-12-14T09:03:46.373Z"
+    },
+    {
+      "t": "16:41",
+      "sec": 1001,
+      "name": "이예로",
+      "area": "울주군",
+      "q": [
+        "이예로"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면 지도에 '이예로 7번국도', 울산 울주군 진입 화면",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.4368437818643,
+      "lng": 129.202576412586,
+      "placeName": "용당터널 관리사무소",
+      "address": "울산 울주군 웅촌면 이예로 39",
+      "placeUrl": "http://place.map.kakao.com/68531888",
+      "kakaoCategory": "서비스,산업 > 관리,운영"
+    },
+    {
+      "t": "18:14",
+      "sec": 1094,
+      "name": "부산 만남의광장",
+      "area": "금정구",
+      "q": [
+        "부산만남의광장 휴게소"
+      ],
+      "access": "open",
+      "confidence": 0.85,
+      "note": "AI 검수: 후보 1은 이름이 '만남의광장'이고 금정구에 위치해 영상의 지점과 가장 일치한다",
+      "comment": "서울에서 부산까지 무료도로 챌린지를 마친 최종 목적지 광장",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.246918151004,
+      "lng": 129.094219641203,
+      "address": "부산 금정구 중앙대로 1810",
+      "placeName": "만남의광장 공영주차장",
+      "placeUrl": "http://place.map.kakao.com/1204288843",
+      "kakaoCategory": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+      "aiChecked": "2026-12-14T09:03:48.478Z"
+    },
+    {
+      "t": "18:54",
+      "sec": 1134,
+      "name": "부산영락공원",
+      "area": "금정구",
+      "q": [
+        "부산영락공원"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "도로 표지판 '부산영락공원', 할머니를 뵙고 인사드린 곳",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.2737641904031,
+      "lng": 129.104232316719,
+      "placeName": "부산영락공원",
+      "address": "부산 금정구 금정도서관로 108",
+      "placeUrl": "http://place.map.kakao.com/25083760",
+      "kakaoCategory": "가정,생활 > 장례 > 화장터"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-14T09:03:48.478Z",
+  "geoVersion": 2,
+  "chapters": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "title": "인트로"
+    },
+    {
+      "t": "00:18",
+      "sec": 18,
+      "title": "출발: 양재 하나로마트"
+    },
+    {
+      "t": "00:35",
+      "sec": 35,
+      "title": "서울/성남 구간"
+    },
+    {
+      "t": "01:48",
+      "sec": 108,
+      "title": "분당 내곡간"
+    },
+    {
+      "t": "03:36",
+      "sec": 216,
+      "title": "내비 대결 (1라운드): 순정 내비 vs 네이버 지도"
+    },
+    {
+      "t": "07:00",
+      "sec": 420,
+      "title": "충청도 진입: 수도권 탈출 기념 중간 결산"
+    },
+    {
+      "t": "07:40",
+      "sec": 460,
+      "title": "시루봉 휴게소"
+    },
+    {
+      "t": "08:31",
+      "sec": 511,
+      "title": "문경대로"
+    },
+    {
+      "t": "09:38",
+      "sec": 578,
+      "title": "철길 옆 커페"
+    },
+    {
+      "t": "11:06",
+      "sec": 666,
+      "title": "대구"
+    },
+    {
+      "t": "12:34",
+      "sec": 754,
+      "title": "치산효령로"
+    },
+    {
+      "t": "15:12",
+      "sec": 912,
+      "title": "경주 통과"
     },
     {
       "t": "16:09",
       "sec": 969,
-      "name": "울산",
-      "area": "울산광역시",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
-      "status": "auto",
-      "lat": 35.5395955247124,
-      "lng": 129.311603446506,
-      "address": "울산",
-      "areaLevel": true
+      "title": "울산 구간"
     },
     {
       "t": "17:28",
       "sec": 1048,
-      "name": "부산 금정구",
-      "area": "금정구",
-      "q": [],
-      "access": "unknown",
-      "precision": "area",
-      "status": "auto",
-      "lat": 35.2427772019609,
-      "lng": 129.092095292484,
-      "address": "부산 금정구",
-      "areaLevel": true
+      "title": "부산 금정구 진입"
+    },
+    {
+      "t": "18:14",
+      "sec": 1094,
+      "title": "최종 결과"
+    },
+    {
+      "t": "18:54",
+      "sec": 1134,
+      "title": "부산에 와서 한 것"
     }
   ],
-  "source": "curated",
-  "updatedAt": "2026-12-02T02:08:13.648Z",
-  "geoVersion": 2
+  "enrichedAt": "2026-12-14T08:56:53.505Z",
+  "enrichVersion": 2
 }

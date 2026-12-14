@@ -1,0 +1,149 @@
+{
+  "id": "sMx9PnPWN94",
+  "title": "택시기사님이 가보라고 하는 식당만 가봤습니다.",
+  "date": "2025-02-14",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/sMx9PnPWN94/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "02:15",
+      "sec": 135,
+      "name": "순천기사식당",
+      "area": "용산구",
+      "q": [
+        "순천기사식당"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 및 간판 '순천기사식당' (서울 용산구 청파동)",
+      "comment": "시원하고 얼큰한 우거지갈비탕 국물이 진하고 훌륭함",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5429671546337,
+      "lng": 126.962468919105,
+      "placeName": "순천기사식당",
+      "address": "서울 용산구 효창원로 168",
+      "placeUrl": "http://place.map.kakao.com/9216571",
+      "kakaoCategory": "음식점 > 기사식당"
+    },
+    {
+      "t": "04:14",
+      "sec": 254,
+      "name": "송림식당",
+      "area": "광진구",
+      "q": [
+        "송림식당"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "간판 및 자막 '송림식당' (서울 광진구 자양동)",
+      "recommended": true,
+      "comment": "1인 불판에 구워 먹는 돼지불백과 가성비가 훌륭해 다시 가고 싶은 곳",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5366882542409,
+      "lng": 127.076404551637,
+      "placeName": "송림식당",
+      "address": "서울 광진구 자양번영로 79",
+      "placeUrl": "http://place.map.kakao.com/7963415",
+      "kakaoCategory": "음식점 > 기사식당"
+    },
+    {
+      "t": "07:23",
+      "sec": 443,
+      "name": "양자강",
+      "area": "강북구",
+      "q": [
+        "양자강"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "간판 및 자막 '양자강' (서울 강북구 수유동)",
+      "recommended": true,
+      "comment": "저렴한 가격에 옛 향수를 자극하는 맛있는 짜장면과 겉바속촉 탕수육",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.63311053130989,
+      "lng": 127.01879498263041,
+      "placeName": "양자강",
+      "address": "서울 강북구 수유로 23",
+      "placeUrl": "http://place.map.kakao.com/20528210",
+      "kakaoCategory": "음식점 > 중식 > 중국요리"
+    },
+    {
+      "t": "12:33",
+      "sec": 753,
+      "name": "송추부일기사식당",
+      "area": "양주시",
+      "q": [
+        "송추부일기사식당"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "간판 및 자막 '송추부일기사식당' (경기도 양주시 유양동)",
+      "comment": "적당히 매콤한 제육볶음과 친절함이 돋보이는 기사식당",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7855832357513,
+      "lng": 127.023971598104,
+      "placeName": "송추부일기사식당",
+      "address": "경기 양주시 부흥로 1338",
+      "placeUrl": "http://place.map.kakao.com/25037219",
+      "kakaoCategory": "음식점 > 기사식당"
+    },
+    {
+      "t": "15:38",
+      "sec": 938,
+      "name": "원조 오박사 왕돈까스",
+      "area": "성북구",
+      "q": [
+        "원조 오박사 왕돈까스"
+      ],
+      "access": "open",
+      "confidence": 0.7,
+      "note": "AI 검수: 후보 0은 이름이 약간 다르지만 '원조 오박사 왕돈까스'와 동일한 가게로 보이며, 주소가 성북구 성북동에 위치해 영상 내용과 일치한다",
+      "comment": "양이 엄청 많고 추억의 맛이 느껴지는 왕돈까스 전문점",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5925999606111,
+      "lng": 126.998962816897,
+      "address": "서울 성북구 혜화로 80",
+      "placeName": "오박사네왕돈까스 본점",
+      "placeUrl": "http://place.map.kakao.com/15917933",
+      "kakaoCategory": "음식점 > 일식 > 돈까스,우동",
+      "aiChecked": "2026-12-14T09:07:34.147Z"
+    },
+    {
+      "t": "16:55",
+      "sec": 1015,
+      "name": "서울 정릉",
+      "area": "성북구",
+      "q": [
+        "서울 정릉"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "조선왕릉 표지판 및 자막 '정릉이라는 곳에 와서 산책을 했는데'",
+      "comment": "배를 꺼뜨릴 겸 고즈넉하게 산책하기 좋은 도심 속 공간",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.615163932875014,
+      "lng": 126.98990592998899,
+      "placeName": "북한산둘레길 명상길5구간",
+      "address": "서울 성북구 정릉동",
+      "placeUrl": "http://place.map.kakao.com/12544588",
+      "kakaoCategory": "여행 > 관광,명소 > 도보여행 > 둘레길 > 북한산둘레길"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-14T09:07:34.147Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}
