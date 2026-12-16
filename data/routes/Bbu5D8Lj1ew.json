@@ -1,0 +1,173 @@
+{
+  "id": "Bbu5D8Lj1ew",
+  "title": "수도권 전철 1호선을 따라 차로 주행하면 어떤 모양이 그려질까요? (신창-연천)",
+  "date": "2024-11-30",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/Bbu5D8Lj1ew/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "01:05",
+      "sec": 65,
+      "name": "지중해마을",
+      "area": "아산시",
+      "q": [
+        "지중해마을",
+        "아산지중해마을"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 속 'BLUE CRYSTAL VILLAGE' 게이트와 자막 '아산 지중해마을을 와봤는데요'",
+      "comment": "이국적이기보단 매우 한국적인 느낌이 드는 마을",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.796950862892004,
+      "lng": 127.06164409380338,
+      "placeName": "지중해마을",
+      "address": "충남 아산시 탕정면 탕정면로8번길 55-7",
+      "placeUrl": "http://place.map.kakao.com/22483970",
+      "kakaoCategory": "여행 > 관광,명소"
+    },
+    {
+      "t": "01:20",
+      "sec": 80,
+      "name": "아모르호텔",
+      "area": "아산시",
+      "q": [
+        "온양온천 아모르호텔",
+        "아산 아모르"
+      ],
+      "access": "open",
+      "confidence": 0.8,
+      "note": "화면 객실 벽면 'Hotel Amor' 영문 레터링 및 온양온천역 근처 35,000원 숙소 언급",
+      "comment": "가성비 대비 하룻밤 머물기에 충분히 만족스러움",
+      "category": "stay",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.78013219695466,
+      "lng": 126.99791188951762,
+      "placeName": "호텔아모르",
+      "address": "충남 아산시 남산로8번길 41",
+      "placeUrl": "http://place.map.kakao.com/344827556",
+      "kakaoCategory": "여행 > 숙박 > 여관,모텔"
+    },
+    {
+      "t": "01:34",
+      "sec": 94,
+      "name": "신정관 온천탕",
+      "area": "아산시",
+      "q": [
+        "신정관",
+        "신정관온천탕"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 속 '온양1호 원탕 신정관' 간판 및 자막 '아산의 랜드마크인 온천탕'",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.78315996257523,
+      "lng": 127.00050412375546,
+      "placeName": "신정관온천탕 제1호원탕",
+      "address": "충남 아산시 시민로 385",
+      "placeUrl": "http://place.map.kakao.com/9175802",
+      "kakaoCategory": "가정,생활 > 목욕탕,사우나"
+    },
+    {
+      "t": "01:42",
+      "sec": 102,
+      "name": "신창역",
+      "area": "아산시",
+      "q": [
+        "신창역",
+        "신창역 1호선"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 속 '신창(순천향대)역' 건물 전경 및 1호선 종점 출발지점 자막",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.7696422998843,
+      "lng": 126.951393082675,
+      "placeName": "신창역 1호선",
+      "address": "충남 아산시 신창면 행목로 50",
+      "placeUrl": "http://place.map.kakao.com/11282875",
+      "kakaoCategory": "교통,수송 > 지하철,전철 > 수도권1호선"
+    },
+    {
+      "t": "03:19",
+      "sec": 199,
+      "name": "서가네",
+      "area": "천안시",
+      "q": [
+        "서가네 천안역",
+        "서가네 대흥동"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "천안역전시장 골목 '서가네' 간판 및 아침 식사로 김치찌개 취식",
+      "comment": "뜨끈한 김치찌개와 집밥 반찬이 오아시스 같았음",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.8108477127915,
+      "lng": 127.149184646019,
+      "placeName": "서가네",
+      "address": "충남 천안시 동남구 문화로 6",
+      "placeUrl": "http://place.map.kakao.com/1488642615",
+      "kakaoCategory": "음식점 > 한식"
+    },
+    {
+      "t": "08:24",
+      "sec": 504,
+      "name": "산동만두",
+      "area": "용산구",
+      "q": [
+        "산동만두 후암동",
+        "산동만두 용산"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "챗GPT 추천 화면 '6. 산동만두' 및 후암동 '산동수제만두' 간판, 만두 포장 취식",
+      "comment": "입맛이 없었는데도 순식간에 다 먹을 만큼 맛있음",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5498618736387,
+      "lng": 126.977806097361,
+      "placeName": "산동만두",
+      "address": "서울 용산구 후암로28길 10",
+      "placeUrl": "http://place.map.kakao.com/78191558",
+      "kakaoCategory": "음식점 > 분식"
+    },
+    {
+      "t": "14:46",
+      "sec": 886,
+      "name": "연천역",
+      "area": "연천군",
+      "q": [
+        "연천역",
+        "연천역 급수탑"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 속 '연천역' 역사 건물 및 연천역 급수탑 야간 조명, 80개 역 완주 자막",
+      "comment": "외곽과 도심을 거치며 변화하는 풍경이 매우 좋았음",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.1006071628556,
+      "lng": 127.073673786091,
+      "placeName": "연천역 1호선",
+      "address": "경기 연천군 연천읍 연천로 275",
+      "placeUrl": "http://place.map.kakao.com/2057356921",
+      "kakaoCategory": "교통,수송 > 지하철,전철 > 수도권1호선"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-16T09:14:48.343Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

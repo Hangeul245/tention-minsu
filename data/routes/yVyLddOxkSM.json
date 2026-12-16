@@ -1,0 +1,179 @@
+{
+  "id": "yVyLddOxkSM",
+  "title": "무료로 태워준다고 하면 누가 탈까?",
+  "date": "2025-01-07",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/yVyLddOxkSM/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "01:04",
+      "sec": 64,
+      "name": "양평동 골목길",
+      "area": "영등포구",
+      "q": [
+        "이마트24 영등포양평점"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제시된 후보들은 모두 양천구 목동에 위치해 있어 영상의 영등포구 양평동 골목길과 일치하지 않는다.",
+      "category": "spot",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.5263635705034,
+      "lng": 126.896273923703,
+      "address": "서울 영등포구",
+      "aiChecked": "2026-12-16T09:25:57.342Z"
+    },
+    {
+      "t": "03:07",
+      "sec": 187,
+      "name": "반포한강공원",
+      "area": "서초구",
+      "q": [
+        "반포한강공원",
+        "반포한강공원 주차장"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "자막 '서울 서초구, 반포한강공원'",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.51081992690844,
+      "lng": 126.99716104081192,
+      "placeName": "반포한강공원",
+      "address": "서울 서초구 반포동 115-5",
+      "placeUrl": "http://place.map.kakao.com/8142957",
+      "kakaoCategory": "여행 > 공원 > 도시근린공원"
+    },
+    {
+      "t": "03:37",
+      "sec": 217,
+      "name": "봉천동 버스정류장",
+      "area": "관악구",
+      "q": [
+        "관악구 스마트복합쉼터"
+      ],
+      "access": "open",
+      "confidence": 0.85,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제시된 후보는 신림동에 있는 서울대학교 셔틀버스정류장으로, 영상에서 찾는 봉천동 버스정류장과 위치가 다르다",
+      "category": "spot",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.4782566343102,
+      "lng": 126.951521225531,
+      "address": "서울 관악구",
+      "aiChecked": "2026-12-16T09:26:32.453Z"
+    },
+    {
+      "t": "05:15",
+      "sec": 315,
+      "name": "신림동 주택가",
+      "area": "관악구",
+      "q": [
+        "신림동"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "자막 '서울 관악구, 신림동'",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.44446951034434,
+      "lng": 126.96389684735281,
+      "placeName": "관악산",
+      "address": "서울 관악구 신림동 산 56-1",
+      "placeUrl": "http://place.map.kakao.com/8184985",
+      "kakaoCategory": "여행 > 관광,명소 > 산"
+    },
+    {
+      "t": "11:30",
+      "sec": 690,
+      "name": "다이소 난곡사거리점",
+      "area": "관악구",
+      "q": [
+        "다이소 난곡사거리점"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면 속 '다이소 난곡사거리점' 간판 및 매장 입구",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.4815006771208,
+      "lng": 126.91419067433,
+      "placeName": "다이소 난곡사거리점",
+      "address": "서울 관악구 남부순환로 1474",
+      "placeUrl": "http://place.map.kakao.com/17479613",
+      "kakaoCategory": "가정,생활 > 생활용품점 > 다이소"
+    },
+    {
+      "t": "12:20",
+      "sec": 740,
+      "name": "서울역사박물관",
+      "area": "종로구",
+      "q": [
+        "서울역사박물관"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "자막 '서울 종로구, 서울역사박물관' 및 건물 외관 현판",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5705003227005,
+      "lng": 126.970546366796,
+      "placeName": "서울역사박물관",
+      "address": "서울 종로구 새문안로 55",
+      "placeUrl": "http://place.map.kakao.com/7934135",
+      "kakaoCategory": "문화,예술 > 문화시설 > 박물관"
+    },
+    {
+      "t": "12:59",
+      "sec": 779,
+      "name": "서촌마을",
+      "area": "종로구",
+      "q": [
+        "서촌마을"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "자막 '서울 종로구, 서촌마을'",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.578728818102,
+      "lng": 126.9731106965,
+      "placeName": "서촌한옥마을",
+      "address": "서울 종로구 통의동",
+      "placeUrl": "http://place.map.kakao.com/18937478",
+      "kakaoCategory": "여행 > 관광,명소"
+    },
+    {
+      "t": "13:44",
+      "sec": 824,
+      "name": "여의도한강공원",
+      "area": "영등포구",
+      "q": [
+        "여의도한강공원"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "자막 '서울 영등포구, 여의도한강공원' 및 63빌딩 배경",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.52638860108943,
+      "lng": 126.93512931714196,
+      "placeName": "여의도한강공원",
+      "address": "서울 영등포구 여의도동 85",
+      "placeUrl": "http://place.map.kakao.com/10952963",
+      "kakaoCategory": "여행 > 공원 > 도시근린공원"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-16T09:26:32.453Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

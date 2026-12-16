@@ -1,0 +1,122 @@
+{
+  "id": "aXyito0xs34",
+  "title": "연비 20 이상 유지하고 국도만 타면 비용 얼마 나올까?",
+  "date": "2024-12-20",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/aXyito0xs34/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "00:54",
+      "sec": 54,
+      "name": "양재최고 주유소",
+      "area": "서초구",
+      "q": [
+        "양재최고주유소"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '서초구 양재동에 있는 한 주유소', 화면 건물 간판 '양재최고 주유소'",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.4671898613148,
+      "lng": 127.034730464122,
+      "placeName": "양재최고주유소",
+      "address": "서울 서초구 매헌로 72",
+      "placeUrl": "http://place.map.kakao.com/12747158",
+      "kakaoCategory": "교통,수송 > 자동차 > 주유,가스 > 주유소 > S-OIL"
+    },
+    {
+      "t": "06:11",
+      "sec": 371,
+      "name": "시루봉휴게소",
+      "area": "괴산군",
+      "q": [
+        "시루봉휴게소"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '충북 괴산군', 도로 표지판 '시루봉휴게소'",
+      "comment": "어머니가 해주셨던 옛날 고등어구이 생각에 행복했던 밥상",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.758324978595,
+      "lng": 127.973343948983,
+      "placeName": "시루봉휴게소",
+      "address": "충북 괴산군 연풍면 중부로 6534",
+      "placeUrl": "http://place.map.kakao.com/26510738",
+      "kakaoCategory": "교통,수송 > 휴게소"
+    },
+    {
+      "t": "09:48",
+      "sec": 588,
+      "name": "고령 낙동강 강변",
+      "area": "고령군",
+      "q": [
+        "낙동강"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "지도 및 자막 '14:56 고령', 표지판 '낙동강', 자전거전용도로 표지판",
+      "comment": "날씨가 따뜻하고 낙동강 풍경을 보며 쉬어가기 좋은 장소",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.6112178537399,
+      "lng": 128.369201704788,
+      "placeName": "낙동강",
+      "address": "경북 고령군 우곡면 객기리",
+      "placeUrl": "http://place.map.kakao.com/25724701",
+      "kakaoCategory": "여행 > 관광,명소 > 하천"
+    },
+    {
+      "t": "12:15",
+      "sec": 735,
+      "name": "평강역",
+      "area": "강서구",
+      "q": [
+        "평강역"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 자막 및 기록 '17:10 평강역(부산)'",
+      "comment": "서울에서 부산까지 국도로 주행한 최종 도착지",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.2140387478609,
+      "lng": 128.950681581985,
+      "placeName": "평강역 부산김해경전철",
+      "address": "부산 강서구 낙동북로 199",
+      "placeUrl": "http://place.map.kakao.com/14880723",
+      "kakaoCategory": "교통,수송 > 지하철,전철 > 부산김해경전철"
+    },
+    {
+      "t": "13:04",
+      "sec": 784,
+      "name": "부산 소고기구이 식당",
+      "area": "부산광역시",
+      "q": [],
+      "access": "open",
+      "confidence": 0.75,
+      "note": "AI 검수: ‘도령한우로스구이’는 이름에 한우(소고기)와 구이가 포함돼 영상의 ‘부산 소고기구이 식당’ 설명과 가장 일치하고, 평강역에서 0.5km 거리로 근접해 있다",
+      "comment": "20년 만에 만난 군대 후임이 사준 감사한 소고기 식사",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.1842652638289,
+      "lng": 129.074046893014,
+      "address": "부산 연제구 신촌로 46",
+      "placeName": "도령한우로스구이",
+      "placeUrl": "http://place.map.kakao.com/1667239339",
+      "kakaoCategory": "음식점 > 한식 > 육류,고기",
+      "aiChecked": "2026-12-16T09:25:18.984Z"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-16T09:25:18.984Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}
