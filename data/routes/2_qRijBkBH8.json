@@ -15,14 +15,18 @@
       "q": [
         "노들섬"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "화면에 노들섬 영문 조형물('Nodeul Island')과 한강대교 노들섬 진입로가 명확히 나옴",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 37.51766013568054,
       "lng": 126.95803386590158,
       "placeName": "노들섬",
       "address": "서울 용산구 양녕로 445",
-      "placeUrl": "http://place.map.kakao.com/8252248"
+      "placeUrl": "http://place.map.kakao.com/8252248",
+      "kakaoCategory": "여행 > 관광,명소 > 섬 > 섬(내륙)"
     },
     {
       "t": "04:39",
@@ -30,39 +34,201 @@
       "name": "오두산 통일전망대",
       "area": "탄현면",
       "q": [
-        "오두산통일전망대",
         "오두산 통일전망대"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 및 화면에 '오두산 통일전망대', 정기휴관 안내문 표출",
+      "comment": "월요일 정기휴관으로 문이 닫혀 진입하지 못함",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 37.773276135695816,
       "lng": 126.67722749484203,
       "placeName": "오두산통일전망대",
       "address": "경기 파주시 탄현면 필승로 369",
-      "placeUrl": "http://place.map.kakao.com/12458133"
+      "placeUrl": "http://place.map.kakao.com/12458133",
+      "kakaoCategory": "여행 > 관광,명소 > 전망대"
+    },
+    {
+      "t": "05:24",
+      "sec": 324,
+      "name": "오프더라인",
+      "area": "탄현면",
+      "q": [
+        "오프더라인"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면에 'OFF THE LINE' 간판 및 탐정 보고서 파일명에 '오프더라인카페' 명시",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7981428747427,
+      "lng": 126.685659966933,
+      "placeName": "오프더라인",
+      "address": "경기 파주시 탄현면 새오리로161번길 13-36",
+      "placeUrl": "http://place.map.kakao.com/2097810973",
+      "kakaoCategory": "음식점 > 카페"
+    },
+    {
+      "t": "07:31",
+      "sec": 451,
+      "name": "라라코스트 파주운정점",
+      "area": "파주시",
+      "q": [
+        "라라코스트 파주운정점",
+        "월드타워2"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "건물명 '월드타워2' 진입 후 2층 패밀리 레스토랑 'rara cost' 방문 및 식사",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.72818235066341,
+      "lng": 126.73522314809813,
+      "placeName": "라라코스트 파주운정점",
+      "address": "경기 파주시 청암로17번길 53",
+      "placeUrl": "http://place.map.kakao.com/559776379",
+      "kakaoCategory": "음식점 > 패밀리레스토랑 > 라라코스트"
+    },
+    {
+      "t": "10:11",
+      "sec": 611,
+      "name": "타임앤블레이드 박물관",
+      "area": "탄현면",
+      "q": [
+        "타임앤블레이드 박물관",
+        "헤이리예술마을"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "헤이리마을 내 'THE MUSEUM TIME & BLADE' 건물 앞 벤치에서 대기",
+      "comment": "휴관으로 내부 관람은 못 하고 앞에서 대기함",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7873534259209,
+      "lng": 126.697875628102,
+      "placeName": "타임&블레이드 박물관",
+      "address": "경기 파주시 탄현면 헤이리마을길 41",
+      "placeUrl": "http://place.map.kakao.com/15979394",
+      "kakaoCategory": "문화,예술 > 문화시설 > 박물관"
+    },
+    {
+      "t": "11:43",
+      "sec": 703,
+      "name": "원마운트",
+      "area": "일산서구",
+      "q": [
+        "원마운트",
+        "H&M 일산원마운트몰점"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "멘트 '원마운트' 및 원마운트 내 H&M 매장에서 암구호 H를 채우기 위해 15분간 체류",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.664554097950486,
+      "lng": 126.75452646872884,
+      "placeName": "원마운트",
+      "address": "경기 고양시 일산서구 한류월드로 300",
+      "placeUrl": "http://place.map.kakao.com/12937327",
+      "kakaoCategory": "여행 > 관광,명소 > 테마파크"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-17T01:08:09.437Z",
+  "geoVersion": 2,
+  "chapters": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "title": "오늘의 미션: 사설 탐정의 미행을 따돌리고 '5글자 암구호'를 완성하라!"
+    },
+    {
+      "t": "01:06",
+      "sec": 66,
+      "title": "작전 차량 탑승 및 출발: 시작부터 느껴지는 의문의 시선과 긴장감"
+    },
+    {
+      "t": "01:53",
+      "sec": 113,
+      "title": "추격전 규칙 설명: 탐정을 포착해 사진을 찍으면 따돌리기 성공"
+    },
+    {
+      "t": "02:28",
+      "sec": 148,
+      "title": "암구호 1 : 첫 번째 장소 '노들섬' 도착 및 15분 대기 미션 수행"
+    },
+    {
+      "t": "03:06",
+      "sec": 186,
+      "title": "첫 번째 탐정 지목 시도: 과연 찍은 사람은 진짜 탐정일까?"
+    },
+    {
+      "t": "03:57",
+      "sec": 237,
+      "title": "두 번째 장소로 이동: 속도 조절과 차로 변경을 통한 고도의 따돌리기 전략"
+    },
+    {
+      "t": "04:39",
+      "sec": 279,
+      "title": "암구호 2 : 파주 '오두산 통일전망대' 도착"
+    },
+    {
+      "t": "05:58",
+      "sec": 358,
+      "title": "보안의 중요성: 온라인 미행을 막아주는 노드 VPN 소개 및 혜택 안내"
+    },
+    {
+      "t": "07:31",
+      "sec": 451,
+      "title": "암구호 3 : 식당 진입 및 기습 주변 수색"
     },
     {
       "t": "08:53",
       "sec": 533,
-      "name": "헤이리 마을",
-      "area": "탄현면",
-      "q": [
-        "헤이리예술마을",
-        "헤이리마을",
-        "헤이리"
-      ],
-      "access": "unknown",
-      "precision": "place",
-      "status": "auto",
-      "lat": 37.788040908736896,
-      "lng": 126.69930440147027,
-      "placeName": "헤이리예술마을",
-      "address": "경기 파주시 탄현면 헤이리마을길 70-21",
-      "placeUrl": "http://place.map.kakao.com/8616522"
+      "title": "암구호 4 : 파주 '헤이리 마을' 입성 및 인적이 드문 곳에서의 심리전"
+    },
+    {
+      "t": "09:54",
+      "sec": 594,
+      "title": "카페 미끼 작전: 탐정을 유인하기 위한 가짜 동선 만들기"
+    },
+    {
+      "t": "11:31",
+      "sec": 691,
+      "title": "마지막 작전 지역: 난이도 최상"
+    },
+    {
+      "t": "12:10",
+      "sec": 730,
+      "title": "암구어 5 (H): 마지막 매장 입성 및 필사의 15분 버티기"
+    },
+    {
+      "t": "13:05",
+      "sec": 785,
+      "title": "결과 발표: 탐정과의 만남 및 미행 기록 일지 공개"
+    },
+    {
+      "t": "13:33",
+      "sec": 813,
+      "title": "탐정의 정체 공개"
+    },
+    {
+      "t": "14:32",
+      "sec": 872,
+      "title": "프로 탐정의 기술"
+    },
+    {
+      "t": "15:56",
+      "sec": 956,
+      "title": "암구호의 비밀"
     }
   ],
-  "source": "curated",
-  "updatedAt": "2026-12-02T02:08:19.725Z",
-  "geoVersion": 2
+  "enrichedAt": "2026-12-17T01:08:09.437Z",
+  "enrichVersion": 2
 }

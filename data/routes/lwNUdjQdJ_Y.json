@@ -1,0 +1,389 @@
+{
+  "id": "lwNUdjQdJ_Y",
+  "title": "국도로 사다리타기를 하면 어디까지 올라갈 수 있을까?",
+  "date": "2026-12-16",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/lwNUdjQdJ_Y/maxresdefault.jpg",
+  "chapters": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "title": "part1. 땅끝에서 던진 주사위"
+    },
+    {
+      "t": "06:02",
+      "sec": 362,
+      "title": "part2. 호남의 미로, 산타를 만나다"
+    },
+    {
+      "t": "09:14",
+      "sec": 554,
+      "title": "part3. 안개 속 사다리"
+    },
+    {
+      "t": "15:23",
+      "sec": 923,
+      "title": "part4. 끊어진 사다리, 되돌린 발걸음"
+    },
+    {
+      "t": "17:12",
+      "sec": 1032,
+      "title": "part5. 황금빛 노을과 백제의 밤"
+    },
+    {
+      "t": "21:36",
+      "sec": 1296,
+      "title": "part6. 시뮬레이션을 삼킨 안개"
+    },
+    {
+      "t": "23:12",
+      "sec": 1392,
+      "title": "part7. 동쪽으로 열린 빛"
+    },
+    {
+      "t": "26:02",
+      "sec": 1562,
+      "title": "part8. 멈춰 선 나침반, 사다리의 끝"
+    }
+  ],
+  "stops": [
+    {
+      "t": "00:36",
+      "sec": 36,
+      "name": "해남 땅끝마을 (국도 77호선 시점)",
+      "area": "해남군",
+      "q": [
+        "땅끝마을",
+        "땅끝선착장"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면에 '희망의 시작 땅끝마을' 표지판 및 땅끝마을 앞바다 조형물(맴섬/손조형물) 등장, 국도 77호선 시점 언급",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 34.298519778347504,
+      "lng": 126.52709485983617,
+      "placeName": "땅끝마을",
+      "address": "전남광주통합특별시 해남군 송지면 송호리 1161",
+      "placeUrl": "http://place.map.kakao.com/7851103",
+      "kakaoCategory": "여행 > 관광,명소"
+    },
+    {
+      "t": "04:41",
+      "sec": 281,
+      "name": "샤이닝모텔",
+      "area": "광주 남구",
+      "q": [
+        "샤이닝모텔",
+        "광주 샤이닝모텔"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "광주 백운광장 교차로를 지나 도착한 모텔, 건물 간판 'SHINING MOTEL' 및 카드키에 Shining Motel 표기, 29000원 숙박",
+      "comment": "가성비 좋고 깔끔해 29000원 가격 인정",
+      "category": "stay",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.13384202754633,
+      "lng": 126.9145516678916,
+      "placeName": "샤이닝",
+      "address": "전남광주통합특별시 남구 대남대로95번길 4",
+      "placeUrl": "http://place.map.kakao.com/8363717",
+      "kakaoCategory": "여행 > 숙박 > 여관,모텔"
+    },
+    {
+      "t": "08:12",
+      "sec": 492,
+      "name": "담양 메타프로방스",
+      "area": "담양군",
+      "q": [
+        "메타프로방스",
+        "담양 메타프로방스"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "담양 24번 국도 주행 중 '산타마을', 입구 간판 'Meta Provence', '메종 드 프로방스' 등장",
+      "comment": "크리스마스 콘셉트와 지역 특색이 잘 어울림",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.32204414727564,
+      "lng": 127.00291216021685,
+      "placeName": "메타프로방스",
+      "address": "전남광주통합특별시 담양군 담양읍 학동리 586-1",
+      "placeUrl": "http://place.map.kakao.com/25131285",
+      "kakaoCategory": "여행 > 관광,명소 > 관광단지"
+    },
+    {
+      "t": "08:38",
+      "sec": 518,
+      "name": "프랭크커핀바 담양점",
+      "area": "담양군",
+      "q": [
+        "프랭크커핀바 담양점"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "메타프로방스 내 카페 'FRANK COFFIN BAR' 간판 및 내부 아메리카노 주문 테이크아웃",
+      "comment": "고전 영화 한 장면 같은 모던한 분위기",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.3226750986777,
+      "lng": 127.00211265228,
+      "placeName": "프랭크커핀바 담양점",
+      "address": "전남광주통합특별시 담양군 담양읍 메타프로방스1길 13",
+      "placeUrl": "http://place.map.kakao.com/473172748",
+      "kakaoCategory": "음식점 > 카페 > 커피전문점"
+    },
+    {
+      "t": "10:20",
+      "sec": 620,
+      "name": "밤재",
+      "area": "순창군",
+      "q": [
+        "밤재",
+        "밤재로"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "21번 국도 주행 중 표지판 '밤재로', 억텐션 멘트 '여기는 밤재 정상입니다'",
+      "comment": "안개 낀 와인딩을 브레이크 없이 통과하는 쾌감",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.470148557412415,
+      "lng": 127.03423203020283,
+      "placeName": "밤재",
+      "address": "전북특별자치도 순창군 쌍치면 양신리 산 34-3",
+      "placeUrl": "http://place.map.kakao.com/25243901",
+      "kakaoCategory": "여행 > 관광,명소 > 고개"
+    },
+    {
+      "t": "12:25",
+      "sec": 745,
+      "name": "정읍 장금이파크",
+      "area": "정읍시",
+      "q": [
+        "장금이파크",
+        "정읍 장금이파크"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "건물 간판 '장금이파크', '장금이의 부엌', 직원의 '장금이 파크' 안내 멘트",
+      "comment": "안개 없는 날 옥정호 풍경 보러 다시 오고 싶음",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.5456430528267,
+      "lng": 127.057698643191,
+      "placeName": "장금이파크",
+      "address": "전북특별자치도 정읍시 산내면 태산로 1177",
+      "placeUrl": "http://place.map.kakao.com/228001606",
+      "kakaoCategory": "교육,학문 > 교육단체 > 체험학습장"
+    },
+    {
+      "t": "13:35",
+      "sec": 815,
+      "name": "이마트24 완주구이점",
+      "area": "완주군",
+      "q": [
+        "이마트24 완주구이점",
+        "이마트24 구이"
+      ],
+      "access": "open",
+      "confidence": 0.85,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보에 해당하는 정확한 이마트24 완주구이점이 없으므로 후보를 선택할 수 없습니다.",
+      "category": "food",
+      "precision": "area",
+      "status": "auto",
+      "lat": 35.9048145963415,
+      "lng": 127.162119017463,
+      "address": "전북특별자치도 완주군",
+      "aiChecked": "2026-12-17T01:11:11.458Z"
+    },
+    {
+      "t": "17:18",
+      "sec": 1038,
+      "name": "금강하굿둑 (금강갑문)",
+      "area": "군산시",
+      "q": [
+        "금강하굿둑"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보가 없으며, 영상 속 지점과 정확히 일치하는 후보를 찾을 수 없음",
+      "comment": "하굿둑을 건너며 바라보는 풍경이 멋짐",
+      "category": "drive",
+      "precision": "area",
+      "status": "auto",
+      "lat": 35.9674665619211,
+      "lng": 126.736840487468,
+      "address": "전북특별자치도 군산시",
+      "aiChecked": "2026-12-17T01:11:13.283Z"
+    },
+    {
+      "t": "18:22",
+      "sec": 1102,
+      "name": "넘버25호텔 공주점",
+      "area": "공주시",
+      "q": [
+        "넘버25호텔 공주점",
+        "No.25 HOTEL 공주"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "간판 'No 25 HOTEL', 51000원 결제 영수증, 공산성 바로 인근 위치",
+      "comment": "모텔 중 최상급 인테리어와 훌륭한 룸 컨디션",
+      "category": "stay",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.4704079171962,
+      "lng": 127.128709333563,
+      "placeName": "넘버25 공주신관점",
+      "address": "충남 공주시 전막1길 6-33",
+      "placeUrl": "http://place.map.kakao.com/117895259",
+      "kakaoCategory": "여행 > 숙박 > 여관,모텔"
+    },
+    {
+      "t": "19:42",
+      "sec": 1182,
+      "name": "공주 금강철교",
+      "area": "공주시",
+      "q": [
+        "공주 금강철교",
+        "금강교"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "안내판 '공주 금강철교', 국가등록문화재, 공산성 앞 철교를 도보로 건넘",
+      "recommended": true,
+      "comment": "노을과 공산성 야경이 어우러져 유럽 부럽지 않음",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.46832668450109,
+      "lng": 127.12574921576268,
+      "placeName": "금강교",
+      "address": "충남 공주시 신관동 553",
+      "placeUrl": "http://place.map.kakao.com/15153937",
+      "kakaoCategory": "교통,수송 > 도로시설 > 교량,다리 > 대교"
+    },
+    {
+      "t": "23:34",
+      "sec": 1414,
+      "name": "진천역사테마공원",
+      "area": "진천군",
+      "q": [
+        "진천역사테마공원",
+        "진천종박물관"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "34번 국도 백곡저수지 인근 '진천종박물관', '진천역사테마공원' 방문",
+      "comment": "한적해서 산책하기 너무 좋음",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.8694157647947,
+      "lng": 127.412956474672,
+      "placeName": "진천역사테마공원",
+      "address": "충북 진천군 진천읍 백곡로 1504-12",
+      "placeUrl": "http://place.map.kakao.com/18204082",
+      "kakaoCategory": "여행 > 공원"
+    },
+    {
+      "t": "24:20",
+      "sec": 1460,
+      "name": "이마트24 청강대점",
+      "area": "이천시",
+      "q": [
+        "이마트24 청강대점",
+        "청강문화산업대학교 편의점"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "3번 국도변 '청강' 표지판 및 간판, 이마트24 테라스에서 김밥과 소시지 식사",
+      "comment": "국도 한복판 편의점에서 매연 맞으며 먹는 낭만",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.2117713392977,
+      "lng": 127.358892898858,
+      "placeName": "이마트24 이천아리점",
+      "address": "경기 이천시 마장면 청강가창로 408",
+      "placeUrl": "http://place.map.kakao.com/856529625",
+      "kakaoCategory": "가정,생활 > 편의점 > 이마트24"
+    },
+    {
+      "t": "25:39",
+      "sec": 1539,
+      "name": "원창고개",
+      "area": "춘천시",
+      "q": [
+        "원창고개"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "5번 국도변 표지판 '여기는 원창고개 정상입니다 해발: 330m'",
+      "comment": "터널 없이 산을 정면 돌파하는 고갯길의 매력",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.8100718880246,
+      "lng": 127.768460615575,
+      "placeName": "원창고개",
+      "address": "강원특별자치도 춘천시 동산면 원창리",
+      "placeUrl": "http://place.map.kakao.com/11180320",
+      "kakaoCategory": "여행 > 관광,명소 > 고개"
+    },
+    {
+      "t": "26:13",
+      "sec": 1573,
+      "name": "커피1988 화천점",
+      "area": "화천군",
+      "q": [
+        "커피1988 화천점",
+        "커피1988"
+      ],
+      "access": "open",
+      "confidence": 0.85,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 카카오맵에 해당 영상의 '커피1988 화천점'과 정확히 일치하는 후보가 없으므로 선택할 수 없습니다.",
+      "category": "food",
+      "precision": "area",
+      "status": "auto",
+      "lat": 38.1061819512293,
+      "lng": 127.70815057883,
+      "address": "강원특별자치도 화천군",
+      "aiChecked": "2026-12-17T01:11:15.320Z"
+    },
+    {
+      "t": "26:58",
+      "sec": 1618,
+      "name": "양구 비아리 (31번 국도 끝)",
+      "area": "양구군",
+      "q": [
+        "비아리",
+        "금강산가는길안내소"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "비석 '월운리 비아리', 31번 국도 북(N) 표지판, '금강산 가는 옛길' 안내판",
+      "comment": "민통선 앞 사다리 타기 여정의 최종 종착지",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.24291520911678,
+      "lng": 128.07744790391232,
+      "placeName": "DMZ 평화의 길 27코스",
+      "address": "강원특별자치도 양구군 동면 비아리 산 1-2",
+      "placeUrl": "http://place.map.kakao.com/1865837672",
+      "kakaoCategory": "여행 > 관광,명소 > 도보여행 > DMZ평화의길"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-17T01:11:15.320Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

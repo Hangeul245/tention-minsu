@@ -1,0 +1,34 @@
+{
+  "id": "6Ice-R1JZy4",
+  "title": "룰렛으로 방향을 정하면 어디까지 가게 될까요?",
+  "date": "2024-11-08",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/6Ice-R1JZy4/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "13:28",
+      "sec": 808,
+      "name": "남래인순대국",
+      "area": "용인시",
+      "q": [
+        "남래인순대국"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 후보 리스트에 해당 이름의 장소가 없으므로 직접 검색이 필요함",
+      "comment": "국밥 맛이 조금 아쉬웠습니다.",
+      "category": "food",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.2410299792267,
+      "lng": 127.177482330871,
+      "address": "경기 용인시",
+      "aiChecked": "2026-12-17T01:10:48.741Z"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-17T01:10:48.742Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

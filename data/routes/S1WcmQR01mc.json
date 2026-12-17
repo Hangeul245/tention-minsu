@@ -1,0 +1,152 @@
+{
+  "id": "S1WcmQR01mc",
+  "title": "해외같다는 국내 여행지는 사기일까요?",
+  "date": "2024-10-18",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/S1WcmQR01mc/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "01:14",
+      "sec": 74,
+      "name": "효원공원 월화원",
+      "area": "수원시",
+      "q": [
+        "효원공원 월화원",
+        "월화원"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 자막 '효원공원 월화원 (수원시 팔달구 인계동)'",
+      "comment": "큰 기대 없이 수원에 오면 한 번쯤 들를 만한 곳",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.265249076094435,
+      "lng": 127.03773328597492,
+      "placeName": "효원공원 월화원",
+      "address": "경기 수원시 팔달구 인계동 1117",
+      "placeUrl": "http://place.map.kakao.com/18059279",
+      "kakaoCategory": "여행 > 공원"
+    },
+    {
+      "t": "03:14",
+      "sec": 194,
+      "name": "MOST 417",
+      "area": "안성시",
+      "q": [
+        "MOST 417",
+        "모스트417"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 자막 'Most 417 (안성시 원곡면 칠곡리)'",
+      "comment": "에펠탑 보며 수제버거 즐기기 좋고 한 번쯤 올 만함",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.0564847945965,
+      "lng": 127.169037732977,
+      "placeName": "모스트417 주차장",
+      "address": "경기 안성시 원곡면 칠곡리 17",
+      "placeUrl": "http://place.map.kakao.com/1020181431",
+      "kakaoCategory": "교통,수송 > 교통시설 > 주차장"
+    },
+    {
+      "t": "07:07",
+      "sec": 427,
+      "name": "이디오피아집",
+      "area": "춘천시",
+      "q": [
+        "이디오피아집",
+        "이디오피아 벳"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 자막 '이다오피아 벳 (춘천시 근화동)', 간판 '이디오피아집'",
+      "comment": "산미와 탄맛 없이 깔끔한 커피와 공지천 리버뷰",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.8736479782634,
+      "lng": 127.711274208495,
+      "placeName": "이디오피아집",
+      "address": "강원특별자치도 춘천시 이디오피아길 7",
+      "placeUrl": "http://place.map.kakao.com/12284831",
+      "kakaoCategory": "음식점 > 카페 > 커피전문점"
+    },
+    {
+      "t": "09:14",
+      "sec": 554,
+      "name": "해피초원목장",
+      "area": "춘천시",
+      "q": [
+        "해피초원목장"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 자막 '해피초원목장 (춘천시 사북면)'",
+      "comment": "포토존 오르는 길은 험난하나 가족 단위 방문에 좋음",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.97924946539749,
+      "lng": 127.69580670198465,
+      "placeName": "해피초원목장",
+      "address": "강원특별자치도 춘천시 사북면 춘화로 330-48",
+      "placeUrl": "http://place.map.kakao.com/18053886",
+      "kakaoCategory": "서비스,산업 > 축산업 > 농장,목장"
+    },
+    {
+      "t": "11:26",
+      "sec": 686,
+      "name": "산토리니",
+      "area": "춘천시",
+      "q": [
+        "산토리니",
+        "춘천 산토리니"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 자막 '산토리니 (춘천시 동면)'",
+      "comment": "젤라또 맛은 아쉽지만 춘천 시내 전망과 뷰가 좋음",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.89145249942764,
+      "lng": 127.77651329304513,
+      "placeName": "산토리니",
+      "address": "강원특별자치도 춘천시 동면 순환대로 1154-97",
+      "placeUrl": "http://place.map.kakao.com/8062956",
+      "kakaoCategory": "음식점 > 카페"
+    },
+    {
+      "t": "14:02",
+      "sec": 842,
+      "name": "김포 라베니체",
+      "area": "김포시",
+      "q": [
+        "라베니체 마치에비뉴",
+        "라베니체 수변공원"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 자막 '라베니체 (김포시 장기동)' 및 표지판 '라베니체 마치 에비뉴'",
+      "recommended": true,
+      "comment": "낭만적인 조명과 수변 산책로로 오늘 중 가장 만족함",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.6420297179209,
+      "lng": 126.678469232315,
+      "placeName": "라베니체 마치에비뉴 1차",
+      "address": "경기 김포시 김포한강2로23번길 10",
+      "placeUrl": "http://place.map.kakao.com/26481795",
+      "kakaoCategory": "가정,생활 > 상가,아케이드"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-17T01:06:43.715Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

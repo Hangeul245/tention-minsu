@@ -1,0 +1,191 @@
+{
+  "id": "DSSkzpwJ1sg",
+  "title": "기괴한 한강 여행. 한강이 시작되는 곳까지 따라가 봤습니다.",
+  "date": "2024-10-26",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/DSSkzpwJ1sg/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "01:06",
+      "sec": 66,
+      "name": "양화 한강공원",
+      "area": "영등포구",
+      "q": [
+        "양화한강공원"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 'AM 8:18 양화 한강공원'",
+      "comment": "한강 발원지 드라이브 출발 지점",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5378083426973,
+      "lng": 126.90293825104,
+      "placeName": "양화한강공원",
+      "address": "서울 영등포구 노들로 221",
+      "placeUrl": "http://place.map.kakao.com/8143124",
+      "kakaoCategory": "여행 > 공원"
+    },
+    {
+      "t": "03:11",
+      "sec": 191,
+      "name": "팔당빵집",
+      "area": "광주시",
+      "q": [
+        "팔당빵집"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제시된 후보들은 모두 광주시가 아닌 남양주·하남·양평 등에 위치해 있어 영상 속 '팔당빵집'과 일치하지 않는다",
+      "comment": "팔당호 전망이 좋고 단팥빵은 덜 달고 담백한 편",
+      "category": "food",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.4293941934863,
+      "lng": 127.255138719721,
+      "address": "경기 광주시",
+      "aiChecked": "2026-12-17T01:11:06.534Z"
+    },
+    {
+      "t": "06:14",
+      "sec": 374,
+      "name": "비내쉼터",
+      "area": "충주시",
+      "q": [
+        "비내쉼터"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 'PM 12:55 비내쉼터', 비내섬 표지석",
+      "comment": "비내섬 옆 쉼터에서 라면과 만두로 점심 식사",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.1106940516788,
+      "lng": 127.809605543645,
+      "placeName": "비내쉼터",
+      "address": "충북 충주시 앙성면 남한강변길 146",
+      "placeUrl": "http://place.map.kakao.com/24245727",
+      "kakaoCategory": "교통,수송 > 휴게소"
+    },
+    {
+      "t": "08:30",
+      "sec": 510,
+      "name": "월악나루 휴게소",
+      "area": "제천시",
+      "q": [
+        "월악나루 휴게소",
+        "월악선착장"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 카카오맵에 해당 이름과 정확히 일치하는 후보가 없어 확정할 수 없습니다.",
+      "comment": "충주호의 절경을 한눈에 감상할 수 있는 휴게소",
+      "category": "drive",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.1326577745505,
+      "lng": 128.19098500203,
+      "address": "충북 제천시",
+      "aiChecked": "2026-12-17T01:11:09.630Z"
+    },
+    {
+      "t": "10:25",
+      "sec": 625,
+      "name": "단양 남한강로",
+      "area": "단양군",
+      "q": [
+        "단양 남한강로",
+        "남한강로"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "지도 및 자막 '단양 - 남한강', '남한강로'",
+      "recommended": true,
+      "comment": "가로수와 강변 풍경이 예뻐 날씨 좋을 때 추천",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.02541244343524,
+      "lng": 128.3842678206712,
+      "placeName": "단양소백농협 하나로마트 가곡점",
+      "address": "충북 단양군 가곡면 남한강로 514",
+      "placeUrl": "http://place.map.kakao.com/12274151",
+      "kakaoCategory": "가정,생활 > 슈퍼마켓 > 대형슈퍼 > 하나로마트"
+    },
+    {
+      "t": "12:00",
+      "sec": 720,
+      "name": "정선 동강로 침수통제소",
+      "area": "정선군",
+      "q": [
+        "가수교",
+        "정선 동강로"
+      ],
+      "access": "restricted",
+      "confidence": 0.9,
+      "note": "표지판 '침수도로 통행 금지 정선군수', 가수리 방면 차단기",
+      "comment": "집중호우로 강이 범람해 도로 통제로 회차",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.26083443758429,
+      "lng": 128.6083559579404,
+      "placeName": "동강전망자연휴양림",
+      "address": "강원특별자치도 정선군 신동읍 동강로 916-212",
+      "placeUrl": "http://place.map.kakao.com/21426512",
+      "kakaoCategory": "여행 > 숙박 > 야영,캠핑장"
+    },
+    {
+      "t": "13:13",
+      "sec": 793,
+      "name": "정선아리랑시장",
+      "area": "정선군",
+      "q": [
+        "정선아리랑시장"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "자막 '정선군 정선로', 정선아리랑시장 골목 전경",
+      "comment": "정선 번화가에서 휴식 및 저녁 피자 포장",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.38038832769573,
+      "lng": 128.66521677926366,
+      "placeName": "정선아리랑시장",
+      "address": "강원특별자치도 정선군 정선읍 봉양7길 39",
+      "placeUrl": "http://place.map.kakao.com/26884701",
+      "kakaoCategory": "가정,생활 > 시장"
+    },
+    {
+      "t": "14:24",
+      "sec": 864,
+      "name": "검룡소 주차장",
+      "area": "태백시",
+      "q": [
+        "검룡소",
+        "검룡소 주차장"
+      ],
+      "access": "tour",
+      "confidence": 1,
+      "note": "자막 'PM 8:30 검룡소', 입산시간제한 안내판",
+      "comment": "한강 발원지로 야간 입산 통제라 주차장에서 마무리",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.2276003394815,
+      "lng": 128.924196772045,
+      "placeName": "검룡소",
+      "address": "강원특별자치도 태백시 창죽동 산 1-1",
+      "placeUrl": "http://place.map.kakao.com/10171013",
+      "kakaoCategory": "여행 > 관광,명소"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-17T01:11:09.630Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

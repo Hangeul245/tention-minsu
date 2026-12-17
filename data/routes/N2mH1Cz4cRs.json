@@ -1,0 +1,80 @@
+{
+  "id": "N2mH1Cz4cRs",
+  "title": "7,000억을 절약한 택배회사 운전법은 서울에서도 통할까요?",
+  "date": "2024-11-20",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/N2mH1Cz4cRs/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "01:46",
+      "sec": 106,
+      "name": "올림픽공원 사거리",
+      "area": "송파구",
+      "q": [
+        "올림픽공원사거리"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '올림픽공원 사거리에서 출발해서' 및 지도 화면",
+      "comment": "좌회전과 우회전 주행의 연비 비교 실험 출발 지점",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5165168411068,
+      "lng": 127.115969531705,
+      "placeName": "올림픽공원 남4문사거리",
+      "address": "서울 송파구 위례성대로 지하 29",
+      "placeUrl": "http://place.map.kakao.com/15141357",
+      "kakaoCategory": "교통,수송 > 도로시설 > 교차로"
+    },
+    {
+      "t": "05:18",
+      "sec": 318,
+      "name": "역삼로",
+      "area": "강남구",
+      "q": [
+        "역삼로"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 속 도로명 자막 '역삼로' 및 지도 화면",
+      "comment": "교통량이 많고 차로가 좁아 주행 변수가 많은 강남 주거 구간",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.49930420889,
+      "lng": 127.048397383795,
+      "placeName": "이마트 역삼점",
+      "address": "서울 강남구 역삼로 310",
+      "placeUrl": "http://place.map.kakao.com/8046653",
+      "kakaoCategory": "가정,생활 > 대형마트 > 이마트"
+    },
+    {
+      "t": "11:43",
+      "sec": 703,
+      "name": "매봉터널사거리",
+      "area": "강남구",
+      "q": [
+        "매봉터널사거리"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "지도 화면 속 출발지 표기 '매봉터널 사거리'",
+      "comment": "강남 한복판 나선형 배속 주행 코스의 출발지",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.4884194381484,
+      "lng": 127.049855775703,
+      "placeName": "매봉터널교차로",
+      "address": "서울 강남구 도곡동",
+      "placeUrl": "http://place.map.kakao.com/10335812",
+      "kakaoCategory": "교통,수송 > 도로시설 > 교차로"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-17T01:04:23.581Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

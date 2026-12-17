@@ -23,7 +23,9 @@
       "lng": 126.80796960766644,
       "placeName": "신안산대학교",
       "address": "경기 안산시 단원구 신안산대학로 135",
-      "placeUrl": "http://place.map.kakao.com/17084183"
+      "placeUrl": "http://place.map.kakao.com/17084183",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -40,7 +42,9 @@
       "lng": 127.28703287341366,
       "placeName": "봉안대교",
       "address": "경기 남양주시 조안면 능내리 518-95",
-      "placeUrl": "http://place.map.kakao.com/15240864"
+      "placeUrl": "http://place.map.kakao.com/15240864",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -57,7 +61,9 @@
       "lng": 127.402011910898,
       "placeName": "청평그린휴게소",
       "address": "경기 가평군 청평면 경춘로 530",
-      "placeUrl": "http://place.map.kakao.com/663205596"
+      "placeUrl": "http://place.map.kakao.com/663205596",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -75,7 +81,9 @@
       "lng": 127.495617447954,
       "placeName": "설악IC",
       "address": "경기 가평군 설악면 신천리",
-      "placeUrl": "http://place.map.kakao.com/7948783"
+      "placeUrl": "http://place.map.kakao.com/7948783",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -92,7 +100,9 @@
       "lng": 127.494710840944,
       "address": "경기 가평군 설악면",
       "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보가 없으며, 주변 지점(설악IC교차로, 군자숯불닭갈비)과 일치하는 정확한 교차로 정보를 찾을 수 없어 후보를 선택할 수 없음",
-      "aiChecked": "2026-12-02T03:08:51.168Z"
+      "aiChecked": "2026-12-02T03:08:51.168Z",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -112,7 +122,9 @@
       "placeUrl": "http://place.map.kakao.com/26777533",
       "confidence": 0.95,
       "note": "AI 검수: 영상에서 백두산 위치 꼭짓점으로 지정하여 방문한 군자숯불닭갈비는 강원특별자치도 춘천시 동산면 종자리로 148-6에 위치한 곳이 맞습니다.",
-      "aiChecked": "2026-12-02T03:08:59.573Z"
+      "aiChecked": "2026-12-02T03:08:59.573Z",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -130,7 +142,9 @@
       "lng": 128.186062853004,
       "placeName": "합강정휴게소",
       "address": "강원특별자치도 인제군 인제읍 설악로 2254",
-      "placeUrl": "http://place.map.kakao.com/23794918"
+      "placeUrl": "http://place.map.kakao.com/23794918",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -147,7 +161,9 @@
       "lng": 128.319742688786,
       "placeName": "기린 초등학교",
       "address": "강원특별자치도 인제군 기린면 기린로 76",
-      "placeUrl": "http://place.map.kakao.com/10212986"
+      "placeUrl": "http://place.map.kakao.com/10212986",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -165,7 +181,9 @@
       "lng": 128.17344091698,
       "placeName": "서석면체육공원",
       "address": "강원특별자치도 홍천군 서석면 풍암리 1074-16",
-      "placeUrl": "http://place.map.kakao.com/17384762"
+      "placeUrl": "http://place.map.kakao.com/17384762",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -183,7 +201,9 @@
       "lng": 128.096501327035,
       "placeName": "포동2리마을회관",
       "address": "강원특별자치도 횡성군 갑천면 청정로 151",
-      "placeUrl": "http://place.map.kakao.com/22731793"
+      "placeUrl": "http://place.map.kakao.com/22731793",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -200,7 +220,9 @@
       "lng": 127.702888707659,
       "placeName": "강천주유소",
       "address": "경기 여주시 강천면 강문로 460",
-      "placeUrl": "http://place.map.kakao.com/10127904"
+      "placeUrl": "http://place.map.kakao.com/10127904",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -217,7 +239,9 @@
       "lng": 127.925961035784,
       "address": "충북 충주시",
       "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 후보가 없고, 가야해물칼국수는 문천시에 있지만 영상에 표시된 지역은 충주시이므로 일치하는 후보가 없음",
-      "aiChecked": "2026-12-02T03:09:02.675Z"
+      "aiChecked": "2026-12-02T03:09:02.675Z",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -232,7 +256,9 @@
       "lng": 128.186771917242,
       "address": "경북 문경시",
       "note": "AI 검수: 정확한 장소 못 찾음 - 카카오맵에 후보가 없으며, 임마누엘교회는 문경시 내 특정 교회이므로 후보가 제공되지 않아 선택할 수 없음",
-      "aiChecked": "2026-12-02T03:09:04.424Z"
+      "aiChecked": "2026-12-02T03:09:04.424Z",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -250,7 +276,9 @@
       "lng": 128.1448311067946,
       "placeName": "경북대학교 상주캠퍼스",
       "address": "경북 상주시 경상대로 2559",
-      "placeUrl": "http://place.map.kakao.com/8187666"
+      "placeUrl": "http://place.map.kakao.com/8187666",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -267,7 +295,9 @@
       "lng": 128.116744806079,
       "placeName": "이디야커피 김천시청점",
       "address": "경북 김천시 시청로 107",
-      "placeUrl": "http://place.map.kakao.com/722987269"
+      "placeUrl": "http://place.map.kakao.com/722987269",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -284,7 +314,9 @@
       "lng": 128.3397630045098,
       "placeName": "구미교",
       "address": "경북 구미시 지산동 847-1",
-      "placeUrl": "http://place.map.kakao.com/8191744"
+      "placeUrl": "http://place.map.kakao.com/8191744",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -301,7 +333,9 @@
       "lng": 127.783438619236,
       "address": "충북 영동군",
       "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보에 월곡휴게소식당과 정확히 일치하는 항목이 없으므로 선택할 후보가 없습니다.",
-      "aiChecked": "2026-12-02T03:09:27.547Z"
+      "aiChecked": "2026-12-02T03:09:27.547Z",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -318,7 +352,9 @@
       "lng": 127.33174207715327,
       "placeName": "연석산",
       "address": "전북특별자치도 완주군 동상면 사봉리 산 144-15",
-      "placeUrl": "http://place.map.kakao.com/8000627"
+      "placeUrl": "http://place.map.kakao.com/8000627",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -335,7 +371,9 @@
       "lng": 127.32976457262953,
       "placeName": "대둔산케이블카",
       "address": "전북특별자치도 완주군 운주면 대둔산공원길 55",
-      "placeUrl": "http://place.map.kakao.com/10251979"
+      "placeUrl": "http://place.map.kakao.com/10251979",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -352,7 +390,9 @@
       "lng": 127.098734690891,
       "address": "충남 논산시",
       "note": "AI 검수: 정확한 장소 못 찾음 - 솔바람수변공원은 태안군에 존재하지만 입력된 지역이 논산시와 일치하지 않아 정확한 후보를 찾을 수 없음",
-      "aiChecked": "2026-12-02T03:09:29.724Z"
+      "aiChecked": "2026-12-02T03:09:29.724Z",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -369,7 +409,9 @@
       "lng": 127.42861910696047,
       "placeName": "신탄진역",
       "address": "대전 대덕구 신탄진로 807",
-      "placeUrl": "http://place.map.kakao.com/10604169"
+      "placeUrl": "http://place.map.kakao.com/10604169",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -387,7 +429,9 @@
       "lng": 127.131903704327,
       "placeName": "풍세교차로",
       "address": "충남 천안시 동남구 풍세면 보성리",
-      "placeUrl": "http://place.map.kakao.com/15139093"
+      "placeUrl": "http://place.map.kakao.com/15139093",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -405,7 +449,9 @@
       "lng": 126.966606154871,
       "placeName": "염치휴게소",
       "address": "충남 아산시 염치읍 아산로 724",
-      "placeUrl": "http://place.map.kakao.com/987606110"
+      "placeUrl": "http://place.map.kakao.com/987606110",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -422,7 +468,9 @@
       "lng": 127.01842114502008,
       "placeName": "윤보선대통령생가",
       "address": "충남 아산시 둔포면 해위길52번길 29",
-      "placeUrl": "http://place.map.kakao.com/8050939"
+      "placeUrl": "http://place.map.kakao.com/8050939",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -439,7 +487,9 @@
       "lng": 127.08192888052885,
       "placeName": "은실공원 (2026년 하반기 예정)",
       "address": "경기 평택시 세교동 산 86-1",
-      "placeUrl": "http://place.map.kakao.com/1292573482"
+      "placeUrl": "http://place.map.kakao.com/1292573482",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -457,7 +507,9 @@
       "lng": 127.073256170173,
       "placeName": "오산종합운동장",
       "address": "경기 오산시 경기동로 15",
-      "placeUrl": "http://place.map.kakao.com/10639059"
+      "placeUrl": "http://place.map.kakao.com/10639059",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     },
     {
       "t": "",
@@ -474,10 +526,14 @@
       "lng": 126.80796960766644,
       "placeName": "신안산대학교",
       "address": "경기 안산시 단원구 신안산대학로 135",
-      "placeUrl": "http://place.map.kakao.com/17084183"
+      "placeUrl": "http://place.map.kakao.com/17084183",
+      "comment": "한반도 일주의 출발점",
+      "category": "drive"
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-02T03:09:29.724Z",
-  "geoVersion": 2
+  "updatedAt": "2026-12-17T01:10:45.325Z",
+  "geoVersion": 2,
+  "enrichedAt": "2026-12-17T01:10:45.325Z",
+  "enrichVersion": 2
 }
