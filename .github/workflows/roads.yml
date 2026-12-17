@@ -1,0 +1,39 @@
+name: 국도 데이터 갱신
+
+on:
+  schedule:
+    - cron: "37 18 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-routes
+
+jobs:
+  roads:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: OpenStreetMap에서 국도 받기
+        run: npm run roads
+        env:
+          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+      - name: 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add public/national
+          git diff --cached --quiet && exit 0
+          git commit -m "국도 데이터 갱신"
+          git pull --rebase -X theirs origin main
+          git push
