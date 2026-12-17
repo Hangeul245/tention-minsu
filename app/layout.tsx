@@ -43,6 +43,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/picks" className="nav-link">
                 추천
               </Link>
+              <Link href="/national" className="nav-link">
+                국도
+              </Link>
             <a className="header-link" href={CHANNEL} target="_blank" rel="noreferrer">
               <svg className="icon-play" viewBox="0 0 24 24" aria-hidden="true">
                 <circle cx="12" cy="12" r="11" fill="currentColor" />

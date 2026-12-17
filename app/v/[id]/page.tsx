@@ -24,6 +24,9 @@ export default async function RoutePage({ params }: { params: Promise<{ id: stri
   const route = getRoute(id);
   if (!route) notFound();
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+  const text = `${route.title} ${route.tags.join(" ")}`;
+  const roadRefs = [...text.matchAll(/(\d+)\s*번\s*국도|국도\s*(?:제\s*)?(\d+)\s*호선/g)].map((m) => m[1] ?? m[2]);
+  const aboutRoads = roadRefs.length > 0 || /국도/.test(text);
 
   return (
     <div className="wrap">
@@ -44,6 +47,17 @@ export default async function RoutePage({ params }: { params: Promise<{ id: stri
           </a>
         </div>
       </div>
+      {aboutRoads && (
+        <div className="panel nat-promo" style={{ marginBottom: 18 }}>
+          <div>
+            <b>이 영상처럼 국도로만 달려보기</b>
+            <span>탈 국도 번호를 순서대로 고르면 그 국도만 따라가는 길안내를 만들어요.</span>
+          </div>
+          <Link className="btn btn-red" href={roadRefs.length ? `/national?roads=${[...new Set(roadRefs)].join(",")}` : "/national"}>
+            국도 경로 만들기
+          </Link>
+        </div>
+      )}
       <RouteView route={route} siteUrl={siteUrl} />
     </div>
   );

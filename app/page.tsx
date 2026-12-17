@@ -48,6 +48,10 @@ export default function Home() {
               <b>{pickCount}곳</b>
             </Link>
           )}
+          <Link href="/national" className="shortcut">
+            <span>국도 골라 달리기</span>
+            <b>1 → 3 → 5</b>
+          </Link>
           {CATEGORIES.filter((c) => catCount(c.id) > 0).map((c) => (
             <Link key={c.id} href={`/places?cat=${c.id}`} className="shortcut">
               <span>{c.label}</span>

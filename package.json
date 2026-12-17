@@ -12,7 +12,8 @@
     "check-new": "tsx crawler/check-new.ts",
     "verify": "tsx crawler/verify.ts",
     "enrich": "tsx crawler/enrich.ts",
-    "test:chapters": "tsx crawler/test-chapters.ts"
+    "test:chapters": "tsx crawler/test-chapters.ts",
+    "roads": "tsx crawler/national-roads.ts"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

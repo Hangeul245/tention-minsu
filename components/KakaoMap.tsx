@@ -20,13 +20,13 @@ export interface MapPoint {
 
 let loader: Promise<void> | null = null;
 
-function loadKakao(appKey: string): Promise<void> {
+export function loadKakao(appKey: string): Promise<void> {
   if (typeof window === "undefined") return Promise.reject();
   if (window.kakao?.maps?.LatLng) return Promise.resolve();
   if (!loader) {
     loader = new Promise((resolve, reject) => {
       const s = document.createElement("script");
-      s.src = `https://dapi.kakao.com/v2/maps/sdk.js?appkey=${appKey}&autoload=false`;
+      s.src = `https://dapi.kakao.com/v2/maps/sdk.js?appkey=${appKey}&autoload=false&libraries=services`;
       s.async = true;
       s.onload = () => window.kakao.maps.load(() => resolve());
       s.onerror = () => {
@@ -46,9 +46,11 @@ interface Props {
   /** 지도를 클릭했을 때 (검수 화면에서 좌표 찍기용) */
   onMapClick?: (lat: number, lng: number) => void;
   height?: number;
+  /** 지점을 잇는 직선 대신 이 선을 그린다 (국도 경로 등) */
+  path?: [number, number][];
 }
 
-export default function KakaoMap({ points, active, onSelect, onMapClick, height = 380 }: Props) {
+export default function KakaoMap({ points, active, onSelect, onMapClick, height = 380, path: linePath }: Props) {
   const box = useRef<HTMLDivElement>(null);
   const map = useRef<any>(null);
   const layers = useRef<any[]>([]);
@@ -93,11 +95,11 @@ export default function KakaoMap({ points, active, onSelect, onMapClick, height 
     const { maps } = window.kakao;
     layers.current.forEach((l) => l.setMap(null));
     layers.current = [];
-    if (!points.length) return;
+    if (!points.length && !linePath?.length) return;
 
     const path = points.map((p) => new maps.LatLng(p.lat, p.lng));
     const line = new maps.Polyline({
-      path,
+      path: linePath?.length ? linePath.map(([la, ln]) => new maps.LatLng(la, ln)) : path,
       strokeWeight: 4,
       strokeColor: "#e3262e",
       strokeOpacity: 0.7,
@@ -119,13 +121,19 @@ export default function KakaoMap({ points, active, onSelect, onMapClick, height 
       overlay.setMap(map.current);
       layers.current.push(overlay);
     });
-  }, [ready, points, active]);
+  }, [ready, points, active, linePath]);
 
   // 처음/지점 목록이 바뀌면 전체가 보이게
-  const signature = points.map((p) => `${p.lat},${p.lng}`).join("|");
+  const signature = points.map((p) => `${p.lat},${p.lng}`).join("|") + `|${linePath?.length ?? 0}`;
   useEffect(() => {
-    if (!ready || !map.current || !points.length) return;
+    if (!ready || !map.current || (!points.length && !linePath?.length)) return;
     const { maps } = window.kakao;
+    if (linePath?.length) {
+      const bounds = new maps.LatLngBounds();
+      linePath.forEach(([la, ln]) => bounds.extend(new maps.LatLng(la, ln)));
+      map.current.setBounds(bounds, 40, 40, 40, 40);
+      return;
+    }
     if (points.length === 1) {
       map.current.setCenter(new maps.LatLng(points[0].lat, points[0].lng));
       map.current.setLevel(7);
