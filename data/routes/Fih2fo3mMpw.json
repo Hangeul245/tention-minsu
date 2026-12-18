@@ -11,200 +11,594 @@
     {
       "t": "00:41",
       "sec": 41,
-      "name": "삼양 해안도로",
+      "name": "삼양해안도로",
       "area": "제주시",
       "q": [
-        "삼양해수욕장",
-        "삼양검은모래해변"
+        "삼양해안도로"
       ],
-      "access": "unknown",
-      "precision": "place",
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보에 삼양해안도로와 정확히 일치하는 항목이 없으므로 선택할 수 없습니다.",
+      "comment": "특징이 없어 일부러 찾아올 곳은 아님",
+      "category": "drive",
+      "precision": "area",
       "status": "auto",
-      "lat": 33.5258670153237,
-      "lng": 126.585537319057,
-      "placeName": "삼양해수욕장",
-      "address": "제주특별자치도 제주시 삼양이동 1960-4",
-      "placeUrl": "http://place.map.kakao.com/7934984"
+      "lat": 33.4995342411967,
+      "lng": 126.531171087132,
+      "address": "제주특별자치도 제주시",
+      "aiChecked": "2026-12-18T23:18:45.742Z"
     },
     {
-      "t": "00:53",
-      "sec": 53,
-      "name": "용담-이호 해안도로",
+      "t": "00:51",
+      "sec": 51,
+      "name": "용담이호해안도로",
       "area": "제주시",
       "q": [
-        "용담해안도로",
-        "이호테우해수욕장"
+        "용담이호해안도로"
       ],
-      "access": "unknown",
-      "precision": "place",
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보 목록에 영상에 나온 '용담이호해안도로'와 정확히 일치하는 위치가 없으며, 이름이 비슷한 다른 도로도 확인되지 않음",
+      "recommended": true,
+      "comment": "흐린 날에도 절경이고 운전하기 좋음",
+      "category": "drive",
+      "precision": "area",
       "status": "auto",
-      "lat": 33.5158270736255,
-      "lng": 126.50956060325,
-      "placeName": "용담해안도로",
-      "address": "제주특별자치도 제주시 용담삼동 496",
-      "placeUrl": "http://place.map.kakao.com/8013248"
+      "lat": 33.4995342411967,
+      "lng": 126.531171087132,
+      "address": "제주특별자치도 제주시",
+      "aiChecked": "2026-12-18T23:18:47.930Z"
     },
     {
-      "t": "02:43",
-      "sec": 163,
-      "name": "귀덕 해안도로",
+      "t": "01:30",
+      "sec": 90,
+      "name": "바이러닉 에스프레소바 제주점",
+      "area": "제주시",
+      "q": [
+        "바이러닉 에스프레소바 제주점",
+        "BYRONIC"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "건물 외벽 BYRONIC 간판, 좌상단 '바이러닉 카페'",
+      "comment": "뷰는 멋지지만 음료는 취향이 아니었음",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.497676048755466,
+      "lng": 126.444568559144,
+      "placeName": "바이러닉 에스프레소바 제주도점",
+      "address": "제주특별자치도 제주시 테우해안로 96",
+      "placeUrl": "http://place.map.kakao.com/1265114317",
+      "kakaoCategory": "음식점 > 카페"
+    },
+    {
+      "t": "02:04",
+      "sec": 124,
+      "name": "하귀애월해안도로",
+      "area": "애월읍",
+      "q": [
+        "하귀애월해안도로",
+        "애월해안로"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "좌상단 '하귀애월해안도로(7대 도로)', 고내리 표지석",
+      "recommended": true,
+      "comment": "휴양지 느낌 살아나고 제주도다운 도로",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.4781232943703,
+      "lng": 126.36867872098,
+      "placeName": "애월해안도로",
+      "address": "제주특별자치도 제주시 애월읍 신엄리 2719-3",
+      "placeUrl": "http://place.map.kakao.com/11889968",
+      "kakaoCategory": "여행 > 관광,명소 > 드라이브코스"
+    },
+    {
+      "t": "02:42",
+      "sec": 162,
+      "name": "귀덕해안도로",
       "area": "한림읍",
       "q": [
-        "귀덕리",
-        "귀덕"
+        "귀덕해안도로",
+        "한림해안로"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "좌상단 '귀덕해안도로', 풍력발전기 뷰",
+      "recommended": true,
+      "comment": "제주도스러움이 묻어나고 바다가 가까워 최고",
+      "category": "drive",
       "precision": "place",
       "status": "auto",
       "lat": 33.4439890305215,
       "lng": 126.287459086914,
       "placeName": "귀덕해안도로",
       "address": "제주특별자치도 제주시 한림읍 한림해안로 738",
-      "placeUrl": "http://place.map.kakao.com/26142595"
+      "placeUrl": "http://place.map.kakao.com/26142595",
+      "kakaoCategory": "여행 > 관광,명소 > 드라이브코스"
     },
     {
-      "t": "04:40",
-      "sec": 280,
-      "name": "협재 & 금능 해수욕장",
+      "t": "03:27",
+      "sec": 207,
+      "name": "비올레제주",
+      "area": "한림읍",
+      "q": [
+        "비올레제주"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "수제돈가스 비올레제주 간판(064-796-6794), 좌상단 자막",
+      "recommended": true,
+      "comment": "겉바속촉 모닝빵과 부드러운 돈가스 맛집",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.4042529684033,
+      "lng": 126.253505686538,
+      "placeName": "비올레제주",
+      "address": "제주특별자치도 제주시 한림읍 한림로 510",
+      "placeUrl": "http://place.map.kakao.com/25771593",
+      "kakaoCategory": "음식점 > 양식"
+    },
+    {
+      "t": "04:39",
+      "sec": 279,
+      "name": "협재해수욕장",
       "area": "한림읍",
       "q": [
         "협재해수욕장",
         "금능해수욕장"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "좌상단 '협재해수욕장', '금능해수욕장입구' 표지판",
+      "comment": "흐린 날에도 바닷물 색깔이 예쁨",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 33.394314495016246,
       "lng": 126.23965234966808,
       "placeName": "협재해수욕장",
       "address": "제주특별자치도 제주시 한림읍 협재리",
-      "placeUrl": "http://place.map.kakao.com/8159415"
+      "placeUrl": "http://place.map.kakao.com/8159415",
+      "kakaoCategory": "여행 > 관광,명소 > 해수욕장,해변"
     },
     {
       "t": "05:09",
       "sec": 309,
-      "name": "신창 풍차 해안도로",
+      "name": "신창풍차해안도로",
       "area": "한경면",
       "q": [
-        "신창풍차해안도로",
-        "신창리"
+        "신창풍차해안도로"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "좌상단 '신창풍차해안도로', 거대 풍차 전경",
+      "comment": "거대 풍차와 제주의 자연을 느끼기 좋음",
+      "category": "drive",
       "precision": "place",
       "status": "auto",
       "lat": 33.343081026740045,
       "lng": 126.17420604655737,
       "placeName": "신창풍차해안도로",
       "address": "제주특별자치도 제주시 한경면 신창리 1322-1",
-      "placeUrl": "http://place.map.kakao.com/26239274"
+      "placeUrl": "http://place.map.kakao.com/26239274",
+      "kakaoCategory": "여행 > 관광,명소 > 드라이브코스"
     },
     {
-      "t": "06:46",
-      "sec": 406,
-      "name": "송악산",
+      "t": "06:09",
+      "sec": 369,
+      "name": "노을해안로",
       "area": "대정읍",
       "q": [
-        "송악산"
+        "노을해안로"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 0.9,
+      "note": "대사 '노을 해안로에 잠깐 내려가지고 일몰 보고 있어요', 내비 '서귀포시 최남단해안로'",
+      "comment": "서쪽이라 노을이 예쁘고 분위기 좋음",
+      "category": "drive",
       "precision": "place",
       "status": "auto",
-      "lat": 33.19908293934712,
-      "lng": 126.28979142753593,
-      "placeName": "송악산",
-      "address": "제주특별자치도 서귀포시 대정읍 상모리 산 2",
-      "placeUrl": "http://place.map.kakao.com/7956367"
+      "lat": 33.24874652415152,
+      "lng": 126.20035036960017,
+      "placeName": "CU 서귀영락해안도로점",
+      "address": "제주특별자치도 서귀포시 대정읍 노을해안로 288",
+      "placeUrl": "http://place.map.kakao.com/1338054043",
+      "kakaoCategory": "가정,생활 > 편의점 > CU"
+    },
+    {
+      "t": "06:43",
+      "sec": 403,
+      "name": "송악산 주차장",
+      "area": "대정읍",
+      "q": [
+        "송악산 주차장",
+        "송악산"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "좌상단 자막 '송악산', 송악산 표지석, 상가 및 공중화장실",
+      "recommended": true,
+      "comment": "화장실 깨끗하고 편의시설 많아 차박하기 적당",
+      "category": "stay",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.20627485886581,
+      "lng": 126.2897387164746,
+      "placeName": "송악산 주차장",
+      "address": "제주특별자치도 서귀포시 대정읍 상모리 4165-123",
+      "placeUrl": "http://place.map.kakao.com/20580671",
+      "kakaoCategory": "교통,수송 > 교통시설 > 주차장"
+    },
+    {
+      "t": "08:16",
+      "sec": 496,
+      "name": "송악산 둘레길",
+      "area": "대정읍",
+      "q": [
+        "송악산 둘레길",
+        "송악산 전망대"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "좌상단 '송악산', 둘레길 산책 및 마라도 조망 전망대",
+      "recommended": true,
+      "comment": "마라도와 시원한 해안이 한눈에 내려다보임",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.1968232389213,
+      "lng": 126.293075154019,
+      "placeName": "송악산둘레길",
+      "address": "제주특별자치도 서귀포시 대정읍 상모리",
+      "placeUrl": "http://place.map.kakao.com/1143416302",
+      "kakaoCategory": "여행 > 관광,명소 > 도보여행 > 둘레길"
     },
     {
       "t": "09:03",
       "sec": 543,
-      "name": "사계 해안도로",
+      "name": "사계해안도로",
       "area": "안덕면",
       "q": [
-        "사계해변",
-        "사계리"
+        "사계해안도로",
+        "형제해안로"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "좌상단 '사계해안도로(7대 도로)', 산방산 앞 도로",
+      "recommended": true,
+      "comment": "산방산의 위엄이 멋진 강렬한 인상의 도로",
+      "category": "drive",
       "precision": "place",
       "status": "auto",
-      "lat": 33.2286582703756,
-      "lng": 126.3085978558,
-      "placeName": "사계해변",
+      "lat": 33.2167542093081,
+      "lng": 126.293352563779,
+      "placeName": "형제해안도로",
       "address": "제주특별자치도 서귀포시 안덕면 사계리",
-      "placeUrl": "http://place.map.kakao.com/11055702"
+      "placeUrl": "http://place.map.kakao.com/7914554",
+      "kakaoCategory": "여행 > 관광,명소 > 드라이브코스"
     },
     {
-      "t": "12:31",
-      "sec": 751,
+      "t": "10:02",
+      "sec": 602,
+      "name": "제주예래두루치기",
+      "area": "서귀포시",
+      "q": [
+        "제주예래두루치기",
+        "예래두루치기"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "간판 'Jeju 예래 두루치기'",
+      "comment": "사장님의 따뜻한 정과 함께 든든히 식사함",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.26595314686975,
+      "lng": 126.37189676274258,
+      "placeName": "달팽이식당",
+      "address": "제주특별자치도 서귀포시 안덕면 일주서로 1322-3",
+      "placeUrl": "http://place.map.kakao.com/18722401",
+      "kakaoCategory": "음식점 > 한식 > 육류,고기 > 불고기,두루치기"
+    },
+    {
+      "t": "10:54",
+      "sec": 654,
+      "name": "카페 스르륵",
+      "area": "서귀포시",
+      "q": [
+        "카페스르륵",
+        "스르륵"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "좌상단 자막 '제주카페스르륵', 통창 오션뷰",
+      "recommended": true,
+      "comment": "통창 뷰가 아름답고 다른 세상에 온 느낌",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.2322645302471,
+      "lng": 126.463259298039,
+      "placeName": "제주카페스르륵",
+      "address": "제주특별자치도 서귀포시 말질로 428",
+      "placeUrl": "http://place.map.kakao.com/825892805",
+      "kakaoCategory": "음식점 > 카페 > 커피전문점"
+    },
+    {
+      "t": "11:35",
+      "sec": 695,
+      "name": "남태해안로",
+      "area": "남원읍",
+      "q": [
+        "남태해안로"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "좌상단 자막 '남태해안로', 야자수와 탁 트인 바다",
+      "recommended": true,
+      "comment": "날씨 좋을 때 달리면 환상적인 해안도로",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.2751034116361,
+      "lng": 126.709252486264,
+      "placeName": "로빙화",
+      "address": "제주특별자치도 서귀포시 남원읍 남태해안로 13",
+      "placeUrl": "http://place.map.kakao.com/1658038483",
+      "kakaoCategory": "음식점 > 양식"
+    },
+    {
+      "t": "12:30",
+      "sec": 750,
       "name": "섭지코지",
       "area": "성산읍",
       "q": [
+        "섭지코지 주차장",
         "섭지코지"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "좌상단 '섭지코지', 유료 주차장 차단기 통과",
+      "recommended": true,
+      "comment": "탁 트인 들판과 바다 뷰가 무척 아름다움",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
-      "lat": 33.4239380655993,
-      "lng": 126.930609241011,
-      "placeName": "섭지코지",
-      "address": "제주특별자치도 서귀포시 성산읍 섭지코지로 107",
-      "placeUrl": "http://place.map.kakao.com/8413659"
+      "lat": 33.423825319344814,
+      "lng": 126.92893843262952,
+      "placeName": "휘닉스제주섭지코지 주차장1",
+      "address": "제주특별자치도 서귀포시 성산읍 고성리 62-3",
+      "placeUrl": "http://place.map.kakao.com/17583458",
+      "kakaoCategory": "교통,수송 > 교통시설 > 주차장"
     },
     {
-      "t": "13:45",
-      "sec": 825,
+      "t": "13:13",
+      "sec": 793,
+      "name": "민트카페",
+      "area": "성산읍",
+      "q": [
+        "휘닉스제주 아일랜드 민트카페",
+        "민트카페"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "섭지코지 글라스하우스 건물, 'BAKERY CAFE' 간판, 등대 조망",
+      "recommended": true,
+      "comment": "섭지코지와 등대가 한눈에 보이는 통창 뷰",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.37662089566423,
+      "lng": 126.8768459404091,
+      "placeName": "신산리마을카페",
+      "address": "제주특별자치도 서귀포시 성산읍 환해장성로 33",
+      "placeUrl": "http://place.map.kakao.com/26944414",
+      "kakaoCategory": "음식점 > 카페"
+    },
+    {
+      "t": "13:35",
+      "sec": 815,
       "name": "성산일출봉",
       "area": "성산읍",
       "q": [
         "성산일출봉"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "좌상단 '성산일출봉', 정상 표지목까지 등반",
+      "recommended": true,
+      "comment": "올라가긴 힘들지만 정상에서 내려다보는 풍경 최고",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 33.4591349705437,
       "lng": 126.940537521366,
       "placeName": "성산일출봉",
       "address": "제주특별자치도 서귀포시 성산읍 성산리 78",
-      "placeUrl": "http://place.map.kakao.com/25285071"
+      "placeUrl": "http://place.map.kakao.com/25285071",
+      "kakaoCategory": "여행 > 관광,명소 > 산봉우리"
+    },
+    {
+      "t": "14:36",
+      "sec": 876,
+      "name": "종달리해안도로",
+      "area": "구좌읍",
+      "q": [
+        "종달리해안도로",
+        "종달해맞이해안로"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "좌상단 자막 '종달리해안도로', 노을 지는 해안도로",
+      "comment": "잔잔한 분위기에 노을빛이 너무 예쁨",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.482606197147,
+      "lng": 126.901735659408,
+      "placeName": "종달리해안도로",
+      "address": "제주특별자치도 제주시 구좌읍 종달리 630-1",
+      "placeUrl": "http://place.map.kakao.com/12706219",
+      "kakaoCategory": "여행 > 관광,명소 > 드라이브코스"
+    },
+    {
+      "t": "16:14",
+      "sec": 974,
+      "name": "월정리해안도로",
+      "area": "구좌읍",
+      "q": [
+        "월정리해안도로",
+        "월정리해수욕장"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "좌상단 자막 '월정리해안도로(7대도로)', '월정리해수욕장' 조형물",
+      "recommended": true,
+      "comment": "바람개비, 인프라, 돌담이 조화로운 제주 최고 해안도로",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.5560830156654,
+      "lng": 126.795504446938,
+      "placeName": "월정리해안도로",
+      "address": "제주특별자치도 제주시 구좌읍 월정리 652-4",
+      "placeUrl": "http://place.map.kakao.com/832267635",
+      "kakaoCategory": "여행 > 관광,명소 > 드라이브코스"
+    },
+    {
+      "t": "17:31",
+      "sec": 1051,
+      "name": "함덕해수욕장",
+      "area": "조천읍",
+      "q": [
+        "함덕해수욕장"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "좌상단 자막 '함덕해수욕장', 에메랄드빛 바다와 백사장",
+      "recommended": true,
+      "comment": "맑은 날 에메랄드빛 바다색이 환상적인 곳",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.5430615661113,
+      "lng": 126.669238934013,
+      "placeName": "함덕해수욕장",
+      "address": "제주특별자치도 제주시 조천읍 조함해안로 525",
+      "placeUrl": "http://place.map.kakao.com/8148451",
+      "kakaoCategory": "여행 > 관광,명소 > 해수욕장,해변"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-18T23:18:47.930Z",
+  "geoVersion": 2,
+  "chapters": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "title": "제주도 100시간 드라이브 미션 공개 및 해안도로 순위 산정 기준 설명"
+    },
+    {
+      "t": "00:41",
+      "sec": 41,
+      "title": "삼양 해안도로"
+    },
+    {
+      "t": "00:53",
+      "sec": 53,
+      "title": "용담-이호 해안도로"
+    },
+    {
+      "t": "01:31",
+      "sec": 91,
+      "title": "초고가 카페 음료로 기분 전환 시도"
+    },
+    {
+      "t": "02:20",
+      "sec": 140,
+      "title": "제주 한 달 살기의 추억이 깃든 장소 방문"
+    },
+    {
+      "t": "02:43",
+      "sec": 163,
+      "title": "귀덕 해안도로"
+    },
+    {
+      "t": "03:28",
+      "sec": 208,
+      "title": "길거리 맛집 발견"
+    },
+    {
+      "t": "04:40",
+      "sec": 280,
+      "title": "협재 & 금능 해수욕장"
+    },
+    {
+      "t": "05:09",
+      "sec": 309,
+      "title": "신창 풍차 해안도로"
+    },
+    {
+      "t": "06:09",
+      "sec": 369,
+      "title": "노을 해안로에서 마주한 환상적인 일몰과 긴박한 차박지 찾기"
+    },
+    {
+      "t": "06:46",
+      "sec": 406,
+      "title": "첫 번째 차박: 송학산 무료 주차장"
+    },
+    {
+      "t": "08:17",
+      "sec": 497,
+      "title": "송학산 둘레길 산책"
+    },
+    {
+      "t": "09:03",
+      "sec": 543,
+      "title": "사계 해안도로"
+    },
+    {
+      "t": "10:00",
+      "sec": 600,
+      "title": "혼밥 도전"
+    },
+    {
+      "t": "12:31",
+      "sec": 751,
+      "title": "섭지코지"
+    },
+    {
+      "t": "13:45",
+      "sec": 825,
+      "title": "성산일출봉"
     },
     {
       "t": "14:35",
       "sec": 875,
-      "name": "종달리 해변 도로",
-      "area": "구좌읍",
-      "q": [
-        "종달리"
-      ],
-      "access": "unknown",
-      "precision": "place",
-      "status": "auto",
-      "lat": 33.46427438809239,
-      "lng": 126.83652239658699,
-      "placeName": "제주레일바이크",
-      "address": "제주특별자치도 제주시 구좌읍 용눈이오름로 641",
-      "placeUrl": "http://place.map.kakao.com/21777957"
+      "title": "종달리 해변 도로"
+    },
+    {
+      "t": "14:55",
+      "sec": 895,
+      "title": "두 번째 차박"
     },
     {
       "t": "16:13",
       "sec": 973,
-      "name": "월정리 해안도로",
-      "area": "구좌읍",
-      "q": [
-        "월정리해수욕장",
-        "월정리해변",
-        "월정리"
-      ],
-      "access": "unknown",
-      "precision": "place",
-      "status": "auto",
-      "lat": 33.556469394054,
-      "lng": 126.795805057888,
-      "placeName": "월정리해수욕장",
-      "address": "제주특별자치도 제주시 구좌읍 월정리 33-3",
-      "placeUrl": "http://place.map.kakao.com/17600274"
+      "title": "월정리 해안도로"
+    },
+    {
+      "t": "18:02",
+      "sec": 1082,
+      "title": "여정의 마무리"
     }
   ],
-  "source": "curated",
-  "updatedAt": "2026-12-02T02:08:24.553Z",
-  "geoVersion": 2
+  "enrichedAt": "2026-12-18T23:14:13.513Z",
+  "enrichVersion": 2
 }

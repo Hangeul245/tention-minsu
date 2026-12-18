@@ -11,108 +11,159 @@
     {
       "t": "00:36",
       "sec": 36,
-      "name": "안산휴게소 (영동고속도로)",
+      "name": "안산휴게소",
       "area": "안산시",
       "q": [
         "안산휴게소"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "00:39 안산휴게소 진입 표지판 및 건물 외관",
+      "recommended": true,
+      "comment": "디자인과 실용성을 모두 잡은 세련된 휴게소",
+      "category": "drive",
       "precision": "place",
       "status": "auto",
       "lat": 37.3511829729205,
       "lng": 126.818641332338,
       "placeName": "안산휴게소 양방향",
       "address": "경기 안산시 단원구 영동고속도로 15",
-      "placeUrl": "http://place.map.kakao.com/2118593899"
+      "placeUrl": "http://place.map.kakao.com/2118593899",
+      "kakaoCategory": "교통,수송 > 휴게소 > 고속도로휴게소"
     },
     {
       "t": "07:44",
       "sec": 464,
-      "name": "옥산휴게소",
-      "area": "옥산면",
+      "name": "옥산휴게소 (부산방향)",
+      "area": "청주시",
       "q": [
-        "옥산휴게소"
+        "옥산휴게소 부산방향"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "07:43 건물 외관 간판 '옥산휴게소'",
+      "comment": "소박하지만 필요한 시설이 다 갖춰진 휴게소",
+      "category": "food",
       "precision": "place",
       "status": "auto",
       "lat": 36.6576720529966,
       "lng": 127.36977697969643,
       "placeName": "옥산휴게소 부산방향",
       "address": "충북 청주시 흥덕구 옥산면 경부고속도로 309",
-      "placeUrl": "http://place.map.kakao.com/11187503"
+      "placeUrl": "http://place.map.kakao.com/11187503",
+      "kakaoCategory": "교통,수송 > 휴게소 > 고속도로휴게소"
     },
     {
       "t": "09:12",
       "sec": 552,
-      "name": "추풍령휴게소",
-      "area": "추풍령면",
+      "name": "추풍령휴게소 (부산방향)",
+      "area": "김천시",
       "q": [
-        "추풍령휴게소"
+        "추풍령휴게소 부산방향"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "09:12 '추풍령테마파크' 입구 표지판",
+      "comment": "테마파크와 산책로가 조성된 가족형 휴게소",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
-      "lat": 36.2106057003962,
-      "lng": 127.98863599848,
-      "placeName": "추풍령졸음쉼터 부산방향",
-      "address": "충북 영동군 추풍령면 추풍령리 604-2",
-      "placeUrl": "http://place.map.kakao.com/452319256"
+      "lat": 36.2003794065192,
+      "lng": 128.000337604659,
+      "placeName": "추풍령휴게소 부산방향",
+      "address": "경북 김천시 봉산면 경부고속도로 213",
+      "placeUrl": "http://place.map.kakao.com/26032213",
+      "kakaoCategory": "교통,수송 > 휴게소 > 고속도로휴게소"
     },
     {
       "t": "09:48",
       "sec": 588,
       "name": "경부고속도로 준공기념탑",
-      "area": "추풍령면",
+      "area": "김천시",
       "q": [
-        "경부고속도로 준공기념탑",
-        "준공기념탑"
+        "경부고속도로 준공기념탑"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "09:59 '경부고속도로 준공기념탑' 비석 및 탑 외관",
+      "comment": "웅장한 탑 높이와 '하면 된다' 문구가 인상적",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 36.2011387556389,
       "lng": 128.002530984361,
-      "address": "경북 김천시 봉산면 광천리 산 178-6",
       "placeName": "서울부산간고속도로 준공기념탑",
+      "address": "경북 김천시 봉산면 광천리 산 178-6",
       "placeUrl": "http://place.map.kakao.com/1767089486",
-      "confidence": 1,
-      "note": "AI 검수: 영상 속 '준공 50주년 기념비'와 특징적인 탑 모양은 경북 김천시 봉산면 광천리에 위치한 '서울부산간고속도로 준공기념탑'과 정확히 일치합니다.",
-      "aiChecked": "2026-12-02T03:09:39.131Z"
+      "kakaoCategory": "여행 > 관광,명소 > 문화유적 > 탑,비석"
     },
     {
       "t": "12:02",
       "sec": 722,
-      "name": "경주휴게소",
+      "name": "경주휴게소 (부산방향)",
       "area": "경주시",
       "q": [
-        "경주휴게소"
+        "경주휴게소 부산방향"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "12:03 경주휴게소 전통 기와 외관 및 한우육회물회 메뉴판",
+      "recommended": true,
+      "comment": "한우육회물회가 매우 훌륭하고 경주다운 분위기",
+      "category": "food",
       "precision": "place",
       "status": "auto",
       "lat": 35.723736057312955,
       "lng": 129.19236077712694,
       "placeName": "경주휴게소 부산방향",
       "address": "경북 경주시 내남면 경부고속도로 59",
-      "placeUrl": "http://place.map.kakao.com/8178612"
+      "placeUrl": "http://place.map.kakao.com/8178612",
+      "kakaoCategory": "교통,수송 > 휴게소 > 고속도로휴게소"
+    },
+    {
+      "t": "14:49",
+      "sec": 889,
+      "name": "밀양영남루휴게소",
+      "area": "밀양시",
+      "q": [
+        "밀양영남루휴게소"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "14:49 건물 상단 간판 '밀양영남루휴게소'",
+      "comment": "아름다운 조경과 인테리어가 돋보이는 신상 휴게소",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.4894626366948,
+      "lng": 128.664304107767,
+      "placeName": "밀양영남루휴게소 울산방향",
+      "address": "경남 밀양시 무안면 함양울산고속도로 88",
+      "placeUrl": "http://place.map.kakao.com/134063329",
+      "kakaoCategory": "교통,수송 > 휴게소 > 고속도로휴게소"
     },
     {
       "t": "16:08",
       "sec": 968,
-      "name": "문경휴게소",
+      "name": "문경휴게소 (양평방향)",
       "area": "문경시",
       "q": [
-        "문경휴게소"
+        "문경휴게소 양평방향"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "16:04 건물 외관 간판 '문경휴게소 (양평방향)'",
+      "recommended": true,
+      "comment": "따뜻한 우드톤 인테리어와 산책로가 인상적",
+      "category": "drive",
       "precision": "place",
       "status": "auto",
-      "lat": 36.620680449887,
-      "lng": 128.149820411221,
-      "placeName": "문경휴게소 창원방향",
-      "address": "경북 문경시 중부내륙고속도로 173",
-      "placeUrl": "http://place.map.kakao.com/11426713"
+      "lat": 36.62068092222135,
+      "lng": 128.1525692209697,
+      "placeName": "문경휴게소 양평방향",
+      "address": "경북 문경시 중부내륙고속도로 174",
+      "placeUrl": "http://place.map.kakao.com/7875574",
+      "kakaoCategory": "교통,수송 > 휴게소 > 고속도로휴게소"
     },
     {
       "t": "17:15",
@@ -120,72 +171,238 @@
       "name": "덕평자연휴게소",
       "area": "이천시",
       "q": [
-        "덕평자연휴게소",
-        "덕평휴게소"
+        "덕평자연휴게소"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "17:17 건물 간판 '덕평자연휴게소'",
+      "comment": "예쁜 정원과 쇼핑몰이 자리한 초대형 휴게소",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 37.241339424505625,
       "lng": 127.3898467270533,
       "placeName": "덕평자연휴게소 양방향",
       "address": "경기 이천시 마장면 덕이로154번길 287-76",
-      "placeUrl": "http://place.map.kakao.com/8256624"
+      "placeUrl": "http://place.map.kakao.com/8256624",
+      "kakaoCategory": "교통,수송 > 휴게소 > 고속도로휴게소"
     },
     {
       "t": "21:25",
       "sec": 1285,
-      "name": "죽전휴게소",
-      "area": "수지구",
+      "name": "죽전휴게소 (서울방향)",
+      "area": "용인시",
       "q": [
-        "죽전휴게소"
+        "죽전휴게소 서울방향"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "21:25 도로 이정표 '죽전'",
+      "comment": "기능에 충실하고 국밥이 유명한 고전적 휴게소",
+      "category": "food",
       "precision": "place",
       "status": "auto",
       "lat": 37.3324026187663,
       "lng": 127.104776752218,
       "placeName": "죽전휴게소 서울방향",
       "address": "경기 용인시 수지구 경부고속도로 400",
-      "placeUrl": "http://place.map.kakao.com/11426785"
+      "placeUrl": "http://place.map.kakao.com/11426785",
+      "kakaoCategory": "교통,수송 > 휴게소 > 고속도로휴게소"
     },
     {
       "t": "23:07",
       "sec": 1387,
-      "name": "마장휴게소",
-      "area": "마장면",
+      "name": "마장프리미엄휴게소",
+      "area": "이천시",
       "q": [
-        "마장휴게소",
-        "이천마장휴게소"
+        "마장프리미엄휴게소"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "23:07 도로 간판 '마장'",
+      "comment": "드론 축구장과 오락실이 갖춰진 이색 문화공간",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 37.2631722179583,
       "lng": 127.407322496615,
       "placeName": "마장프리미엄휴게소 하남방향",
       "address": "경기 이천시 마장면 중부고속도로 82",
-      "placeUrl": "http://place.map.kakao.com/19357044"
+      "placeUrl": "http://place.map.kakao.com/19357044",
+      "kakaoCategory": "교통,수송 > 휴게소 > 고속도로휴게소"
     },
     {
       "t": "27:42",
       "sec": 1662,
       "name": "처인휴게소",
-      "area": "처인구",
+      "area": "용인시",
       "q": [
         "처인휴게소"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "27:31 '처인' 이정표 및 미래지향적 원형 디자인 건물",
+      "recommended": true,
+      "comment": "압도적인 원형 건축과 최고 수준의 편의시설",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 37.34031346575175,
       "lng": 127.22033897679161,
       "placeName": "처인휴게소 양방향",
       "address": "경기 용인시 처인구 모현읍 곡현로619번길 36",
-      "placeUrl": "http://place.map.kakao.com/1786522318"
+      "placeUrl": "http://place.map.kakao.com/1786522318",
+      "kakaoCategory": "교통,수송 > 휴게소 > 고속도로휴게소"
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-02T03:09:39.132Z",
-  "geoVersion": 2
+  "updatedAt": "2026-12-18T23:18:39.980Z",
+  "geoVersion": 2,
+  "chapters": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "title": "고속도로 100시간 생존 챌린지 시작 및 규칙 설명"
+    },
+    {
+      "t": "00:36",
+      "sec": 36,
+      "title": "영동고속도로 안산 휴게소 도착 (첫 번째 거점)",
+      "region": "Day 1"
+    },
+    {
+      "t": "00:57",
+      "sec": 57,
+      "title": "루틴 1: 체중 측정 및 건강 관리 다짐",
+      "region": "Day 1"
+    },
+    {
+      "t": "01:45",
+      "sec": 105,
+      "title": "루틴 2: 하루 15,000보 걷기 도전",
+      "region": "Day 1"
+    },
+    {
+      "t": "03:30",
+      "sec": 210,
+      "title": "안마 의자로 피로 회복하기",
+      "region": "Day 1"
+    },
+    {
+      "t": "04:53",
+      "sec": 293,
+      "title": "첫 번째 스탬프 획득",
+      "region": "Day 1"
+    },
+    {
+      "t": "06:18",
+      "sec": 378,
+      "title": "구독자와의 깜짝 만남 및 안산 휴게소 출발",
+      "region": "Day 2"
+    },
+    {
+      "t": "07:44",
+      "sec": 464,
+      "title": "경부고속도로 옥산 휴게소 도착",
+      "region": "Day 2"
+    },
+    {
+      "t": "09:12",
+      "sec": 552,
+      "title": "추풍령휴게소 탐방 (반려견 놀이터 및 테마파크)",
+      "region": "Day 2"
+    },
+    {
+      "t": "09:48",
+      "sec": 588,
+      "title": "경부고속도로 준공 기념탑 방문",
+      "region": "Day 2"
+    },
+    {
+      "t": "11:05",
+      "sec": 665,
+      "title": "55시간 경과",
+      "region": "Day 3"
+    },
+    {
+      "t": "12:02",
+      "sec": 722,
+      "title": "경주 휴게소 도착 및 어머니와의 안부 통화",
+      "region": "Day 3"
+    },
+    {
+      "t": "13:02",
+      "sec": 782,
+      "title": "강력 추천 메뉴: 경주 휴게소 '한우 육회 물회' 시식",
+      "region": "Day 3"
+    },
+    {
+      "t": "16:08",
+      "sec": 968,
+      "title": "문경휴게소",
+      "region": "Day 3"
+    },
+    {
+      "t": "16:34",
+      "sec": 994,
+      "title": "고속도로 주유 꿀팁: EX-OIL 이용하기",
+      "region": "Day 3"
+    },
+    {
+      "t": "17:15",
+      "sec": 1035,
+      "title": "덕평자연휴게소 도착 및 아울렛에서 티셔츠 구매",
+      "region": "Day 3"
+    },
+    {
+      "t": "19:24",
+      "sec": 1164,
+      "title": "30시간 남음",
+      "region": "Day 4"
+    },
+    {
+      "t": "21:25",
+      "sec": 1285,
+      "title": "죽전휴게소 방문 및 갈비탕 식사",
+      "region": "Day 4"
+    },
+    {
+      "t": "22:41",
+      "sec": 1361,
+      "title": "위기 발생. 비 오는 날 길 잘못 들어 고속도로 출구로 빠질 뻔한 순간",
+      "region": "Day 4"
+    },
+    {
+      "t": "23:07",
+      "sec": 1387,
+      "title": "마장휴게소 도착 및 오락실 즐기기",
+      "region": "Day 4"
+    },
+    {
+      "t": "25:40",
+      "sec": 1540,
+      "title": "마지막 날, 6시간 남기고 맥도날드 아침 식사",
+      "region": "Day 5"
+    },
+    {
+      "t": "26:24",
+      "sec": 1584,
+      "title": "세종포천고속도로 시속 120km 구간 주행 및 연비 확인",
+      "region": "Day 5"
+    },
+    {
+      "t": "27:42",
+      "sec": 1662,
+      "title": "마지막 장소: 시설 끝판왕 처인 휴게소 방문",
+      "region": "Day 5"
+    },
+    {
+      "t": "29:04",
+      "sec": 1744,
+      "title": "100시간 최종 소감 및 휴게소 TOP 3 발표",
+      "region": "Day 5"
+    }
+  ],
+  "enrichedAt": "2026-12-18T23:18:39.980Z",
+  "enrichVersion": 2
 }

@@ -1,0 +1,56 @@
+{
+  "id": "ovRAejbIpjk",
+  "title": "깜빡이 금지. 직진만 해서 서울을 탈출할 수 있을까?",
+  "date": "2024-10-02",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/ovRAejbIpjk/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "09:03",
+      "sec": 543,
+      "name": "맥도날드 동대문답십리DT점",
+      "area": "동대문구",
+      "q": [
+        "맥도날드 동대문답십리DT점"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보 목록에 영상에 나온 정확한 '맥도날드 동대문답십리DT점'과 일치하는 위치가 없으므로 -1을 선택합니다",
+      "comment": "화장실 이용과 비상식량 구매를 위해 방문함",
+      "category": "food",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.574418435891,
+      "lng": 127.039747507296,
+      "address": "서울 동대문구",
+      "aiChecked": "2026-12-18T23:21:25.886Z"
+    },
+    {
+      "t": "14:37",
+      "sec": 877,
+      "name": "양주휴게소",
+      "area": "양주시",
+      "q": [
+        "양주휴게소"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "14:37 간이휴게소 양주 간판 및 휴게소에서 닭강정을 먹는 모습",
+      "comment": "닭강정이 냉동 튀김 느낌이라 아쉬웠음",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.67918251039769,
+      "lng": 126.91577274137177,
+      "placeName": "양주휴게소 일산방향",
+      "address": "경기 양주시 장흥면 수도권제1순환고속도로 58",
+      "placeUrl": "http://place.map.kakao.com/26504934",
+      "kakaoCategory": "교통,수송 > 휴게소 > 고속도로휴게소"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-18T23:21:25.886Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

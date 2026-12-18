@@ -1,0 +1,149 @@
+{
+  "id": "QoxgfSU7OtQ",
+  "title": "내비게이션이 없는 90년대는 어떤 세상이었을까요?",
+  "date": "2024-09-25",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/QoxgfSU7OtQ/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "01:04",
+      "sec": 64,
+      "name": "안강읍 (출발지)",
+      "area": "경주시",
+      "q": [
+        "안강읍"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '시작 지점은 경주에서도 외곽 지역인 안강읍입니다' 및 지도 화면",
+      "comment": "내비게이션 없이 지도로만 서울까지 가는 도전 출발지",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.0116911353087,
+      "lng": 129.163247424474,
+      "placeName": "옥산서원",
+      "address": "경북 경주시 안강읍 옥산서원길 216-27",
+      "placeUrl": "http://place.map.kakao.com/25044699",
+      "kakaoCategory": "여행 > 관광,명소 > 문화유적 > 서원"
+    },
+    {
+      "t": "04:48",
+      "sec": 288,
+      "name": "와촌 톨게이트",
+      "area": "경산시",
+      "q": [
+        "와촌톨게이트",
+        "와촌IC"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 '와촌 청통' 톨게이트 현판 및 자막 '드디어 첫 톨게이트입니다'",
+      "comment": "국도를 헤매다 마침내 진입한 첫 고속도로 입구",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.8755542611255,
+      "lng": 128.792833355159,
+      "placeName": "경산TG",
+      "address": "경북 경산시 진량읍 선화리 1681-1",
+      "placeUrl": "http://place.map.kakao.com/15140020",
+      "kakaoCategory": "교통,수송 > 도로시설 > 톨게이트"
+    },
+    {
+      "t": "06:52",
+      "sec": 412,
+      "name": "칠곡휴게소 서울방향",
+      "area": "칠곡군",
+      "q": [
+        "칠곡휴게소 서울방향",
+        "칠곡휴게소"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 건물 간판 '칠곡휴게소' 및 위치 그래픽",
+      "comment": "도착까지 예상보다 37분 더 걸려 델리만쥬를 먹으며 휴식",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.0120309557261,
+      "lng": 128.430902238229,
+      "placeName": "칠곡휴게소 서울방향",
+      "address": "경북 칠곡군 왜관읍 경부고속도로 158",
+      "placeUrl": "http://place.map.kakao.com/10836410",
+      "kakaoCategory": "교통,수송 > 휴게소 > 고속도로휴게소"
+    },
+    {
+      "t": "12:25",
+      "sec": 745,
+      "name": "서세종 톨게이트",
+      "area": "세종특별자치시",
+      "q": [
+        "서세종톨게이트",
+        "서세종IC"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 현판 '서세종 West Sejong'",
+      "comment": "공가 중인 고속도로를 찾다가 국도로 잘못 빠져나옴",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.4926767015853,
+      "lng": 127.191090169657,
+      "placeName": "서세종TG",
+      "address": "세종특별자치시 장군면 하봉리 110-9",
+      "placeUrl": "http://place.map.kakao.com/7840787",
+      "kakaoCategory": "교통,수송 > 도로시설 > 톨게이트"
+    },
+    {
+      "t": "12:51",
+      "sec": 771,
+      "name": "정안IC",
+      "area": "공주시",
+      "q": [
+        "정안IC"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "지도 및 자막 '정안IC라는 표지판을 발견했고'",
+      "comment": "세종시 내부를 헤매다 논산천안고속도로로 재진입한 곳",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.6249602680133,
+      "lng": 127.120424455221,
+      "placeName": "정안IC",
+      "address": "충남 공주시 정안면 사현리 420",
+      "placeUrl": "http://place.map.kakao.com/8059467",
+      "kakaoCategory": "교통,수송 > 도로시설 > IC > 고속도로IC"
+    },
+    {
+      "t": "14:25",
+      "sec": 865,
+      "name": "서초IC",
+      "area": "서초구",
+      "q": [
+        "서초IC"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "서울 톨게이트 화면 및 표지판 '서초IC (서초)'",
+      "comment": "총 6시간 3분 걸려 무사히 목적지 서울 도착",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.4834066843978,
+      "lng": 127.025973201198,
+      "placeName": "서초IC",
+      "address": "서울 서초구 서초동",
+      "placeUrl": "http://place.map.kakao.com/10491367",
+      "kakaoCategory": "교통,수송 > 도로시설 > IC"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-18T23:07:55.692Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

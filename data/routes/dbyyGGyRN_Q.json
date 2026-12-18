@@ -9,73 +9,201 @@
   "thumbnail": "https://i.ytimg.com/vi/dbyyGGyRN_Q/hqdefault.jpg",
   "stops": [
     {
-      "t": "01:57",
-      "sec": 117,
-      "name": "이재모피자",
+      "t": "00:32",
+      "sec": 32,
+      "name": "쏘카스테이션 제주",
       "area": "제주시",
       "q": [
-        "이재모피자"
+        "쏘카스테이션 제주"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 후보 목록에 영상에 나온 정확한 '쏘카스테이션 제주'와 일치하는 위치가 없으므로 선택할 수 없습니다.",
+      "comment": "차량 관리가 잘 되어 있는 인상을 받음",
+      "category": "spot",
+      "precision": "area",
+      "status": "auto",
+      "lat": 33.4995342411967,
+      "lng": 126.531171087132,
+      "address": "제주특별자치도 제주시",
+      "aiChecked": "2026-12-18T23:18:49.787Z"
+    },
+    {
+      "t": "01:57",
+      "sec": 117,
+      "name": "이재모피자 제주점",
+      "area": "제주시",
+      "q": [
+        "이재모피자 제주점"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 좌상단 '1/100, 이재모피자' 자막 및 매장 간판",
+      "comment": "어릴 때 처음 먹던 추억의 피자 맛",
+      "category": "food",
       "precision": "place",
       "status": "auto",
       "lat": 33.4850357835865,
       "lng": 126.543506622842,
       "placeName": "이재모피자 제주점",
       "address": "제주특별자치도 제주시 간월동로 6",
-      "placeUrl": "http://place.map.kakao.com/750668629"
+      "placeUrl": "http://place.map.kakao.com/750668629",
+      "kakaoCategory": "음식점 > 양식 > 피자"
     },
     {
-      "t": "03:04",
-      "sec": 184,
+      "t": "03:02",
+      "sec": 182,
       "name": "비자림로",
       "area": "구좌읍",
       "q": [
         "비자림로"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 좌상단 '3/100, 비자림로(7대 도로)' 자막",
+      "comment": "우리나라에서 가장 아름다운 도로 중 하나",
+      "category": "drive",
       "precision": "place",
       "status": "auto",
       "lat": 33.43543497779248,
       "lng": 126.73204032152246,
       "placeName": "제주동화마을",
       "address": "제주특별자치도 제주시 구좌읍 비자림로 1191",
-      "placeUrl": "http://place.map.kakao.com/259569525"
+      "placeUrl": "http://place.map.kakao.com/259569525",
+      "kakaoCategory": "여행 > 관광,명소"
     },
     {
-      "t": "03:16",
-      "sec": 196,
+      "t": "03:17",
+      "sec": 197,
       "name": "비자림",
       "area": "구좌읍",
       "q": [
         "비자림"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "비자림 주차장 진입 및 '비자숲길로의 여행' 안내판",
+      "comment": "원시림 분위기가 나며 한적하게 걷기 좋음",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 33.4904083697986,
       "lng": 126.80998754971,
       "placeName": "비자림",
       "address": "제주특별자치도 제주시 구좌읍 비자숲길 55",
-      "placeUrl": "http://place.map.kakao.com/7912085"
+      "placeUrl": "http://place.map.kakao.com/7912085",
+      "kakaoCategory": "여행 > 관광,명소 > 자연휴양림"
     },
     {
-      "t": "06:57",
-      "sec": 417,
-      "name": "함덕 해수욕장",
+      "t": "05:03",
+      "sec": 303,
+      "name": "카페플롯",
+      "area": "구좌읍",
+      "q": [
+        "카페플롯"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 영상 속 장소는 자막에 명시된 '카페플롯'이며, 제시된 후보(망고데이 필리핀디저트카페)와 일치하지 않습니다.",
+      "comment": "경치와 햇살이 좋고 넓은 잔디 마당이 인상적",
+      "category": "food",
+      "precision": "area",
+      "status": "auto",
+      "lat": 33.5225267070188,
+      "lng": 126.852053599141,
+      "address": "제주특별자치도 제주시 구좌읍",
+      "aiChecked": "2026-12-18T23:19:49.709Z"
+    },
+    {
+      "t": "05:51",
+      "sec": 351,
+      "name": "제주송당승마ATV",
+      "area": "구좌읍",
+      "q": [
+        "제주송당승마ATV",
+        "송마ATV"
+      ],
+      "access": "open",
+      "confidence": 0.85,
+      "note": "AI 검수: 영상의 '제주송당승마ATV'와 가장 일치하는 후보는 구좌읍 번영로에 있는 '송당승마장'이다",
+      "comment": "1인 이용은 불가하여 체험하지 못함",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.4359674591258,
+      "lng": 126.737772554955,
+      "address": "제주특별자치도 제주시 구좌읍 번영로 2015",
+      "placeName": "송당승마장",
+      "placeUrl": "http://place.map.kakao.com/11287687",
+      "kakaoCategory": "스포츠,레저 > 승마 > 승마장",
+      "aiChecked": "2026-12-18T23:19:53.482Z"
+    },
+    {
+      "t": "06:25",
+      "sec": 385,
+      "name": "녹산로유채꽃도로",
+      "area": "표선면",
+      "q": [
+        "녹산로유채꽃도로",
+        "녹산로"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 좌상단 '7/100, 녹산로유채꽃도로(7대 도로)' 자막",
+      "comment": "제주도에서 가장 좋아하는 도로 중 하나",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.3841284847915,
+      "lng": 126.737872391599,
+      "placeName": "제주유채꽃도로",
+      "address": "제주특별자치도 서귀포시 표선면 가시리",
+      "placeUrl": "http://place.map.kakao.com/10805494",
+      "kakaoCategory": "여행 > 관광,명소 > 드라이브코스"
+    },
+    {
+      "t": "06:58",
+      "sec": 418,
+      "name": "함덕해수욕장 (1일차 차박)",
       "area": "조천읍",
       "q": [
-        "함덕해수욕장",
-        "함덕서우봉해변"
+        "함덕해수욕장"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 좌상단 '8/100, 함덕해수욕장' 자막 및 해변 차박 세팅",
+      "comment": "바다 전망이 낭만적이며 차박하기에 만족스러움",
+      "category": "stay",
       "precision": "place",
       "status": "auto",
       "lat": 33.5430615661113,
       "lng": 126.669238934013,
       "placeName": "함덕해수욕장",
       "address": "제주특별자치도 제주시 조천읍 조함해안로 525",
-      "placeUrl": "http://place.map.kakao.com/8148451"
+      "placeUrl": "http://place.map.kakao.com/8148451",
+      "kakaoCategory": "여행 > 관광,명소 > 해수욕장,해변"
+    },
+    {
+      "t": "11:23",
+      "sec": 683,
+      "name": "혼모심사우나",
+      "area": "제주시",
+      "q": [
+        "혼모심사우나"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 좌상단 '23/100, 혼모심 사우나' 자막 및 간판",
+      "comment": "차박 후 7천 원에 씻기 무난한 사우나",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.5369829078916,
+      "lng": 126.638858466531,
+      "placeName": "혼모심 사우나헬스",
+      "address": "제주특별자치도 제주시 조천읍 신북로 246-1",
+      "placeUrl": "http://place.map.kakao.com/1183260961",
+      "kakaoCategory": "가정,생활 > 목욕탕,사우나"
     },
     {
       "t": "11:39",
@@ -85,71 +213,333 @@
       "q": [
         "자매국수"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 좌상단 '24/100, 자매국수' 자막 및 매장 외관",
+      "comment": "김치와 국수의 조화가 만족스러웠던 고기국수",
+      "category": "food",
       "precision": "place",
       "status": "auto",
       "lat": 33.498577203781664,
       "lng": 126.45914433997106,
       "placeName": "자매국수",
       "address": "제주특별자치도 제주시 항골남길 46",
-      "placeUrl": "http://place.map.kakao.com/21455793"
+      "placeUrl": "http://place.map.kakao.com/21455793",
+      "kakaoCategory": "음식점 > 한식 > 국수"
+    },
+    {
+      "t": "12:42",
+      "sec": 762,
+      "name": "제주촐왓",
+      "area": "제주시",
+      "q": [
+        "제주촐왓"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 좌상단 '25/100, 제주촐왓(제주올패스 - 아메리카노 증정)' 자막 및 카페 유리창 문구",
+      "comment": "제주투어패스를 이용해 방문한 플랜트 카페",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.4625454607433,
+      "lng": 126.464835909759,
+      "placeName": "제주촐왓",
+      "address": "제주특별자치도 제주시 해안마을7다길 111",
+      "placeUrl": "http://place.map.kakao.com/1579027879",
+      "kakaoCategory": "음식점 > 카페"
     },
     {
       "t": "13:14",
       "sec": 794,
-      "name": "도깨비도로",
+      "name": "신비의 도로",
       "area": "제주시",
       "q": [
-        "도깨비도로",
-        "신비의도로"
+        "신비의도로",
+        "도깨비도로"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 좌상단 '26/100, 신비의 도로' 자막 및 시작 이정표",
+      "comment": "기어를 중립에 두고 착시 현상을 체험",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 33.4504027603323,
       "lng": 126.487889294452,
       "placeName": "신비의도로",
       "address": "제주특별자치도 제주시 노형동 291-16",
-      "placeUrl": "http://place.map.kakao.com/7973783"
+      "placeUrl": "http://place.map.kakao.com/7973783",
+      "kakaoCategory": "여행 > 관광,명소 > 테마거리"
     },
     {
-      "t": "13:52",
-      "sec": 832,
-      "name": "1100고지",
+      "t": "14:12",
+      "sec": 852,
+      "name": "1100고지 도로",
+      "area": "제주시",
+      "q": [
+        "1100도로"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 좌상단 '26/100, 1100고지 도로(7대 도로)' 자막",
+      "comment": "와인딩이 이어지지만 가을 단풍 풍경이 멋짐",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.4504027603323,
+      "lng": 126.487889294452,
+      "placeName": "신비의도로",
+      "address": "제주특별자치도 제주시 노형동 291-16",
+      "placeUrl": "http://place.map.kakao.com/7973783",
+      "kakaoCategory": "여행 > 관광,명소 > 테마거리"
+    },
+    {
+      "t": "14:46",
+      "sec": 886,
+      "name": "어리목 주차장",
+      "area": "제주시",
+      "q": [
+        "어리목탐방로 주차장",
+        "어리목 주차장"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 좌상단 '27/100, 어리목 주차장' 자막 및 전기차 충전소",
+      "comment": "전기차 충전하며 단풍 숲을 보며 힐링",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.3920786624679,
+      "lng": 126.49461170461,
+      "placeName": "어리목주차장",
+      "address": "제주특별자치도 제주시 1100로 2070-61",
+      "placeUrl": "http://place.map.kakao.com/20588448",
+      "kakaoCategory": "교통,수송 > 교통시설 > 주차장"
+    },
+    {
+      "t": "15:13",
+      "sec": 913,
+      "name": "1100고지 휴게소 (1100고지 정상)",
       "area": "서귀포시",
       "q": [
-        "1100고지휴게소",
-        "1100고지"
+        "1100고지휴게소"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 좌상단 '27/100, 1100고지 정상' 자막 및 1100고지 이정표",
+      "comment": "정상에 작은 휴게 공간과 기념 동상이 있음",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 33.35768576943481,
       "lng": 126.46279797833289,
       "placeName": "1100고지휴게소 주차장",
       "address": "제주특별자치도 서귀포시 1100로 1555",
-      "placeUrl": "http://place.map.kakao.com/20848368"
+      "placeUrl": "http://place.map.kakao.com/20848368",
+      "kakaoCategory": "교통,수송 > 교통시설 > 주차장"
+    },
+    {
+      "t": "15:21",
+      "sec": 921,
+      "name": "거린사슴전망대",
+      "area": "서귀포시",
+      "q": [
+        "거린사슴전망대"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 좌상단 '28/100, 거린사슴전망대' 자막 및 전망 망원경",
+      "comment": "서귀포 바다 전망이 좋으나 드론 파손 사고 발생",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.3074571021592,
+      "lng": 126.454563230661,
+      "placeName": "거린사슴 전망대",
+      "address": "제주특별자치도 서귀포시 1100로 823",
+      "placeUrl": "http://place.map.kakao.com/13337646",
+      "kakaoCategory": "여행 > 관광,명소 > 전망대"
+    },
+    {
+      "t": "16:08",
+      "sec": 968,
+      "name": "516도로 숲터널",
+      "area": "서귀포시",
+      "q": [
+        "516도로숲터널",
+        "516도로"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 좌상단 '29/100, 516 도로(7대 도로)' 자막 및 숲터널 구간",
+      "comment": "길은 험하나 나무 터널과 단풍 조화가 멋짐",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.3666647010447,
+      "lng": 126.624958969431,
+      "placeName": "5.16도로숲터널",
+      "address": "제주특별자치도 서귀포시 남원읍 신례리",
+      "placeUrl": "http://place.map.kakao.com/7969402",
+      "kakaoCategory": "여행 > 관광,명소"
+    },
+    {
+      "t": "17:13",
+      "sec": 1033,
+      "name": "에오마르 카페 (삼양해수욕장)",
+      "area": "제주시",
+      "q": [
+        "에오마르",
+        "삼양해수욕장"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 좌상단 '31/100, 에오마르(제주올패스 - 2000원 할인)' 자막 및 삼양해수욕장 자막",
+      "comment": "삼양해수욕장의 붉은 노을 해변 뷰가 아름다움",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.52573612328529,
+      "lng": 126.58656812785945,
+      "placeName": "에오마르",
+      "address": "제주특별자치도 제주시 선사로8길 13-6",
+      "placeUrl": "http://place.map.kakao.com/1843119686",
+      "kakaoCategory": "음식점 > 카페"
+    },
+    {
+      "t": "17:46",
+      "sec": 1066,
+      "name": "함덕해수욕장 (2일차 차박)",
+      "area": "조천읍",
+      "q": [
+        "함덕해수욕장"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 좌상단 '32/100, 함덕해수욕장' 자막 및 인근 식당 '제주한상' 식사",
+      "comment": "편의점이 가깝고 바다 전망이 더 좋은 명당",
+      "category": "stay",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.5430615661113,
+      "lng": 126.669238934013,
+      "placeName": "함덕해수욕장",
+      "address": "제주특별자치도 제주시 조천읍 조함해안로 525",
+      "placeUrl": "http://place.map.kakao.com/8148451",
+      "kakaoCategory": "여행 > 관광,명소 > 해수욕장,해변"
+    }
+  ],
+  "source": "curated",
+  "updatedAt": "2026-12-18T23:19:53.482Z",
+  "geoVersion": 2,
+  "chapters": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "title": "제주도 평일 100시간 드라이브 미션 공개 및 여정의 목표 설명"
+    },
+    {
+      "t": "00:32",
+      "sec": 32,
+      "title": "가성비 팁 1: 충전비 0원! 쏘카 전기차(레이 EV) 활용 및 항공권 할인 혜택"
+    },
+    {
+      "t": "01:57",
+      "sec": 117,
+      "title": "제주에서의 첫 식사: 이재모피자"
+    },
+    {
+      "t": "02:52",
+      "sec": 172,
+      "title": "제주 내륙 드라이브 계획"
+    },
+    {
+      "t": "03:04",
+      "sec": 184,
+      "title": "비자림로: 한국에서 가장 아름다운 도로 중 하나로 꼽히는 숲길 드라이브"
+    },
+    {
+      "t": "03:16",
+      "sec": 196,
+      "title": "비자림 산책"
+    },
+    {
+      "t": "04:11",
+      "sec": 251,
+      "title": "레이 EV 솔직 리뷰: 제주도 좁은 도로에 최적화된 경제성과 부드러운 주행감"
+    },
+    {
+      "t": "05:04",
+      "sec": 304,
+      "title": "가성비 팁 2: 12,500원으로 즐기는 제주 투어 패스 활용기 (무료 커피 혜택)"
+    },
+    {
+      "t": "06:23",
+      "sec": 383,
+      "title": "제주 최애 도로 드라이브"
+    },
+    {
+      "t": "06:57",
+      "sec": 417,
+      "title": "첫 번째 차박(함덕 해수욕장): 레이 EV 실내 평탄화 매트 설치 및 세팅 도전"
+    },
+    {
+      "t": "07:58",
+      "sec": 478,
+      "title": "유튜버의 삶: 차 안에서 즐기는 밤바다 낭만과 긴박한 영상 편집 작업"
+    },
+    {
+      "t": "09:59",
+      "sec": 599,
+      "title": "2일 차 아침: 함덕의 맑은 바다와 함께하는 상쾌한 시작"
+    },
+    {
+      "t": "11:19",
+      "sec": 679,
+      "title": "차박 여행의 현실: 7,000원의 행복, 동네 목욕탕에서 개운하게 씻기"
+    },
+    {
+      "t": "11:39",
+      "sec": 699,
+      "title": "로컬 맛집 탐방: 자매국수"
+    },
+    {
+      "t": "13:14",
+      "sec": 794,
+      "title": "신비의 도로: 기어 중립으로 오르막을 오르는 도깨비 도로 착시 체험"
+    },
+    {
+      "t": "13:52",
+      "sec": 832,
+      "title": "1100고지 드라이브: 한라산의 절경을 감상하며 오르는 험난하고 아름다운 코스"
+    },
+    {
+      "t": "15:31",
+      "sec": 931,
+      "title": "위기 상황 발생: 드론 추락 사고"
     },
     {
       "t": "16:04",
       "sec": 964,
-      "name": "516도로 숲터널",
-      "area": "서귀포시",
-      "q": [
-        "516로",
-        "5.16도로"
-      ],
-      "access": "unknown",
-      "precision": "place",
-      "status": "auto",
-      "lat": 33.2561678782216,
-      "lng": 126.578483348826,
-      "placeName": "유니클로 서귀포점",
-      "address": "제주특별자치도 서귀포시 516로 12",
-      "placeUrl": "http://place.map.kakao.com/582298312"
+      "title": "516도로: 아찔한 커브길과 환상적인 '숲 터널' 구간 통과"
+    },
+    {
+      "t": "17:47",
+      "sec": 1067,
+      "title": "두 번째 차박지: 함덕 해수욕장 재방문 및 바다 전망 명당 선점"
+    },
+    {
+      "t": "18:22",
+      "sec": 1102,
+      "title": "100시간 여정의 중간 소회: 평일 여행의 여유와 전기차의 연료비 절감 효과"
+    },
+    {
+      "t": "18:49",
+      "sec": 1129,
+      "title": "쏘카 프로모션 안내 및 다음 해안도로 영상 예고"
     }
   ],
-  "source": "curated",
-  "updatedAt": "2026-12-02T02:08:26.336Z",
-  "geoVersion": 2
+  "enrichedAt": "2026-12-18T23:14:57.977Z",
+  "enrichVersion": 2
 }
