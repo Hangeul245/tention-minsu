@@ -1,0 +1,38 @@
+{
+  "id": "fqGpiAmMj_s",
+  "title": "바가지 안 씌우는 자동차 정비소 찾기",
+  "date": "2024-07-17",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/fqGpiAmMj_s/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "02:55",
+      "sec": 175,
+      "name": "유정모터스 봉천점",
+      "area": "관악구",
+      "q": [
+        "유정모터스 봉천점",
+        "유정모터스"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 간판 '바른정비 유정모터스 봉천점' 및 예약 앱 화면 '유정모터스 서울 관악구 봉천동'",
+      "recommended": true,
+      "comment": "사장님이 친절하고 설명과 정비 작업을 꼼꼼히 해줌",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.4863948221916,
+      "lng": 126.938558248833,
+      "placeName": "유정모터스",
+      "address": "서울 관악구 은천로 27",
+      "placeUrl": "http://place.map.kakao.com/630180980",
+      "kakaoCategory": "교통,수송 > 자동차 > 자동차정비"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-19T22:30:42.115Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

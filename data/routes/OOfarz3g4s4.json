@@ -11,22 +11,47 @@
     {
       "t": "00:54",
       "sec": 54,
-      "name": "교동대교",
-      "area": "교동면",
+      "name": "교동대교 검문소",
+      "area": "양사면",
       "q": [
-        "교동대교"
+        "교동대교",
+        "교동대교검문소"
       ],
-      "access": "unknown",
+      "access": "tour",
+      "confidence": 1,
+      "note": "화면에 교동대교 검문소 진입 표지판과 교동대교 주행 장면 노출",
+      "category": "drive",
       "precision": "place",
       "status": "auto",
       "lat": 37.7892474570816,
       "lng": 126.341301628555,
-      "address": "인천 강화군 양사면 인화리 991-3",
       "placeName": "교동대교",
+      "address": "인천 강화군 양사면 인화리 991-3",
       "placeUrl": "http://place.map.kakao.com/1381462731",
+      "kakaoCategory": "교통,수송 > 도로시설 > 교량,다리 > 대교"
+    },
+    {
+      "t": "02:08",
+      "sec": 128,
+      "name": "월선포선착장",
+      "area": "교동면",
+      "q": [
+        "월선포선착장",
+        "월선포"
+      ],
+      "access": "open",
       "confidence": 0.95,
-      "note": "AI 검수: 영상에서 검문소를 지나 교동도로 연결되는 교동대교를 통과하는 장면이 정확히 나와 후보 0번 교동대교와 일치합니다.",
-      "aiChecked": "2026-12-02T03:08:43.545Z"
+      "note": "내비게이션 및 안내판에 월선포, 교동선착장 안내판과 센트럴 건물 노출",
+      "comment": "가을에 오면 정말 좋겠다고 감탄함",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7745009598768,
+      "lng": 126.317281004546,
+      "placeName": "월선포선착장",
+      "address": "인천 강화군 교동면 상용리",
+      "placeUrl": "http://place.map.kakao.com/27184503",
+      "kakaoCategory": "교통,수송 > 교통시설 > 선착장,항만시설"
     },
     {
       "t": "03:40",
@@ -36,49 +61,173 @@
       "q": [
         "교동읍성"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "화면에 교동읍성 성곽 및 문루 노출, 지도에 교동읍성 표시",
+      "comment": "화려하진 않지만 분위기가 아주 좋음",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 37.76870301460793,
       "lng": 126.29563851913997,
       "placeName": "교동읍성",
       "address": "인천 강화군 교동면 교동남로212번길 24-4",
-      "placeUrl": "http://place.map.kakao.com/8230507"
+      "placeUrl": "http://place.map.kakao.com/8230507",
+      "kakaoCategory": "여행 > 관광,명소 > 문화유적 > 산성,성곽"
     },
     {
-      "t": "04:27",
-      "sec": 267,
+      "t": "04:02",
+      "sec": 242,
+      "name": "남산포구 귀순 사례 지점",
+      "area": "교동면",
+      "q": [
+        "남산포구",
+        "남산포선착장"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "지도에 남산포 표시, 화면 속 '귀순 사례 지점' 빨간색 안내판 노출",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7629755487159,
+      "lng": 126.290958176779,
+      "placeName": "남산포구",
+      "address": "인천 강화군 교동면 읍내리 698",
+      "placeUrl": "http://place.map.kakao.com/27532706",
+      "kakaoCategory": "교통,수송 > 교통시설 > 항구,포구"
+    },
+    {
+      "t": "04:16",
+      "sec": 256,
       "name": "대룡시장",
       "area": "교동면",
       "q": [
-        "대룡시장"
+        "대룡시장",
+        "교동도 대룡시장"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "대룡시장 이정표 및 정류장 간판, 시장 골목 노출",
+      "comment": "과거로 시간 여행 온 듯한 골목 분위기",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 37.78215438797638,
       "lng": 126.27958459778283,
       "placeName": "교동대룡시장",
       "address": "인천 강화군 교동면 대룡리 460-2",
-      "placeUrl": "http://place.map.kakao.com/1554511104"
+      "placeUrl": "http://place.map.kakao.com/1554511104",
+      "kakaoCategory": "가정,생활 > 시장"
+    },
+    {
+      "t": "05:01",
+      "sec": 301,
+      "name": "초원식당",
+      "area": "교동면",
+      "q": [
+        "초원식당 교동",
+        "초원식당"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 영상에 나온 초원식당과 일치하는 카카오맵 후보가 없으므로 선택할 수 없습니다",
+      "comment": "더운 날 시원하고 맛있게 즐긴 막국수",
+      "category": "food",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.7845285796273,
+      "lng": 126.283014815298,
+      "address": "인천 강화군 교동면",
+      "aiChecked": "2026-12-19T22:38:55.536Z"
+    },
+    {
+      "t": "05:34",
+      "sec": 334,
+      "name": "궁전다방",
+      "area": "교동면",
+      "q": [
+        "궁전다방",
+        "대룡시장 궁전다방"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "대룡시장 골목 내 '궁전다방' 간판 및 쌍화차 주문 장면",
+      "comment": "견과류와 노른자가 든 의외의 별미 쌍화차",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.78213248731326,
+      "lng": 126.28071883371487,
+      "placeName": "궁전다방",
+      "address": "인천 강화군 교동면 대룡안길54번길 26-3",
+      "placeUrl": "http://place.map.kakao.com/67523965",
+      "kakaoCategory": "음식점 > 카페 > 다방"
+    },
+    {
+      "t": "06:09",
+      "sec": 369,
+      "name": "청춘부라보",
+      "area": "교동면",
+      "q": [
+        "청춘부라보"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "'청춘부라보 강아지떡' 현수막 간판 및 떡 포장 장면",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7820058703446,
+      "lng": 126.28049189430665,
+      "placeName": "청춘부라보",
+      "address": "인천 강화군 교동면 대룡안길54번길 32",
+      "placeUrl": "http://place.map.kakao.com/1439313544",
+      "kakaoCategory": "음식점 > 간식 > 떡,한과"
+    },
+    {
+      "t": "06:25",
+      "sec": 385,
+      "name": "동산상회",
+      "area": "교동면",
+      "q": [
+        "대룡시장 동산상회"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 카카오맵에 후보가 없으며, 제공된 정보와 일치하는 장소를 찾을 수 없음",
+      "comment": "할머니 사장님이 친절하셔서 편안했던 곳",
+      "category": "spot",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.7845285796273,
+      "lng": 126.283014815298,
+      "address": "인천 강화군 교동면",
+      "aiChecked": "2026-12-19T22:38:57.001Z"
     },
     {
       "t": "07:19",
       "sec": 439,
-      "name": "화개산 전망대",
+      "name": "화개산 전망대 (화개정원)",
       "area": "교동면",
       "q": [
         "화개정원",
-        "화개산"
+        "화개산전망대",
+        "교동화개산모노레일"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "화개산 모노레일 건물 및 화개정원 입구 간판, 전망대 스카이워크 노출",
+      "comment": "스카이워크는 아찔하지만 전망은 탁 트임",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 37.783728185066124,
       "lng": 126.28920135052374,
       "placeName": "화개정원",
       "address": "인천 강화군 교동면 고구리 산 236-6",
-      "placeUrl": "http://place.map.kakao.com/498303415"
+      "placeUrl": "http://place.map.kakao.com/498303415",
+      "kakaoCategory": "여행 > 관광,명소"
     },
     {
       "t": "09:29",
@@ -86,16 +235,65 @@
       "name": "난정저수지",
       "area": "교동면",
       "q": [
-        "난정저수지"
+        "난정저수지",
+        "난정해바라기정원"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "자막에 '난정 저수지' 명시, 풍차 조형물과 넓은 저수지 풍경 노출",
+      "comment": "해바라기 필 때 오면 정말 이국적일 명소",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 37.78337718776379,
       "lng": 126.22605827073453,
       "placeName": "난정저수지",
       "address": "인천 강화군 교동면 난정리 306",
-      "placeUrl": "http://place.map.kakao.com/11304534"
+      "placeUrl": "http://place.map.kakao.com/11304534",
+      "kakaoCategory": "여행 > 관광,명소 > 저수지"
+    },
+    {
+      "t": "10:15",
+      "sec": 615,
+      "name": "동산리 남쪽 해안",
+      "area": "교동면",
+      "q": [
+        "동산리"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "지도에 동산리 해안 노출 및 '대북전단 살포 위험구역' 현수막 노출",
+      "comment": "석양 무렵 따뜻한 색감의 풍경이 아름다움",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.7584430754234,
+      "lng": 126.240383891413,
+      "placeName": "죽산포수로",
+      "address": "인천 강화군 교동면 동산리 408-1",
+      "placeUrl": "http://place.map.kakao.com/380550023",
+      "kakaoCategory": "여행 > 관광,명소 > 하천"
+    },
+    {
+      "t": "10:54",
+      "sec": 654,
+      "name": "양원대박민박",
+      "area": "교동면",
+      "q": [
+        "양원대박민박",
+        "양원대박펜션"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 카카오맵에 '양원대박민박'에 해당하는 정확한 후보가 없으며, 영상에 보이는 네이버 지도와 일치하는 지점을 찾을 수 없어 선택할 후보가 없으므로 -1",
+      "comment": "조용하고 안전해 꿀잠을 잔 독채 숙소",
+      "category": "stay",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.7845285796273,
+      "lng": 126.283014815298,
+      "address": "인천 강화군 교동면",
+      "aiChecked": "2026-12-19T22:38:58.607Z"
     },
     {
       "t": "14:03",
@@ -103,19 +301,134 @@
       "name": "교동 망향대",
       "area": "교동면",
       "q": [
+        "교동망향대",
         "망향대"
       ],
-      "access": "unknown",
+      "access": "open",
+      "confidence": 1,
+      "note": "망향대 이정표, 망향비, 망원경 및 카페 푸드트럭 노출",
+      "comment": "실향민들의 슬픔과 그리움이 담긴 뜻깊은 장소",
+      "category": "spot",
       "precision": "place",
       "status": "auto",
       "lat": 37.8127554535891,
       "lng": 126.2483835456471,
       "placeName": "교동도 망향대",
       "address": "인천 강화군 교동면 지석리 산 70",
-      "placeUrl": "http://place.map.kakao.com/1164285913"
+      "placeUrl": "http://place.map.kakao.com/1164285913",
+      "kakaoCategory": "여행 > 관광,명소 > 전망대"
     }
   ],
   "source": "curated",
-  "updatedAt": "2026-12-02T03:08:43.545Z",
-  "geoVersion": 2
+  "updatedAt": "2026-12-19T22:38:58.607Z",
+  "geoVersion": 2,
+  "chapters": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "title": "교동도 탐험 시작 및 24시간 생존 미션 공개"
+    },
+    {
+      "t": "00:54",
+      "sec": 54,
+      "title": "교동도 입성: 해병대 검문소 통과 및 교동대교 횡단"
+    },
+    {
+      "t": "01:15",
+      "sec": 75,
+      "title": "동쪽 해안선 탐사 시도"
+    },
+    {
+      "t": "01:43",
+      "sec": 103,
+      "title": "남쪽 해안으로 이동 및 교동도의 낯선 풍경들"
+    },
+    {
+      "t": "02:10",
+      "sec": 130,
+      "title": "평화로운 풍경 속 숨겨진 지뢰 경고판과 긴장감"
+    },
+    {
+      "t": "03:40",
+      "sec": 220,
+      "title": "교동도의 옛 정취를 간직한 '교동읍성'과 귀순 사례 지점"
+    },
+    {
+      "t": "04:27",
+      "sec": 267,
+      "title": "대룡시장 투어: 친절한 상인들과의 만남 및 시식"
+    },
+    {
+      "t": "05:24",
+      "sec": 324,
+      "title": "점심 식사: 무더위를 날려주는 시원한 막국수 먹방"
+    },
+    {
+      "t": "05:35",
+      "sec": 335,
+      "title": "추억이 깃든 다방에서 즐기는 쌍화차 한 잔"
+    },
+    {
+      "t": "06:08",
+      "sec": 368,
+      "title": "수제 강아지 떡 대기 및 시장에서 산 '꽃바지'"
+    },
+    {
+      "t": "07:19",
+      "sec": 439,
+      "title": "화개산 전망대: 모노레일 탑승 및 북한 땅 조망"
+    },
+    {
+      "t": "07:56",
+      "sec": 476,
+      "title": "시청자 댓글 미션 확인 및 전망대 스카이워크 체험"
+    },
+    {
+      "t": "08:52",
+      "sec": 532,
+      "title": "위기 발생! 전망대에 두고 온 카메라 찾기 대작전"
+    },
+    {
+      "t": "09:29",
+      "sec": 569,
+      "title": "서쪽 해안 드라이브: 난정 저수지의 아름다운 풍경"
+    },
+    {
+      "t": "10:17",
+      "sec": 617,
+      "title": "남쪽 끝 해안 지역과 대북 전단 살포 위험 구역 확인"
+    },
+    {
+      "t": "10:54",
+      "sec": 654,
+      "title": "민박 숙소 입성: 망원경으로 북한 마을 구경하기"
+    },
+    {
+      "t": "11:13",
+      "sec": 673,
+      "title": "사장님과 함께하는 야외 바비큐 파티 및 교동도 비화"
+    },
+    {
+      "t": "12:55",
+      "sec": 775,
+      "title": "교동도에서의 평온한 아침과 철책선 산책"
+    },
+    {
+      "t": "14:03",
+      "sec": 843,
+      "title": "교동 망향대 방문: 1년 전 달아놓은 종을 찾아서"
+    },
+    {
+      "t": "14:23",
+      "sec": 863,
+      "title": "망향대 지키미 '가수 안도' 사장님과의 특별한 인연"
+    },
+    {
+      "t": "16:03",
+      "sec": 963,
+      "title": "구독자 미션: 고생하는 군인에게 간식 전달 및 여정 마무리"
+    }
+  ],
+  "enrichedAt": "2026-12-19T22:38:37.501Z",
+  "enrichVersion": 2
 }
