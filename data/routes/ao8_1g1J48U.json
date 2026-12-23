@@ -1,0 +1,83 @@
+{
+  "id": "ao8_1g1J48U",
+  "title": "신형 5시리즈 실제 오너들의 의견에 얼마나 공감했을까요? BMW 520i M 스포츠 패키지",
+  "date": "2024-03-26",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/ao8_1g1J48U/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "00:22",
+      "sec": 22,
+      "name": "신림 타임스트림",
+      "area": "관악구",
+      "q": [
+        "타임스트림",
+        "타임스트림 주차장"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "쏘카 예약 화면(00:23) 및 내레이션(03:13 '신림 타임스트림 지하주차장 6층에서 끌고 올라왔다')",
+      "comment": "지하주차장 통로가 좁아 차 끌고 올라오기 험함",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.48388636094257,
+      "lng": 126.93034045502553,
+      "placeName": "타임스트림",
+      "address": "서울 관악구 신림로 330",
+      "placeUrl": "http://place.map.kakao.com/470992945",
+      "kakaoCategory": "가정,생활 > 복합쇼핑몰"
+    },
+    {
+      "t": "07:21",
+      "sec": 441,
+      "name": "제2경인고속도로",
+      "area": "광명시",
+      "q": [
+        "제2경인고속도로"
+      ],
+      "access": "open",
+      "confidence": 0.7,
+      "note": "AI 검수: 후보 0은 제2경인고속도로이며 광명시와 인접해 있어 영상의 지점과 가장 일치한다",
+      "comment": "차량 움직임이 부드럽고 주행 안정감이 뛰어남",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.42394082423569,
+      "lng": 126.90535848598105,
+      "address": "경기 안양시 만안구 석수동 333-1",
+      "placeName": "제2경인고속도로",
+      "placeUrl": "http://place.map.kakao.com/1555125480",
+      "kakaoCategory": "교통,수송 > 도로시설 > 도로명 > 고속도로명",
+      "aiChecked": "2026-12-23T00:08:14.129Z"
+    },
+    {
+      "t": "08:45",
+      "sec": 525,
+      "name": "과천갈현지구",
+      "area": "과천시",
+      "q": [
+        "과천갈현 공공주택지구",
+        "갈현동"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "08:45 지도(과천IC 및 과천문원체육공원 인근) 및 09:22 도로변 '과천갈현 공공주택지구조성사업' 현수막",
+      "comment": "사악한 방지턱 코스 충격도 부드럽게 잘 흡수함",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.4039188601863,
+      "lng": 126.982086913245,
+      "placeName": "과천갈현 공공주택지구",
+      "address": "경기 과천시 갈현동 268-4",
+      "placeUrl": "http://place.map.kakao.com/1529753283",
+      "kakaoCategory": "부동산 > 부지 > 개발지구"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-23T00:08:14.130Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

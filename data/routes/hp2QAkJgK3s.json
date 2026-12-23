@@ -1,0 +1,36 @@
+{
+  "id": "hp2QAkJgK3s",
+  "title": "4천만원으로 투싼을 왜 샀냐고 물어봤을때 대답",
+  "date": "2024-03-20",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/hp2QAkJgK3s/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "name": "현대 드라이빙라운지 일산 (고양종합운동장)",
+      "area": "일산서구",
+      "q": [
+        "현대 드라이빙라운지 일산",
+        "고양종합운동장"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "영상 00:01 자막 '현대 드라이빙센터에 가서 타보고 왔습니다' 및 차량 뒤편으로 고양종합운동장 외관과 주차장이 확인됨",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.67640372499092,
+      "lng": 126.74308829942302,
+      "placeName": "고양종합운동장",
+      "address": "경기 고양시 일산서구 중앙로 1601",
+      "placeUrl": "http://place.map.kakao.com/8193625",
+      "kakaoCategory": "스포츠,레저 > 스포츠시설 > 운동장 > 종합운동장"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-22T23:59:19.753Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}
