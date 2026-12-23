@@ -1,0 +1,56 @@
+{
+  "id": "WkVNIWvpt-8",
+  "title": "어머니의 250만원짜리 중고차",
+  "date": "2024-02-17",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/WkVNIWvpt-8/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "06:52",
+      "sec": 412,
+      "name": "월정교",
+      "area": "경주시",
+      "q": [
+        "월정교"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면에 월정교 전경 및 남천 천변에서 어머니와 함께 걷는 장면",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.82929954620109,
+      "lng": 129.21812129691938,
+      "placeName": "월정교",
+      "address": "경북 경주시 교동 274",
+      "placeUrl": "http://place.map.kakao.com/1839209698",
+      "kakaoCategory": "여행 > 관광,명소 > 문화유적"
+    },
+    {
+      "t": "07:06",
+      "sec": 426,
+      "name": "석등있는집",
+      "area": "경주시",
+      "q": [
+        "석등있는집"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "어머니와 식사하러 들어가는 한옥 식당 간판에 '석등있는집' 확인",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.8298545126809,
+      "lng": 129.215879572788,
+      "placeName": "석등있는집",
+      "address": "경북 경주시 교촌안길 15-3",
+      "placeUrl": "http://place.map.kakao.com/1307780776",
+      "kakaoCategory": "여행 > 숙박 > 한옥숙소"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-23T23:49:01.240Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

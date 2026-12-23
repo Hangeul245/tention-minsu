@@ -1,0 +1,37 @@
+{
+  "id": "XJphOFiMiNA",
+  "title": "K5 팔고 다시 K5. 약점들이 많이 개선되었을까요?  [렌터카푸어 : EP 42]",
+  "date": "2024-02-22",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/XJphOFiMiNA/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "05:27",
+      "sec": 327,
+      "name": "경주요금소",
+      "area": "경주시",
+      "q": [
+        "경주요금소",
+        "경주IC"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "자막 '이번 명절에 경주를 내려가는데'와 화면에 경주 톨게이트 표지판 확인",
+      "comment": "고속 주행 안정감이 생각보다 다소 불안하게 느껴짐",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.8101184604936,
+      "lng": 129.190397426264,
+      "placeName": "경주TG",
+      "address": "경북 경주시 율동 502-12",
+      "placeUrl": "http://place.map.kakao.com/15140768",
+      "kakaoCategory": "교통,수송 > 도로시설 > 톨게이트"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-23T23:48:07.318Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}
