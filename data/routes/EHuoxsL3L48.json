@@ -1,0 +1,36 @@
+{
+  "id": "EHuoxsL3L48",
+  "title": "2천만원으로 \"첫차\"를 산다면? 아반떼 VS 캐스퍼  [렌터카푸어 : EP 40]",
+  "date": "2024-01-11",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/EHuoxsL3L48/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "06:18",
+      "sec": 378,
+      "name": "광명스피드돔",
+      "area": "광명시",
+      "q": [
+        "광명스피드돔",
+        "광명경륜장"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "06:18 자막 '스피드돔에 도착을 했습니다' 및 배경의 광명스피드돔 돔 경기장 건물 화면",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.466785416094375,
+      "lng": 126.84519235792209,
+      "placeName": "광명스피돔 경륜본장",
+      "address": "경기 광명시 광명로 721",
+      "placeUrl": "http://place.map.kakao.com/9684313",
+      "kakaoCategory": "스포츠,레저 > 자전거,싸이클 > 경륜장"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-24T23:44:06.860Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

@@ -1,0 +1,57 @@
+{
+  "id": "EgA3YrxhzYE",
+  "title": "택시기사들은 정말 깜빡이를 잘 안 켤까요?",
+  "date": "2024-01-21",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/EgA3YrxhzYE/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "01:02",
+      "sec": 62,
+      "name": "다락원체육공원",
+      "area": "도봉구",
+      "q": [
+        "다락원체육공원"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "영상 지도 및 자막 '서울 도봉구에 있는 다락원체육공원'",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.6919837408102,
+      "lng": 127.046617542744,
+      "placeName": "다락원체육공원",
+      "address": "서울 도봉구 창포원로 45",
+      "placeUrl": "http://place.map.kakao.com/1829020380",
+      "kakaoCategory": "여행 > 공원"
+    },
+    {
+      "t": "01:05",
+      "sec": 65,
+      "name": "우리나라 국밥",
+      "area": "의정부시",
+      "q": [
+        "우리나라 국밥",
+        "우리나라 숯불갈비"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "영상 지도 및 건물 간판 '우리나라 숯불갈비 국밥 곰탕 냉면'",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.70061467119393,
+      "lng": 127.05587587095918,
+      "placeName": "우리나라국밥 본점",
+      "address": "경기 의정부시 동일로128번길 11",
+      "placeUrl": "http://place.map.kakao.com/10706114",
+      "kakaoCategory": "음식점 > 한식"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-24T23:40:56.577Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

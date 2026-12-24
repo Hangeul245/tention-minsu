@@ -1,0 +1,77 @@
+{
+  "id": "zajnSPbvPus",
+  "title": "쏘렌토vs아반떼vs캐스퍼. 당신이 선택하고 싶은 출근용 차는?",
+  "date": "2024-01-05",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/zajnSPbvPus/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "00:50",
+      "sec": 50,
+      "name": "봉천동",
+      "area": "관악구",
+      "q": [
+        "봉천동"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "자막과 지도 화면에서 매일 봉천동에서 여의도로 출근한다고 설명",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.4785646095049,
+      "lng": 126.955677012972,
+      "placeName": "샤로수길",
+      "address": "서울 관악구 봉천동",
+      "placeUrl": "http://place.map.kakao.com/27598051",
+      "kakaoCategory": "여행 > 관광,명소 > 테마거리"
+    },
+    {
+      "t": "02:26",
+      "sec": 146,
+      "name": "한강대교",
+      "area": "동작구",
+      "q": [
+        "한강대교"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "자막에서 한강대교 언급 및 화면 속 한강대교 아치 트러스 통과 장면",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5133867635408,
+      "lng": 126.955805733352,
+      "placeName": "한강대교남단교차로",
+      "address": "서울 동작구 본동",
+      "placeUrl": "http://place.map.kakao.com/8142775",
+      "kakaoCategory": "교통,수송 > 도로시설 > 교차로"
+    },
+    {
+      "t": "03:46",
+      "sec": 226,
+      "name": "여의도",
+      "area": "영등포구",
+      "q": [
+        "여의도"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "자막 '어 여의도다' 및 여의도 빌딩가 도로 진입 후 도착",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5250892160129,
+      "lng": 126.947545050571,
+      "placeName": "한강",
+      "address": "서울 영등포구 여의도동",
+      "placeUrl": "http://place.map.kakao.com/13121007",
+      "kakaoCategory": "여행 > 관광,명소 > 강"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-24T23:48:10.610Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}
