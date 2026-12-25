@@ -1,0 +1,232 @@
+{
+  "id": "O7J_Xy5WE4o",
+  "title": "T맵 VS 현기순정. 누가 더 빠른 길을 찾는지 아시나요?",
+  "date": "2023-12-07",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/O7J_Xy5WE4o/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "03:07",
+      "sec": 187,
+      "name": "상도터널",
+      "area": "동작구",
+      "q": [
+        "상도터널"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "내비게이션 안내 및 터널 앞 '상도터널' 표지판, 8시 22분 상도터널 통과 자막",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.50845498302956,
+      "lng": 126.95200161540055,
+      "placeName": "상도터널",
+      "address": "서울 동작구 본동 481",
+      "placeUrl": "http://place.map.kakao.com/8388727",
+      "kakaoCategory": "교통,수송 > 도로시설 > 터널"
+    },
+    {
+      "t": "03:20",
+      "sec": 200,
+      "name": "한강대교",
+      "area": "용산구",
+      "q": [
+        "한강대교"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "한강대교 주행 장면 및 자막, 좌측 상단 '한강대교' 표시",
+      "comment": "출근 시간대 정체가 심함",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5158498807079,
+      "lng": 126.957644637952,
+      "placeName": "한강대교",
+      "address": "서울 용산구 이촌동 327",
+      "placeUrl": "http://place.map.kakao.com/61527402",
+      "kakaoCategory": "교통,수송 > 도로시설 > 교량,다리 > 대교"
+    },
+    {
+      "t": "05:40",
+      "sec": 340,
+      "name": "남산2호터널",
+      "area": "용산구",
+      "q": [
+        "남산2호터널"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "좌측 상단 '남산2호터널' 표시 및 터널 진입 화면, 40km 크루즈 주행",
+      "comment": "동굴 체험 같고 안락함",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.54342941043551,
+      "lng": 126.98896963212617,
+      "placeName": "남산2호터널보도육교",
+      "address": "서울 용산구 이태원동 488",
+      "placeUrl": "http://place.map.kakao.com/27276315",
+      "kakaoCategory": "교통,수송 > 도로시설 > 육교"
+    },
+    {
+      "t": "06:08",
+      "sec": 368,
+      "name": "회현역 교차로 (퇴계로)",
+      "area": "중구",
+      "q": [
+        "회현역",
+        "퇴계로"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "좌측 상단 '회현역' 표시 및 회현역 부근 고가하부 도로 주행 화면",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.55876114587941,
+      "lng": 126.9784372569283,
+      "placeName": "회현역 4호선",
+      "address": "서울 중구 퇴계로 지하 54",
+      "placeUrl": "http://place.map.kakao.com/21160642",
+      "kakaoCategory": "교통,수송 > 지하철,전철 > 수도권4호선"
+    },
+    {
+      "t": "06:40",
+      "sec": 400,
+      "name": "동대입구역 (장충단로)",
+      "area": "중구",
+      "q": [
+        "동대입구역",
+        "장충단로"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "좌측 상단 '동대입구역', 내비 화면 '중구 장충단로' 표시",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.55905581925076,
+      "lng": 127.00531600900922,
+      "placeName": "동대입구역 3호선",
+      "address": "서울 중구 동호로 지하 256",
+      "placeUrl": "http://place.map.kakao.com/21160629",
+      "kakaoCategory": "교통,수송 > 지하철,전철 > 수도권3호선"
+    },
+    {
+      "t": "07:05",
+      "sec": 425,
+      "name": "신세계백화점 본점 교차로",
+      "area": "중구",
+      "q": [
+        "신세계백화점 본점"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "좌측 상단 '신세계백화점', 한국은행 및 신세계백화점 앞 사거리 주행",
+      "comment": "의외로 도로가 원활함",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.56091856938289,
+      "lng": 126.9809786946529,
+      "placeName": "신세계백화점 본점 더 리저브",
+      "address": "서울 중구 소공로 63",
+      "placeUrl": "http://place.map.kakao.com/7969138",
+      "kakaoCategory": "가정,생활 > 백화점 > 신세계백화점"
+    },
+    {
+      "t": "07:46",
+      "sec": 466,
+      "name": "종로5가 교차로",
+      "area": "종로구",
+      "q": [
+        "종로5가역",
+        "종로5가교차로"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "좌측 상단 '종로5가' 표시, 종로5가 교차로 주행 화면",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.57097610838373,
+      "lng": 127.00153834521934,
+      "placeName": "종로5가역 1호선",
+      "address": "서울 종로구 종로 지하 216",
+      "placeUrl": "http://place.map.kakao.com/21160791",
+      "kakaoCategory": "교통,수송 > 지하철,전철 > 수도권1호선"
+    },
+    {
+      "t": "08:01",
+      "sec": 481,
+      "name": "SGI서울보증 본사",
+      "area": "종로구",
+      "q": [
+        "SGI서울보증 본사",
+        "SGI서울보증 본사 주차장"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "내비게이션 목적지 'SGI서울보증 본사' 및 주차장 진입 자막 '도착했습니다'",
+      "comment": "전 직장 출근지 챌린지 성공",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5736574782505,
+      "lng": 127.000588644734,
+      "placeName": "SGI서울보증 본사",
+      "address": "서울 종로구 김상옥로 29",
+      "placeUrl": "http://place.map.kakao.com/11641269",
+      "kakaoCategory": "금융,보험 > 금융서비스 > 보험사 > SGI서울보증"
+    },
+    {
+      "t": "09:41",
+      "sec": 581,
+      "name": "서울시청",
+      "area": "중구",
+      "q": [
+        "서울시청"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "서울시청 청사 외관 통과 화면 및 도착 자막 '서울시청 -2분'",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.56682420267543,
+      "lng": 126.978652258823,
+      "placeName": "서울특별시청",
+      "address": "서울 중구 세종대로 110",
+      "placeUrl": "http://place.map.kakao.com/8430129",
+      "kakaoCategory": "사회,공공기관 > 지방행정기관 > 시청 > 특별시청"
+    },
+    {
+      "t": "09:48",
+      "sec": 588,
+      "name": "반포한강공원",
+      "area": "서초구",
+      "q": [
+        "반포한강공원"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "반포한강공원 주차장 진입 화면 및 '반포한강공원 +2분' 자막",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.51081992690844,
+      "lng": 126.99716104081192,
+      "placeName": "반포한강공원",
+      "address": "서울 서초구 반포동 115-5",
+      "placeUrl": "http://place.map.kakao.com/8142957",
+      "kakaoCategory": "여행 > 공원 > 도시근린공원"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-25T23:39:29.151Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

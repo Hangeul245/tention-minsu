@@ -1,0 +1,59 @@
+{
+  "id": "lwmN3QXGi9I",
+  "title": "제네시스보다 아우디를 선택해야 할 이유가 있을까요? A5에서 스팅어의 맛이 납니다.",
+  "date": "2023-12-01",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/lwmN3QXGi9I/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "02:00",
+      "sec": 120,
+      "name": "광명스피돔",
+      "area": "광명시",
+      "q": [
+        "광명스피돔",
+        "광명스피돔 주차장"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면에 비치는 돔 형태의 대형 경기장 건물 외관과 5·6번 주차장 표지",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.466785416094375,
+      "lng": 126.84519235792209,
+      "placeName": "광명스피돔 경륜본장",
+      "address": "경기 광명시 광명로 721",
+      "placeUrl": "http://place.map.kakao.com/9684313",
+      "kakaoCategory": "스포츠,레저 > 자전거,싸이클 > 경륜장"
+    },
+    {
+      "t": "12:53",
+      "sec": 773,
+      "name": "포일로 방지턱 구간",
+      "area": "의왕시",
+      "q": [
+        "포일로",
+        "생고개로"
+      ],
+      "access": "open",
+      "confidence": 0.85,
+      "note": "11:41 표지판(과천, 북의왕IC, 생고개로) 통과 후 12:53 자막 '방지턱 지옥 LEVEL2' 및 고가도로 하부 비닐하우스 농로",
+      "comment": "날것의 방지턱이 많은 험로 도로",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.38970507172978,
+      "lng": 126.97604661752275,
+      "placeName": "삼성래미안아파트",
+      "address": "경기 의왕시 포일로 39",
+      "placeUrl": "http://place.map.kakao.com/23814002",
+      "kakaoCategory": "부동산 > 주거시설 > 아파트"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-25T23:40:42.675Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

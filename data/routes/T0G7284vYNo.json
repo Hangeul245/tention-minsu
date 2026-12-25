@@ -1,0 +1,36 @@
+{
+  "id": "T0G7284vYNo",
+  "title": "쏘나타 한 달 타고 K5 한 시간 시승. 채널이 작아 미안해.",
+  "date": "2023-12-17",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/T0G7284vYNo/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "00:21",
+      "sec": 21,
+      "name": "기아 강남영동지점",
+      "area": "강남구",
+      "q": [
+        "기아 강남영동지점",
+        "기아 강남드라이빙센터"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "자막 '기아자동차 강남 시승센터를 다녀왔습니다', 화면 00:55 지도 내 '강남영동 지점 (서울시 강남구 강남대로 580)' 표시",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.51358783207266,
+      "lng": 127.02071272518161,
+      "placeName": "기아 강남영동지점",
+      "address": "서울 강남구 강남대로 580",
+      "placeUrl": "http://place.map.kakao.com/15094456",
+      "kakaoCategory": "교통,수송 > 자동차 > 자동차판매점 > 기아"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-25T23:38:48.347Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

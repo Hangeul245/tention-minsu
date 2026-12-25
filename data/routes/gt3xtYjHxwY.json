@@ -1,0 +1,81 @@
+{
+  "id": "gt3xtYjHxwY",
+  "title": "24시간 자동차에서 살아남기",
+  "date": "2023-12-21",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/gt3xtYjHxwY/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "02:15",
+      "sec": 135,
+      "name": "강촌 북한강변 차박지",
+      "area": "춘천시",
+      "q": [
+        "강촌교"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "02:15 교각 밑 차박 장소 및 09:18 내비/지도 화면(강촌 현대오일뱅크 인근 북한강변)",
+      "comment": "드론은 비행 가능하지만 화장실이 없고 무서움",
+      "category": "stay",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.81710291681088,
+      "lng": 127.6333926081214,
+      "placeName": "강촌교",
+      "address": "강원특별자치도 춘천시 남산면 강촌리 산 188",
+      "placeUrl": "http://place.map.kakao.com/8173447",
+      "kakaoCategory": "교통,수송 > 도로시설 > 교량,다리 > 대교"
+    },
+    {
+      "t": "10:18",
+      "sec": 618,
+      "name": "GS25 강촌중앙점",
+      "area": "춘천시",
+      "q": [
+        "GS25 강촌중앙점"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "10:01 내비 음성안내 'GS25 강촌중앙점' 및 10:18 편의점 건물 간판",
+      "comment": "강물 범람 방송 후 이동해 아침으로 컵라면을 먹음",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.813459107066755,
+      "lng": 127.63396790921385,
+      "placeName": "GS25 강촌중앙점",
+      "address": "강원특별자치도 춘천시 남산면 강촌로 63",
+      "placeUrl": "http://place.map.kakao.com/12293541",
+      "kakaoCategory": "가정,생활 > 편의점 > GS25"
+    },
+    {
+      "t": "12:38",
+      "sec": 758,
+      "name": "아침고요수목원",
+      "area": "가평군",
+      "q": [
+        "아침고요수목원"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "12:31 지도 화면 '아침고요수목원 공중화장실', 12:41 자막 '아침고요수목원 화장실 추천', 12:44 수목원 주차장 화면",
+      "recommended": true,
+      "comment": "가평에서 급할 때 깨끗한 화장실 이용하기 좋음",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.74300402014755,
+      "lng": 127.35166124525132,
+      "placeName": "아침고요수목원",
+      "address": "경기 가평군 상면 수목원로 427",
+      "placeUrl": "http://place.map.kakao.com/25855305",
+      "kakaoCategory": "여행 > 관광,명소 > 수목원,식물원"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-25T23:33:37.986Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}
