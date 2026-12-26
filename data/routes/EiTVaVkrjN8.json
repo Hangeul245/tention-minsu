@@ -1,0 +1,129 @@
+{
+  "id": "EiTVaVkrjN8",
+  "title": "제주도 한달 살기",
+  "date": "2023-11-18",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/EiTVaVkrjN8/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "08:05",
+      "sec": 485,
+      "name": "자구리공원",
+      "area": "서귀포시",
+      "q": [
+        "자구리공원",
+        "자구리해안"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "화면 석조물 및 자막 '자구리공원인가 라고 하는데 아침저녁으로 산책하기 너무 좋다'",
+      "recommended": true,
+      "comment": "숙소 근처 산책 및 운동하기 좋은 해안 공원",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.24174694511239,
+      "lng": 126.5673828731457,
+      "placeName": "자구리문화예술공원",
+      "address": "제주특별자치도 서귀포시 칠십리로 120-12",
+      "placeUrl": "http://place.map.kakao.com/25413887",
+      "kakaoCategory": "여행 > 공원"
+    },
+    {
+      "t": "08:33",
+      "sec": 513,
+      "name": "멜버즈",
+      "area": "서귀포시",
+      "q": [
+        "멜버즈",
+        "서귀포 멜버즈"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제공된 카카오맵 후보 목록에 영상 속 '멜버즈'와 정확히 일치하는 위치가 없으므로 선택할 후보가 없습니다.",
+      "comment": "동네 근처에 있는 예쁘고 분위기 좋은 카페",
+      "category": "food",
+      "precision": "area",
+      "status": "auto",
+      "lat": 33.2540646255023,
+      "lng": 126.559563466911,
+      "address": "제주특별자치도 서귀포시",
+      "aiChecked": "2026-12-26T23:20:14.743Z"
+    },
+    {
+      "t": "09:07",
+      "sec": 547,
+      "name": "발랄한맥주",
+      "area": "서귀포시",
+      "q": [
+        "발랄한맥주"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "가게 간판 '발랄한맥주', 억텐션 멘트 '발랄한 맥주 한 번 와보시는 것 추천'",
+      "recommended": true,
+      "comment": "가성비 좋고 안주 맛도 괜찮아 방문 추천",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.2433659347413,
+      "lng": 126.563158019116,
+      "placeName": "발랄한맥주",
+      "address": "제주특별자치도 서귀포시 솔동산로22번길 8",
+      "placeUrl": "http://place.map.kakao.com/664290097",
+      "kakaoCategory": "음식점 > 술집 > 호프,요리주점"
+    },
+    {
+      "t": "12:35",
+      "sec": 755,
+      "name": "우도",
+      "area": "우도면",
+      "q": [
+        "우도"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 및 음성 '인상깊었던 곳 우도', 우도 해안 및 전기바이크 타는 영상",
+      "recommended": true,
+      "comment": "전기 바이크 타고 바람 쐬기 좋은 가장 제주다운 섬",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.5044199749505,
+      "lng": 126.955582257582,
+      "placeName": "우도",
+      "address": "제주특별자치도 제주시 우도면 연평리",
+      "placeUrl": "http://place.map.kakao.com/8025182",
+      "kakaoCategory": "여행 > 관광,명소 > 섬"
+    },
+    {
+      "t": "13:27",
+      "sec": 807,
+      "name": "훈데르트 윈즈",
+      "area": "우도면",
+      "q": [
+        "훈데르트 윈즈",
+        "훈데르트바서파크 훈데르트 윈즈"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "자막 '훈데르트 윈즈라는 카페', 음성 '우도 가면 꼭 가보시는 것을 추천'",
+      "recommended": true,
+      "comment": "외국 휴양지 느낌 나는 바다 바로 앞 최상위권 카페",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.492089506221895,
+      "lng": 126.95523560416883,
+      "placeName": "훈데르트윈즈",
+      "address": "제주특별자치도 제주시 우도면 우도해안길 32-2",
+      "placeUrl": "http://place.map.kakao.com/676261169",
+      "kakaoCategory": "음식점 > 카페"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-26T23:20:14.743Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

@@ -1,0 +1,59 @@
+{
+  "id": "3K06mNn0PhY",
+  "title": "제네시스 오너라면 견뎌야 합니다. G70 2.0 스포츠 패키지 [렌터카푸어 : EP 36]",
+  "date": "2023-11-04",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/3K06mNn0PhY/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "02:38",
+      "sec": 158,
+      "name": "원앤온리",
+      "area": "서귀포시",
+      "q": [
+        "원앤온리",
+        "원앤온리 카페"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면 속 ONE AND ONLY 상호 간판과 산방산 배경, 구독자와 만나 차를 마신 제주 필수 코스 카페 언급",
+      "recommended": true,
+      "comment": "외국 같은 분위기의 예쁜 카페로 제주 필수 방문 코스",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.2392223486155,
+      "lng": 126.319192490757,
+      "placeName": "원앤온리",
+      "address": "제주특별자치도 서귀포시 안덕면 산방로 141",
+      "placeUrl": "http://place.map.kakao.com/217787831",
+      "kakaoCategory": "음식점 > 카페"
+    },
+    {
+      "t": "12:25",
+      "sec": 745,
+      "name": "서귀포 숙소",
+      "area": "서귀포시",
+      "q": [],
+      "access": "open",
+      "confidence": 0.8,
+      "note": "연비 주행 도착 후 빌라 주차장 입고 및 숙소 내부 실내 장면, 오션뷰 창가 인터뷰",
+      "recommended": true,
+      "comment": "차보다 집을 사고 싶게 만드는 만족스러운 퀄리티의 숙소",
+      "category": "stay",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.3049435538527,
+      "lng": 126.316400571356,
+      "placeName": "제주신화월드",
+      "address": "제주특별자치도 서귀포시 안덕면 신화역사로304번길 38",
+      "placeUrl": "http://place.map.kakao.com/1416818260",
+      "kakaoCategory": "여행 > 숙박 > 호텔"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-26T23:17:52.457Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

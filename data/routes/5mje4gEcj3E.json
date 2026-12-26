@@ -1,0 +1,79 @@
+{
+  "id": "5mje4gEcj3E",
+  "title": "하이브리드 사면 손해보는 사람이 있다고요? 쏘렌토 하이브리드 306km 장거리 주행. [렌터카푸어 : EP 38]",
+  "date": "2023-11-27",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/5mje4gEcj3E/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "03:07",
+      "sec": 187,
+      "name": "건천휴게소 주유소 서울방향",
+      "area": "경주시",
+      "q": [
+        "건천휴게소 주유소 서울방향",
+        "건천휴게소 서울방향"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면에 '건천 ex-OIL' 주유소 간판이 보이고 9분 16초 지도에 경주 건천에서 출발로 표시됨",
+      "comment": "주유 가격이 많이 내림",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.8315070652775,
+      "lng": 129.108338871918,
+      "placeName": "건천휴게소주유소 서울방향",
+      "address": "경북 경주시 건천읍 경부고속도로 76-1",
+      "placeUrl": "http://place.map.kakao.com/1642260918",
+      "kakaoCategory": "교통,수송 > 자동차 > 주유,가스 > 주유소 > EX OIL"
+    },
+    {
+      "t": "09:37",
+      "sec": 577,
+      "name": "충주휴게소 양평방향",
+      "area": "충주시",
+      "q": [
+        "충주휴게소 양평방향"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "자막과 음성 '이제 충주휴게소를 앞에 두고 있고'",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.0232414682995,
+      "lng": 127.839251756225,
+      "placeName": "충주휴게소 양평방향",
+      "address": "충북 충주시 중앙탑면 중부내륙고속도로 230-1",
+      "placeUrl": "http://place.map.kakao.com/21328231",
+      "kakaoCategory": "교통,수송 > 휴게소 > 고속도로휴게소"
+    },
+    {
+      "t": "11:08",
+      "sec": 668,
+      "name": "여주휴게소 인천방향",
+      "area": "여주시",
+      "q": [
+        "여주휴게소 인천방향"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "자막과 음성 '여주휴게소까지 19.2km 정도 남았습니다'",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.2398269599347,
+      "lng": 127.570050891776,
+      "placeName": "여주휴게소 인천방향 (27년2월재오픈예정)",
+      "address": "경기 여주시 가남읍 화평길 116",
+      "placeUrl": "http://place.map.kakao.com/24062960",
+      "kakaoCategory": "교통,수송 > 휴게소 > 고속도로휴게소"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-26T22:56:24.869Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

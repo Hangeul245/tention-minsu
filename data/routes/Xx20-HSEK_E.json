@@ -1,0 +1,39 @@
+{
+  "id": "Xx20-HSEK_E",
+  "title": "어느 쪽이 개이득일까? K5 페리. 쏘나타와 견적 비교.",
+  "date": "2023-10-28",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/Xx20-HSEK_E/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "07:18",
+      "sec": 438,
+      "name": "비에노즈",
+      "area": "애월읍",
+      "q": [
+        "비에노즈",
+        "카페 비에노즈"
+      ],
+      "access": "open",
+      "confidence": 1,
+      "note": "AI 검수: 영상 속 건물 외벽에 표시된 vienoz 로고와 루프탑 바다 뷰 등이 제주시 한림읍 한림해안로 674에 위치한 카페 비에노즈와 일치합니다.",
+      "recommended": true,
+      "comment": "애월 북적거리는 카페 대신 추천, 뷰가 미쳤고 넓고 예쁨",
+      "category": "food",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.4424250162809,
+      "lng": 126.28405633777,
+      "address": "제주특별자치도 제주시 한림읍 한림해안로 674",
+      "placeName": "비에노즈",
+      "placeUrl": "http://place.map.kakao.com/1816140460",
+      "kakaoCategory": "음식점 > 카페",
+      "aiChecked": "2026-12-26T23:22:34.419Z"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-26T23:22:34.419Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

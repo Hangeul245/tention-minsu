@@ -1,0 +1,35 @@
+{
+  "id": "N-ajANFTuGg",
+  "title": "G70을 한 달 타보며 스팅어와 다른 차라는 것을 알게 되었습니다.  [렌터카푸어 : EP 37]",
+  "date": "2023-11-21",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/N-ajANFTuGg/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "name": "칠십리로",
+      "area": "서귀포시",
+      "q": [
+        "칠십리로"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "09:50 네비게이션 화면에 '서귀포시 칠십리로' 표시 및 제주도 해안도로(서귀포 보목동 인근 해안도로) 주행",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 33.240489125305686,
+      "lng": 126.5650435734089,
+      "placeName": "호텔화인 제주",
+      "address": "제주특별자치도 서귀포시 칠십리로 87",
+      "placeUrl": "http://place.map.kakao.com/26521295",
+      "kakaoCategory": "여행 > 숙박 > 호텔"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-26T22:58:44.865Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}
