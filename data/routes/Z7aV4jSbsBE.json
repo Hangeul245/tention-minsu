@@ -1,0 +1,57 @@
+{
+  "id": "Z7aV4jSbsBE",
+  "title": "전 K5 차주의 쏘나타 디엣지 롱텀 운행기. 이용하면서 느낀 추천 트림과 옵션 말씀드릴게요 [렌터카푸어 : EP 34]",
+  "date": "2023-10-17",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/Z7aV4jSbsBE/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "name": "광명스피돔",
+      "area": "광명시",
+      "q": [
+        "광명스피돔"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "광명스피돔(경륜장) 건물 외관과 야외 주차장",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.466785416094375,
+      "lng": 126.84519235792209,
+      "placeName": "광명스피돔 경륜본장",
+      "address": "경기 광명시 광명로 721",
+      "placeUrl": "http://place.map.kakao.com/9684313",
+      "kakaoCategory": "스포츠,레저 > 자전거,싸이클 > 경륜장"
+    },
+    {
+      "t": "04:48",
+      "sec": 288,
+      "name": "삼성산터널",
+      "area": "관악구",
+      "q": [
+        "삼성산터널"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "AI 검수: 영상에 언급된 삼성산터널은 강남순환도시고속도로에 위치하고 관악구와 인접한 금천구 시흥동에 실제로 존재하는 터널과 일치한다",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.45483092051958,
+      "lng": 126.91075817289453,
+      "address": "서울 금천구 시흥동 산 112-8",
+      "placeName": "삼성산터널",
+      "placeUrl": "http://place.map.kakao.com/15150160",
+      "kakaoCategory": "교통,수송 > 도로시설 > 터널",
+      "aiChecked": "2026-12-27T23:31:43.062Z"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-27T23:31:43.062Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

@@ -1,0 +1,57 @@
+{
+  "id": "QFacGE9tQus",
+  "title": "잘 만들고 샷다내린 르노 XM3.",
+  "date": "2023-10-13",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/QFacGE9tQus/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "00:11",
+      "sec": 11,
+      "name": "광명스피돔",
+      "area": "광명시",
+      "q": [
+        "광명스피돔",
+        "광명스피돔 주차장"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "00:11 및 00:31 드론 뷰에 광명스피돔(경륜장) 돔 건물과 주차장이 선명하게 나타남",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.466785416094375,
+      "lng": 126.84519235792209,
+      "placeName": "광명스피돔 경륜본장",
+      "address": "경기 광명시 광명로 721",
+      "placeUrl": "http://place.map.kakao.com/9684313",
+      "kakaoCategory": "스포츠,레저 > 자전거,싸이클 > 경륜장"
+    },
+    {
+      "t": "02:33",
+      "sec": 153,
+      "name": "광명터널",
+      "area": "광명시",
+      "q": [
+        "광명터널"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "02:33 도로 표지판 '광명터널 500m' 확인 후 터널 주행",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.43318042430441,
+      "lng": 126.86831246379191,
+      "placeName": "광명터널",
+      "address": "경기 광명시 소하동 1109-8",
+      "placeUrl": "http://place.map.kakao.com/8183156",
+      "kakaoCategory": "교통,수송 > 도로시설 > 터널"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-27T23:26:22.872Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

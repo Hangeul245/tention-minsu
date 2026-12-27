@@ -1,0 +1,133 @@
+{
+  "id": "Mxeuo9Rb47A",
+  "title": "0원 부터 100만원까지, 갈수록 비싸지는 7번 국도 해돋이",
+  "date": "2026-12-27",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/Mxeuo9Rb47A/maxresdefault.jpg",
+  "chapters": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "title": "인트로"
+    },
+    {
+      "t": "00:28",
+      "sec": 28,
+      "title": "첫 번째 장소: 포항 | 가장 추운 곳에서의 기다림"
+    },
+    {
+      "t": "07:08",
+      "sec": 428,
+      "title": "두 번째 장소: 울진 | 어둠 끝에 마주한 첫 빛"
+    },
+    {
+      "t": "12:20",
+      "sec": 740,
+      "title": "세 번째 장소: 삼척 | 파도와 온기 사이의 쉼표"
+    },
+    {
+      "t": "20:03",
+      "sec": 1203,
+      "title": "네 번째 장소: 속초 | 화려함보다 깊었던 온기"
+    },
+    {
+      "t": "27:22",
+      "sec": 1642,
+      "title": "여행을 마치며"
+    }
+  ],
+  "stops": [
+    {
+      "t": "00:28",
+      "sec": 28,
+      "name": "포항",
+      "area": "포항시",
+      "q": [
+        "포항시"
+      ],
+      "access": "open",
+      "confidence": 0.7,
+      "note": "AI 검수: 영상의 첫 번째 장소는 포항시 남구에 위치한 호미곶으로, 7번 국도와 가까운 대표적인 일출 명소이다.",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 36.0780561712913,
+      "lng": 129.56973687334,
+      "placeName": "호미곶",
+      "address": "경북 포항시 남구 호미곶면 대보리",
+      "placeUrl": "http://place.map.kakao.com/8161524",
+      "kakaoCategory": "여행 > 관광,명소",
+      "aiChecked": "2026-12-27T23:31:12.943Z"
+    },
+    {
+      "t": "07:08",
+      "sec": 428,
+      "name": "울진",
+      "area": "울진군",
+      "q": [
+        "울진군"
+      ],
+      "access": "open",
+      "confidence": 0.6,
+      "note": "AI 검수: 영상의 두 번째 장소는 울진의 해안에서 일출을 보는 것으로 보이며, 후보 중 해안 스카이레일이 가장 일출 관람에 적합해 보인다",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.05587440494166,
+      "lng": 129.42841410848942,
+      "placeName": "죽변해안스카이레일",
+      "address": "경북 울진군 죽변면 죽변중앙로 235-12",
+      "placeUrl": "http://place.map.kakao.com/1933750946",
+      "kakaoCategory": "여행 > 관광,명소",
+      "aiChecked": "2026-12-27T23:31:14.460Z"
+    },
+    {
+      "t": "12:20",
+      "sec": 740,
+      "name": "삼척",
+      "area": "삼척시",
+      "q": [
+        "삼척시"
+      ],
+      "access": "open",
+      "confidence": 0.6,
+      "note": "AI 검수: 영상 제목과 파도·온기 사이라는 표현이 해변 일출 명소와 가장 일치해 용화해변을 후보로 판단",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.2896772415477,
+      "lng": 129.305368120565,
+      "placeName": "용화해변",
+      "address": "강원특별자치도 삼척시 근덕면 용화리 14-5",
+      "placeUrl": "http://place.map.kakao.com/10704292",
+      "kakaoCategory": "여행 > 관광,명소 > 해수욕장,해변",
+      "aiChecked": "2026-12-27T23:31:15.873Z"
+    },
+    {
+      "t": "20:03",
+      "sec": 1203,
+      "name": "속초",
+      "area": "속초시",
+      "q": [
+        "속초시"
+      ],
+      "access": "open",
+      "confidence": 0.6,
+      "note": "AI 검수: 영상의 네 번째 장소가 속초이며, 해돋이와 관련된 일반적인 명소로 해변이 가장 가능성이 높아 속초해수욕장을 선택",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 38.19005288814373,
+      "lng": 128.60409847805983,
+      "placeName": "속초해수욕장",
+      "address": "강원특별자치도 속초시 해오름로 186",
+      "placeUrl": "http://place.map.kakao.com/22099937",
+      "kakaoCategory": "여행 > 관광,명소 > 해수욕장,해변",
+      "aiChecked": "2026-12-27T23:31:19.665Z"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-27T23:31:19.665Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}
