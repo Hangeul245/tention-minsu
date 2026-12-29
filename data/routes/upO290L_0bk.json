@@ -1,0 +1,36 @@
+{
+  "id": "upO290L_0bk",
+  "title": "BMW X3와 제네시스 GV70. 후회없는 선택을 하고 싶다면 보시기 바랍니다.",
+  "date": "2023-09-22",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/upO290L_0bk/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "03:10",
+      "sec": 190,
+      "name": "중앙대학교 광명병원 부근 도로",
+      "area": "광명시",
+      "q": [
+        "중앙대학교광명병원"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면 우측에 중앙대학교광명병원 건물과 명칭이 명확히 보임",
+      "comment": "엔진음과 외부 소음 억제력이 뛰어남",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.424592215665854,
+      "lng": 126.88591674595658,
+      "placeName": "중앙대학교광명병원",
+      "address": "경기 광명시 덕안로 110",
+      "placeUrl": "http://place.map.kakao.com/827464898",
+      "kakaoCategory": "의료,건강 > 병원 > 종합병원"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-29T02:55:40.028Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

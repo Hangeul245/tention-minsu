@@ -1,0 +1,35 @@
+{
+  "id": "sCHaM0i8stE",
+  "title": "싼타페 2.5T 2WD. 가격이 올랐지만 대안은 없다.",
+  "date": "2023-09-17",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/sCHaM0i8stE/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "00:51",
+      "sec": 51,
+      "name": "시흥 거북섬",
+      "area": "시흥시",
+      "q": [
+        "거북섬"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면 속 거북섬 해안도로 및 거북섬 정류장 표지판",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.32081415462981,
+      "lng": 126.67880589844523,
+      "placeName": "거북섬",
+      "address": "경기 시흥시 거북섬로 120",
+      "placeUrl": "http://place.map.kakao.com/418581952",
+      "kakaoCategory": "여행 > 관광,명소 > 섬"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-29T02:58:35.903Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

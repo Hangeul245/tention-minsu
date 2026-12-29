@@ -1,0 +1,57 @@
+{
+  "id": "wDQJ-OrTpXo",
+  "title": "스팅어에 꽂혔던 동생이 쏘나타가 사고 싶어진 이유. 경주 to 서울 주행기 [렌터카푸어 : EP 33]",
+  "date": "2023-10-06",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/wDQJ-OrTpXo/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "name": "경주",
+      "area": "경주시",
+      "q": [
+        "경주시"
+      ],
+      "access": "open",
+      "confidence": 0.4,
+      "note": "AI 검수: 지역 단위 지점 - 영상에서 언급된 지점이 단순히 '경주' 전체를 의미하므로 특정 후보와 정확히 일치하지 않는다",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 35.8347762643542,
+      "lng": 129.226975518857,
+      "placeName": "동궁과월지",
+      "address": "경북 경주시 원화로 102",
+      "placeUrl": "http://place.map.kakao.com/8179010",
+      "kakaoCategory": "여행 > 관광,명소 > 연못",
+      "areaLevel": true,
+      "aiChecked": "2026-12-29T03:05:13.725Z"
+    },
+    {
+      "t": "00:00",
+      "sec": 0,
+      "name": "서울",
+      "area": "서울특별시",
+      "q": [
+        "서울특별시"
+      ],
+      "access": "open",
+      "confidence": 0.4,
+      "note": "AI 검수: 지역 단위 지점 - 영상에서 표시된 지점이 단순히 '서울'이라는 도시 전체를 의미하므로 특정 후보와 일치하지 않는다",
+      "category": "drive",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.5668260046608,
+      "lng": 126.978652258309,
+      "address": "서울",
+      "areaLevel": true,
+      "aiChecked": "2026-12-29T03:05:15.554Z"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-29T03:05:15.554Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

@@ -1,0 +1,54 @@
+{
+  "id": "KlixglPr-dk",
+  "title": "여유있는 GV70 오우너는 연봉이 얼마일까?",
+  "date": "2023-09-13",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/KlixglPr-dk/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "00:26",
+      "sec": 26,
+      "name": "포일사과나무유치원 인근",
+      "area": "의왕시",
+      "q": [
+        "포일사과나무유치원"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "화면에 '공립포일사과나무유치원' 건물 간판 및 어린이 보호구역 도로 표지판 노출 (00:30)",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.4003461531809,
+      "lng": 126.987947075247,
+      "placeName": "포일사과나무유치원",
+      "address": "경기 의왕시 이미로 16",
+      "placeUrl": "http://place.map.kakao.com/576017692",
+      "kakaoCategory": "교육,학문 > 유아교육 > 유치원"
+    },
+    {
+      "t": "02:16",
+      "sec": 136,
+      "name": "청계동 매봉마을",
+      "area": "의왕시",
+      "q": [
+        "매봉마을"
+      ],
+      "access": "open",
+      "confidence": 0.85,
+      "note": "AI 검수: 정확한 장소 못 찾음 - 제시된 카카오맵 후보들은 모두 서울 강남·서초 지역에 위치하고 있어 의왕시 청계동 매봉마을과 일치하지 않는다",
+      "category": "drive",
+      "precision": "area",
+      "status": "auto",
+      "lat": 37.3447600461019,
+      "lng": 126.968273810339,
+      "address": "경기 의왕시",
+      "aiChecked": "2026-12-29T03:05:11.933Z"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-29T03:05:11.934Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

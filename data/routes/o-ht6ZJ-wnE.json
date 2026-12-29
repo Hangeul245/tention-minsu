@@ -1,0 +1,140 @@
+{
+  "id": "o-ht6ZJ-wnE",
+  "title": "자차로 퀵서비스 알바 시급 상황.",
+  "date": "2023-09-30",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/o-ht6ZJ-wnE/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "02:54",
+      "sec": 174,
+      "name": "사당로 픽업지",
+      "area": "동작구",
+      "q": [
+        "사당로"
+      ],
+      "access": "open",
+      "confidence": 0.8,
+      "note": "자막 '첫번째 픽업 동작구 사당로 10:49'",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.48528852311765,
+      "lng": 126.98167629035197,
+      "placeName": "이수역 7호선",
+      "address": "서울 동작구 사당로 지하 310",
+      "placeUrl": "http://place.map.kakao.com/21160773",
+      "kakaoCategory": "교통,수송 > 지하철,전철 > 수도권7호선"
+    },
+    {
+      "t": "04:19",
+      "sec": 259,
+      "name": "동작대로 픽업지",
+      "area": "서초구",
+      "q": [
+        "동작대로"
+      ],
+      "access": "open",
+      "confidence": 0.8,
+      "note": "자막 '두번째 픽업 서초구 동작대로 11:05'",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.49002892317356,
+      "lng": 126.98299358213356,
+      "placeName": "서초서울마더스성형외과의원",
+      "address": "서울 서초구 동작대로 150",
+      "placeUrl": "http://place.map.kakao.com/27304463",
+      "kakaoCategory": "의료,건강 > 병원 > 성형외과"
+    },
+    {
+      "t": "05:08",
+      "sec": 308,
+      "name": "마포대로 배송지",
+      "area": "마포구",
+      "q": [
+        "마포대로"
+      ],
+      "access": "open",
+      "confidence": 0.8,
+      "note": "자막 '첫번째 픽업 완료 마포구 마포대로 11:32'",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.540684101022734,
+      "lng": 126.94836126135837,
+      "placeName": "서울가든호텔",
+      "address": "서울 마포구 마포대로 58",
+      "placeUrl": "http://place.map.kakao.com/14559009",
+      "kakaoCategory": "여행 > 숙박 > 호텔"
+    },
+    {
+      "t": "05:59",
+      "sec": 359,
+      "name": "낙원악기상가",
+      "area": "종로구",
+      "q": [
+        "낙원악기상가"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "화면에 낙원악기상가 건물 및 자막 '두번째 픽업 완료 종로구 삼일대로 12:49'",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5727919244104,
+      "lng": 126.98809593005,
+      "placeName": "낙원악기상가",
+      "address": "서울 종로구 삼일대로 428",
+      "placeUrl": "http://place.map.kakao.com/11504818",
+      "kakaoCategory": "가정,생활 > 상가,아케이드"
+    },
+    {
+      "t": "07:10",
+      "sec": 430,
+      "name": "다산로 픽업지",
+      "area": "중구",
+      "q": [
+        "다산로"
+      ],
+      "access": "open",
+      "confidence": 0.8,
+      "note": "자막 '세번째 픽업 중구 다산로 13:20'",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.5572335102939,
+      "lng": 127.01202382461992,
+      "placeName": "다산로",
+      "address": "서울 중구 신당동 340-172",
+      "placeUrl": "http://place.map.kakao.com/26523078",
+      "kakaoCategory": "교통,수송 > 도로시설 > 도로명"
+    },
+    {
+      "t": "09:14",
+      "sec": 554,
+      "name": "국사봉길 배송지",
+      "area": "동작구",
+      "q": [
+        "국사봉길"
+      ],
+      "access": "open",
+      "confidence": 0.8,
+      "note": "자막 '세번째 픽업 완료 동작구 국사봉길 14:07'",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.49921279804766,
+      "lng": 126.93085773571458,
+      "placeName": "성대전통시장",
+      "address": "서울 동작구 국사봉1길 41",
+      "placeUrl": "http://place.map.kakao.com/18524711",
+      "kakaoCategory": "가정,생활 > 시장"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-29T02:46:34.347Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}
