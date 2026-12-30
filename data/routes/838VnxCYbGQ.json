@@ -1,0 +1,36 @@
+{
+  "id": "838VnxCYbGQ",
+  "title": "싼타페 옵션 넣다보니 혜자가 되어버린 팰리세이드 르블랑. 2.2디젤과 3.8가솔린 중 뭘 타야할까?  [렌터카푸어 : EP 29]",
+  "date": "2023-08-27",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/838VnxCYbGQ/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "02:27",
+      "sec": 147,
+      "name": "시화호수로",
+      "area": "시흥시",
+      "q": [
+        "시화호수로",
+        "거북섬"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "도로 표지판의 '시화호수로', '거북섬' 안내 및 시화호 해안도로 주행 장면",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.3128555338177,
+      "lng": 126.707363327712,
+      "placeName": "에이앤지테크놀로지 본사",
+      "address": "경기 시흥시 시화호수1로 323-4",
+      "placeUrl": "http://place.map.kakao.com/1878760049",
+      "kakaoCategory": "서비스,산업 > 제조업 > 전기,전자 > 자동화장치"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-30T00:53:38.744Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

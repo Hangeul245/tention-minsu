@@ -1,0 +1,81 @@
+{
+  "id": "5D2FhfSqX4U",
+  "title": "쏘카 GV80 깡통 클라스.. 좋지만 꼭 필요하다고 생각되는 옵션. 팰리세이드랑 이게 다르네.",
+  "date": "2023-09-05",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/5D2FhfSqX4U/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "00:00",
+      "sec": 0,
+      "name": "서울대공원 주차장",
+      "area": "과천시",
+      "q": [
+        "서울대공원 주차장",
+        "서울대공원"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "배경의 고가차도와 서울대공원 대형 주차구획, 리프트/동물원 방향 표지판",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.43397705491069,
+      "lng": 127.00751384910699,
+      "placeName": "서울대공원 산들주차장",
+      "address": "경기 과천시 막계동 324-8",
+      "placeUrl": "http://place.map.kakao.com/20517633",
+      "kakaoCategory": "교통,수송 > 교통시설 > 주차장"
+    },
+    {
+      "t": "02:37",
+      "sec": 157,
+      "name": "안양판교로",
+      "area": "의왕시",
+      "q": [
+        "안양판교로",
+        "북의왕IC"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "도로 표지판 '북의왕IC 제2경인고속도로, 과천'",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.39441695416322,
+      "lng": 126.9839457570681,
+      "placeName": "인덕원푸르지오엘센트로아파트",
+      "address": "경기 의왕시 안양판교로 100",
+      "placeUrl": "http://place.map.kakao.com/1546985055",
+      "kakaoCategory": "부동산 > 주거시설 > 아파트"
+    },
+    {
+      "t": "08:18",
+      "sec": 498,
+      "name": "대공원나들길",
+      "area": "과천시",
+      "q": [
+        "대공원나들길",
+        "서울대공원"
+      ],
+      "access": "open",
+      "confidence": 0.85,
+      "note": "서울대공원 진입로의 메타세쿼이아 가로수길 주행 화면",
+      "comment": "길이 예뻐 데이트하고 싶다고 감탄함",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.4329582285766,
+      "lng": 127.001927586893,
+      "placeName": "더워크",
+      "address": "경기 과천시 대공원나들길 32",
+      "placeUrl": "http://place.map.kakao.com/1137554098",
+      "kakaoCategory": "음식점 > 카페"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2026-12-30T00:52:18.568Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}
