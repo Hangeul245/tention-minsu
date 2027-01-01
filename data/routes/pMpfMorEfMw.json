@@ -1,0 +1,60 @@
+{
+  "id": "pMpfMorEfMw",
+  "title": "팰리세이드가 X6, 카이엔보다 좋은 이유. 걔들은 내가 못사는 차잖아. [렌터카푸어 : EP 28]",
+  "date": "2023-08-07",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/pMpfMorEfMw/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "01:49",
+      "sec": 109,
+      "name": "부천체육관",
+      "area": "부천시",
+      "q": [
+        "부천체육관",
+        "부천체육관 제1주차장"
+      ],
+      "access": "open",
+      "confidence": 0.85,
+      "note": "03:19 화면 배경의 돔형 체육관 건물 외관 및 주차장 전경",
+      "recommended": true,
+      "comment": "편안한 승차감과 공간감이 뛰어난 패밀리카로 호평",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.513420835860586,
+      "lng": 126.7632385988074,
+      "placeName": "부천체육관",
+      "address": "경기 부천시 원미구 석천로 293",
+      "placeUrl": "http://place.map.kakao.com/11512875",
+      "kakaoCategory": "스포츠,레저 > 스포츠시설 > 체육관"
+    },
+    {
+      "t": "05:31",
+      "sec": 331,
+      "name": "남부순환로",
+      "area": "관악구",
+      "q": [
+        "남부순환로"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "내비게이션 화면 속 남부순환로210길 진입 안내 및 신림동 일대 지도",
+      "comment": "시속 60km 이상 주행 시 엔진음과 진동이 안정됨",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.48486591037918,
+      "lng": 126.93536649483778,
+      "placeName": "남부순환로",
+      "address": "서울 관악구 봉천동",
+      "placeUrl": "http://place.map.kakao.com/14100253",
+      "kakaoCategory": "교통,수송 > 도로시설 > 도로명"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2027-01-01T00:51:57.652Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

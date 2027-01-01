@@ -1,0 +1,36 @@
+{
+  "id": "I8WWAnzGf3I",
+  "title": "쏘나타 디엣지 찍먹해보고 K5 페이스리프트에 바라는 4가지. [렌터카푸어 : EP 27]",
+  "date": "2023-08-01",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/I8WWAnzGf3I/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "00:05",
+      "sec": 5,
+      "name": "고양종합운동장 주차장",
+      "area": "일산서구",
+      "q": [
+        "고양종합운동장 주차장",
+        "고양종합운동장"
+      ],
+      "access": "open",
+      "confidence": 0.95,
+      "note": "영상 배경의 고양종합운동장 외관 및 주행 중 내비게이션의 대화동 일대 화면",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.6758808513408,
+      "lng": 126.741299081605,
+      "placeName": "고양종합운동장 제2주차장",
+      "address": "경기 고양시 일산서구 중앙로 1601",
+      "placeUrl": "http://place.map.kakao.com/20513248",
+      "kakaoCategory": "교통,수송 > 교통시설 > 주차장"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2027-01-01T00:52:20.828Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}

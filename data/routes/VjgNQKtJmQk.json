@@ -1,0 +1,78 @@
+{
+  "id": "VjgNQKtJmQk",
+  "title": "트랙스를 추천하는 이유와 추천하지 않는 이유",
+  "date": "2023-07-23",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/VjgNQKtJmQk/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "00:40",
+      "sec": 40,
+      "name": "국립과천과학관 주차장",
+      "area": "과천시",
+      "q": [
+        "국립과천과학관 주차장",
+        "국립과천과학관"
+      ],
+      "access": "open",
+      "confidence": 0.85,
+      "note": "00:40 국립과천과학관 특유의 곡선형 은색 돔 건축물 및 대형 야외 주차장 전경",
+      "category": "spot",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.4380767714393,
+      "lng": 127.00584756243433,
+      "placeName": "국립과천과학관",
+      "address": "경기 과천시 상하벌로 110",
+      "placeUrl": "http://place.map.kakao.com/11374610",
+      "kakaoCategory": "문화,예술 > 문화시설 > 과학관"
+    },
+    {
+      "t": "02:28",
+      "sec": 148,
+      "name": "과천 문원동 일대 도로",
+      "area": "과천시",
+      "q": [
+        "문원동"
+      ],
+      "access": "open",
+      "confidence": 0.9,
+      "note": "02:29 도로 표지판 '서울, 문원동 / 과천시청, 사기막골'",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.436451567677,
+      "lng": 127.01389825362084,
+      "placeName": "서울대공원",
+      "address": "경기 과천시 대공원광장로 102",
+      "placeUrl": "http://place.map.kakao.com/7939405",
+      "kakaoCategory": "여행 > 관광,명소 > 테마파크"
+    },
+    {
+      "t": "10:30",
+      "sec": 630,
+      "name": "강남순환도시고속도로",
+      "area": "서울 관악구",
+      "q": [
+        "강남순환도시고속도로"
+      ],
+      "access": "open",
+      "confidence": 0.85,
+      "note": "10:30 터널 주행 장면 및 자막 '핸드폰 네비 먹통이 잦았던 강남순환로에서는'",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.46803294236425,
+      "lng": 126.96437837928153,
+      "placeName": "강남순환로",
+      "address": "서울 관악구 봉천동 29-4",
+      "placeUrl": "http://place.map.kakao.com/1915624076",
+      "kakaoCategory": "교통,수송 > 도로시설 > 도로명"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2027-01-01T01:09:32.396Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}
