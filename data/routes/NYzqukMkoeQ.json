@@ -1,0 +1,78 @@
+{
+  "id": "NYzqukMkoeQ",
+  "title": "K5 1.6T타다가 하이브리드로 돌아와서 느낀 충격적인 2가지. K5 페이스리프트를 고려하고 계신다면. [렌터카푸어 : EP 26]",
+  "date": "2023-07-11",
+  "tags": [],
+  "thumbnail": "https://i.ytimg.com/vi/NYzqukMkoeQ/maxresdefault.jpg",
+  "chapters": [],
+  "stops": [
+    {
+      "t": "00:08",
+      "sec": 8,
+      "name": "과천대로",
+      "area": "과천시",
+      "q": [
+        "과천대로"
+      ],
+      "access": "open",
+      "confidence": 0.85,
+      "note": "00:24 도로 표지판에 '정부과천청사' 안내 확인",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.44070156947185,
+      "lng": 126.99897395707369,
+      "placeName": "과천대로",
+      "address": "경기 과천시 과천동 325-1",
+      "placeUrl": "http://place.map.kakao.com/26523038",
+      "kakaoCategory": "교통,수송 > 도로시설 > 도로명"
+    },
+    {
+      "t": "03:43",
+      "sec": 223,
+      "name": "학의로",
+      "area": "의왕시",
+      "q": [
+        "학의로"
+      ],
+      "access": "open",
+      "confidence": 0.85,
+      "note": "03:43 도로 표지판에 '백운로, 학의로' 안내 확인",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.3881463532833,
+      "lng": 126.988364579263,
+      "placeName": "의왕축구장",
+      "address": "경기 의왕시 학의로 504",
+      "placeUrl": "http://place.map.kakao.com/26559682",
+      "kakaoCategory": "스포츠,레저 > 축구 > 축구장"
+    },
+    {
+      "t": "07:45",
+      "sec": 465,
+      "name": "소하분기점 부근",
+      "area": "광명시",
+      "q": [
+        "소하분기점",
+        "강남순환로"
+      ],
+      "access": "open",
+      "confidence": 0.8,
+      "note": "07:45 도로 표지판에 '당진·광명 소하분기점, 금천구청, 안양, 서울대' 안내 확인",
+      "category": "drive",
+      "precision": "place",
+      "status": "auto",
+      "lat": 37.4383584958668,
+      "lng": 126.898375212738,
+      "placeName": "소하JC",
+      "address": "경기 광명시 소하동 660-15",
+      "placeUrl": "http://place.map.kakao.com/27598212",
+      "kakaoCategory": "교통,수송 > 도로시설 > 분기점,JC"
+    }
+  ],
+  "source": "ai",
+  "updatedAt": "2027-01-02T01:16:33.924Z",
+  "geoVersion": 2,
+  "enrichVersion": 2
+}
